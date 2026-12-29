@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>직육면체와 정육면체 함께 공부</title>
+<meta name="description" content="초등 5학년 2학기 5단원 직육면체와 정육면체. 상자의 크기를 바꿔 가며 겨냥도와 전개도를 비교하고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/yukmyeonche/">
+<meta property="og:title" content="직육면체와 정육면체: 상자를 펼쳐 보고 문제 10개 풀기">
+<meta property="og:description" content="상자의 크기를 바꿔 가며 겨냥도와 전개도를 비교하고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/yukmyeonche/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1108);--ink:light-dark(#2f1c0a,#fff1e2);--field:light-dark(#e8b27a,#7a4a1c);--onfield:light-dark(#2f1c0a,#fff1e2);--pale:light-dark(#fbeedd,#35220f);--leaf:light-dark(#0b5668,#86d6e6);--onleaf:light-dark(#fff,#06242c);--line:light-dark(#dcb58c,#6b4a2b);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:460px;width:100%}.tb div{display:grid;grid-template-columns:1fr 1fr}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:9px 12px;text-align:center}.tb b{background:var(--pale);display:grid;place-items:center}.tb span{font-weight:700;font-size:22px}
+.lab .tb{margin-inline:auto}.nl{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:700 16px "Noto Sans KR",sans-serif}#fig{margin-bottom:14px}
+.tray{display:grid;grid-template-columns:repeat(5,auto);gap:4px;background:var(--pale);border:2px solid var(--line);border-radius:16px;padding:10px}.tray.w{border-style:dashed;border-color:var(--bad)}.tray i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc04d,#ef7a08)}
+.ar{display:grid;width:100%;max-width:420px;border:2.5px solid var(--ink);margin:0 auto}.vis .ar{margin:0;max-width:340px}.ar i{border:1px solid var(--ink)}.ar .on,.part>.on{background:color-mix(in srgb,var(--field) 45%,var(--bg))}.ar .on2,.part>.on2{background:light-dark(#ffe9a8,#5a4a12)}.ar .ov,.part>.ov{background:light-dark(#ff8f5a,#b5501e)}
+.part{display:grid;grid-template-columns:44px 6fr 1.6fr;grid-template-rows:auto 110px 62px;max-width:380px;text-align:center}.part>*{display:grid;place-items:center;font-weight:700}.part>span{border:2px solid var(--ink);margin:-1px;font-size:20px}
+.ax{stroke:var(--leaf);stroke-width:4;stroke-dasharray:12 6}
+.mid{display:flex;justify-content:center}.bx3{max-width:100%;height:auto}.c0{fill:var(--pale)}.c1{fill:var(--field)}.c2{fill:light-dark(#ffe08a,#7a5c0a)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.so{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.da{stroke:var(--ink);stroke-width:2.2;stroke-dasharray:6 6}.bx3 text{font-size:17px}
+.key{display:grid;gap:8px}.key b{padding:5px 12px;border-radius:10px;border:2px solid var(--ink)}.c1b{background:var(--field)}.c2b{background:light-dark(#ffe08a,#7a5c0a)}.c3b{background:light-dark(#8fd3e8,#1d6078)}
+.st{display:flex;gap:14px;align-items:end;justify-content:center;width:max-content;max-width:100%;margin:0 auto}.vis .st{margin:0}.st>div{text-align:center}.st span{display:flex;flex-direction:column-reverse;gap:3px;height:calc(var(--h)*27px);width:46px}.st i{height:24px;border:2px solid var(--ink);border-radius:6px}.st .on{background:var(--field)}.st .on2{background:light-dark(#ffb65c,#a85208)}.st .mv{background:light-dark(#ffb65c,#a85208);border-style:dashed}.st b{font-size:20px}
+.arr{font-size:28px;font-weight:700}.bag{width:100px;height:auto;display:block;margin:0 auto}.nl text{font-size:21px}.gd text{font-size:20px}.lab .bag{width:200px}.bg{text-align:center}.bg b{font-size:22px}.wd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.wd span{padding:12px 4px;text-align:center;font-weight:700;border-radius:10px;font-size:15px;background:var(--pale)}.wd span:nth-child(3){background:color-mix(in srgb,var(--field) 55%,var(--bg))}.wd span:nth-child(n+4){background:var(--field)}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>5학년 2학기 수학 5단원</p><h1>직육면체와 정육면체</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<div class="pick" id="op5"></div><b>가로 (cm)</b><div class="pick" id="ws"></div><b>세로 (cm)</b><div class="pick" id="ds"></div><b>높이 (cm)</b><div class="pick" id="hs"></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">과자 상자를 하나 꺼내 놓고 시작하세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>면, 모서리, 꼭짓점 세기</h3><p class="speech">“상자를 손으로 만져 보자. 평평한 곳은 몇 개야? 면과 면이 만나는 줄은? 뾰족한 곳은?”</p></div>
+<div><div class="vis" id="v0"></div><p>면은 6개, 모서리는 12개, 꼭짓점은 8개입니다. <b>직사각형 6개로 둘러싸이면 직육면체, 정사각형 6개로 둘러싸이면 정육면체</b>예요.</p><dl><dt>자주 하는 실수</dt><dd>보이는 것만 세어 면이 3개라고 합니다. 상자를 돌려 가며 스티커를 붙이면서 세게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“정육면체도 직육면체라고 할 수 있어?” 정사각형도 직사각형이니 그렇다고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>마주 보는 면과 만나는 면</h3><p class="speech">“윗면이랑 아랫면은 계속 늘여도 만날까? 윗면이랑 옆면은 어떻게 만나?”</p></div>
+<div><div class="vis" id="v1"></div><p>마주 보는 면은 서로 평행하고, 모두 3쌍입니다. 한 면과 만나는 면 4개는 그 면과 수직이에요. <b>마주 보는 면은 모양과 크기가 같습니다.</b></p><dl><dt>자주 하는 실수</dt><dd>한 면과 수직인 면을 2개라고 합니다. 바닥에 손바닥을 대고 둘러싼 벽을 세어 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“방에서 바닥과 평행한 면은 어디야?” 천장이라고 답하면 이해한 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>겨냥도: 안 보이는 모서리는 점선</h3><p class="speech">“상자를 그릴 때 안 보이는 모서리도 알려 주고 싶어. 어떻게 그리면 좋을까?”</p></div>
+<div><div class="vis" id="v2"></div><p><b>보이는 모서리는 실선, 보이지 않는 모서리는 점선</b>으로 그린 그림이 겨냥도입니다. 보이는 모서리는 9개, 보이지 않는 모서리는 3개예요. 평행한 모서리는 평행하게 그립니다.</p><dl><dt>자주 하는 실수</dt><dd>점선 3개를 한 점에서 만나지 않게 그립니다. 보이지 않는 꼭짓점 하나에서 점선 3개가 나온다고 알려 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“보이는 면은 몇 개, 안 보이는 면은 몇 개야?” 3개씩이라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>전개도: 상자를 펼친 그림</h3><p class="speech">“과자 상자를 가위로 잘라서 납작하게 펼쳐 볼까?”</p></div>
+<div><div class="vis" id="v3"></div><p><b>모서리를 잘라서 펼친 그림이 전개도</b>입니다. 자른 모서리는 실선, 접는 모서리는 점선으로 그려요. 같은 상자도 자르는 곳에 따라 전개도가 여러 가지입니다.</p><dl><dt>자주 하는 실수</dt><dd>면이 6개이기만 하면 전개도라고 생각합니다. 접었을 때 겹치는 면이 있으면 상자가 되지 않아요.</dd><dt>알아들었는지 확인하기</dt><dd>전개도에서 마주 보는 면끼리 같은 색을 칠하게 하세요. 세 가지 색이 두 번씩 나오면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>만나는 변은 길이가 같다</h3><p class="speech">“이 전개도를 접으면 이 변은 어느 변이랑 딱 붙을까?”</p></div>
+<div><div class="vis" id="v4"></div><p>접었을 때 만나는 변은 원래 한 모서리였으니 길이가 같습니다. 직육면체에는 <b>길이가 같은 모서리가 4개씩 3종류</b> 있어요. 그래서 모든 모서리 길이의 합은 (가로 + 세로 + 높이) × 4입니다.</p><dl><dt>자주 하는 실수</dt><dd>보이는 모서리만 더합니다. 가로, 세로, 높이가 각각 몇 번 나오는지 상자에서 세어 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“한 모서리가 5 cm인 정육면체의 모서리 길이의 합은?” 5 × 12 = 60 cm라고 답하면 됩니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../sosugop/">이전 단원: 소수의 곱셈</a><a style="color:inherit;padding:8px 0" href="../pyeonggyun/">다음 단원: 평균과 가능성</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 상자 그림: w 가로, d 세로, h 높이 ----------
+const K=28,po=(a,c)=>`<polygon points="${a.map(([x,y])=>`${x*K},${y*K}`).join(' ')}" class="${c}"/>`,li=(a,b,c)=>`<line x1="${a[0]*K}" y1="${a[1]*K}" x2="${b[0]*K}" y2="${b[1]*K}" class="${c}"/>`,te=(x,y,t,a='middle')=>`<text x="${x*K}" y="${y*K}" text-anchor="${a}">${t}</text>`;
+const cub=(w,d,h,o={})=>{
+  const s=d*.45,p=o.s||1,L=o.l,F=[[0,s],[w,s],[w,s+h],[0,s+h]],B=F.map(([x,y])=>[x+s,y-s]);
+  return`<svg class="bx3" viewBox="${-1.6*K} ${-.6*K} ${(w+s+3.6)*K} ${(h+s+(L?1.8:.7))*K}" style="width:${(w+s+3.6)*K*p}px" aria-hidden="true">${po(F,'c1')+po([F[0],F[1],B[1],B[0]],'c2')+po([F[1],F[2],B[2],B[1]],'c3')+[[F[0],F[1]],[F[1],F[2]],[F[2],F[3]],[F[3],F[0]],[F[0],B[0]],[F[1],B[1]],[F[2],B[2]],[B[0],B[1]],[B[1],B[2]]].map(e=>li(...e,'so')).join('')+[[B[3],B[0]],[B[3],B[2]],[B[3],F[3]]].map(e=>li(...e,'da')).join('')+(L?te(w/2,s+h+.75,L[0])+te(w+s/2+.25,s+h-s/2+.55,L[1],'start')+te(-.2,s+h/2+.2,L[2],'end'):'')}</svg>`};
+// 전개도: 가운데 줄은 옆면 4개, 위아래에 한 면씩. 마주 보는 면은 같은 색
+const net=(w,d,h,o={})=>{
+  const X=[0,d,d+w,2*d+w,2*d+2*w],y0=d,y1=d+h,R=(x,y,W,H,c)=>`<rect x="${x*K}" y="${y*K}" width="${W*K}" height="${H*K}" class="${c}"/>`,N=o.n;
+  const sol=`M0 ${y0*K}H${X[1]*K}V0H${X[2]*K}V${y0*K}H${X[4]*K}V${y1*K}H${X[2]*K}V${(y1+d)*K}H${X[1]*K}V${y1*K}H0Z`;
+  return`<svg class="bx3" viewBox="-4 -4 ${X[4]*K+8} ${(h+2*d)*K+8}" style="width:${(X[4]*K+8)*(o.s||1)}px" aria-hidden="true">${R(0,y0,d,h,'c3')+R(X[1],y0,w,h,'c1')+R(X[2],y0,d,h,'c3')+R(X[3],y0,w,h,'c1')+R(X[1],0,w,d,'c2')+R(X[1],y1,w,d,'c2')}<path d="${sol}" fill="none" class="so"/><path d="M${X[1]*K} ${y0*K}H${X[2]*K}M${X[1]*K} ${y1*K}H${X[2]*K}M${X[1]*K} ${y0*K}V${y1*K}M${X[2]*K} ${y0*K}V${y1*K}M${X[3]*K} ${y0*K}V${y1*K}" class="da" fill="none"/>${N?te(X[1]+w/2,d/2+.25,N[0])+te(d/2,y0+h/2+.25,N[1])+te(X[1]+w/2,y0+h/2+.25,N[2])+te(X[2]+d/2,y0+h/2+.25,N[3])+te(X[3]+w/2,y0+h/2+.25,N[4])+te(X[1]+w/2,y1+d/2+.25,N[5]):''}</svg>`};
+// ---------- 상자 펼치기 ----------
+const WS=[2,3,4,5],DS=[2,3,4],HS=[2,3,4];
+let wi=2,di=1,hi=0,op=0;
+function lab(){
+  const w=WS[wi],d=DS[di],h=HS[hi],c=w===d&&d===h;
+  $('plates').innerHTML=`<div class="mid">${op?net(w,d,h):cub(w,d,h,{s:1.5})}</div>`;
+  $('say').textContent=op?'마주 보는 면은 같은 색이에요. 점선을 따라 접으면 상자가 돼요.':`${c?'모든 모서리의 길이가 같으니 정육면체예요. ':''}모서리 길이의 합은 (${w} + ${d} + ${h}) × 4 = ${(w+d+h)*4} cm예요.`;
+  picks('op5',['겨냥도','전개도'],op);picks('ws',WS,wi);picks('ds',DS,di);picks('hs',HS,hi);
+}
+onPick('op5',i=>{op=i;lab()});onPick('ws',i=>{wi=i;lab()});onPick('ds',i=>{di=i;lab()});onPick('hs',i=>{hi=i;lab()});lab();
+// ---------- 설명 그림 ----------
+const VIS=[
+ ()=>`<div class="ln">${cub(5,3,3)}${cub(3,3,3)}</div><p class="big">면 6개, 모서리 12개, 꼭짓점 8개</p>`,
+ ()=>`<div class="ln">${cub(5,3,3)}<span class="key"><b class="c1b">앞과 뒤</b><b class="c2b">위와 아래</b><b class="c3b">왼쪽과 오른쪽</b></span></div><p class="big">평행한 면 3쌍</p>`,
+ ()=>`${cub(5,3,3,{s:1.2})}<p class="big">보이는 모서리 9개는 실선, 보이지 않는 모서리 3개는 점선</p>`,
+ ()=>`${net(4,2,3)}<p class="big">같은 색끼리 마주 봐요</p>`,
+ ()=>`${cub(5,3,3,{l:['가로','세로','높이'],s:1.2})}<p class="big">(가로 + 세로 + 높이) × 4</p>`];
+// ---------- 문제: v는 숫자나 글 세트 ----------
+const fact=(k,v,tip)=>({k,v,u:'개',ask:q=>q,ans:(q,a)=>a,w:(q,a,W)=>W,steps:(q,a,W,s)=>s,tip:()=>tip});
+const Q=[
+fact('직육면체의 구성',[['직육면체의 면은 모두 몇 개인가요?',6,{3:'보이는 면만 세었네요. 뒤쪽과 아래쪽도 세어 보세요.',4:'위와 아래의 면도 세어 보세요.'},['앞과 뒤, 위와 아래, 왼쪽과 오른쪽이 있어요.','2개씩 3쌍이니 6개예요.','답은 6개']],['직육면체의 모서리는 모두 몇 개인가요?',12,{9:'보이는 모서리만 세었네요. 숨은 모서리도 3개 있어요.',8:'꼭짓점의 수와 헷갈렸나요? 모서리는 면과 면이 만나는 선분이에요.'},['가로 방향, 세로 방향, 높이 방향 모서리가 있어요.','4개씩 3종류이니 4 × 3 = 12','답은 12개']],['직육면체의 꼭짓점은 모두 몇 개인가요?',8,{7:'보이는 꼭짓점만 세었네요. 숨은 꼭짓점이 1개 있어요.',12:'모서리의 수와 헷갈렸나요? 꼭짓점은 모서리가 만나는 점이에요.'},['윗면에 4개, 아랫면에 4개가 있어요.','4 + 4 = 8','답은 8개']]],'“상자에 스티커를 붙이면서 세어 볼까?”'),
+{k:'바른 설명 찾기',v:[['정육면체는 직육면체라고 할 수 있습니다.','직육면체는 언제나 정육면체입니다.','직육면체의 면은 언제나 모두 정사각형입니다.','모서리의 길이가 서로 다른 직육면체도 있어요.','직육면체의 면은 직사각형이에요. 정사각형이 아닐 수도 있어요.','정사각형은 직사각형이니 정육면체는 직육면체이기도 해요.',0],['한 면과 평행한 면은 2개입니다.','한 면과 수직인 면은 4개입니다.','서로 평행한 면은 모두 2쌍입니다.','한 면과 평행한 면은 마주 보는 면 1개뿐이에요.','위와 아래, 앞과 뒤, 왼쪽과 오른쪽으로 3쌍이에요.','한 면을 둘러싼 면 4개가 모두 수직으로 만나요.',1],['겨냥도에서 보이는 면은 4개입니다.','겨냥도에서 보이지 않는 꼭짓점은 2개입니다.','겨냥도에서 보이지 않는 모서리는 점선으로 그립니다.','보이는 면은 3개예요.','보이지 않는 꼭짓점은 1개예요.','보이는 모서리는 실선, 보이지 않는 모서리는 점선으로 그려요.',2]],ask:()=>'바르게 설명한 것을 고르세요.',o:(a,b,c)=>[a,b,c],ans:(a,b,c,x,y,z,i)=>[a,b,c][i],w:(a,b,c,x,y,z,i)=>{const r=[a,b,c].filter((_,j)=>j!==i);return{[r[0]]:x,[r[1]]:y}},steps:(a,b,c,x,y,z,i)=>[x,y,`${z} 답은 ${['첫','두','세'][i]} 번째 설명`],tip:()=>'“상자를 앞에 놓고 하나씩 확인해 볼까?”'},
+fact('평행과 수직',[['직육면체에서 한 면과 수직인 면은 모두 몇 개인가요?',4,{1:'평행한 면의 수예요. 만나는 면을 세어 보세요.',5:'마주 보는 면은 만나지 않아요. 그 면을 빼 보세요.',2:'한 면을 둘러싼 면을 모두 세어 보세요.'},['면은 6개예요. 자기 자신과 마주 보는 면은 빼요.','6 − 2 = 4','답은 4개']],['직육면체에서 한 면과 평행한 면은 몇 개인가요?',1,{4:'수직인 면의 수예요. 마주 보는 면을 찾아보세요.',2:'한 면과 마주 보는 면은 하나뿐이에요.'},['평행한 면은 마주 보는 면이에요.','한 면과 마주 보는 면은 하나예요.','답은 1개']],['직육면체에서 한 꼭짓점에서 만나는 면은 모두 몇 개인가요?',3,{2:'모서리에서 만나는 면은 2개지만, 꼭짓점에서는 하나 더 만나요.',4:'상자의 뾰족한 곳 하나를 손으로 짚고 세어 보세요.'},['상자의 뾰족한 곳 하나를 짚어요.','윗면, 앞면, 옆면이 만나요.','답은 3개']]],'“바닥을 짚고, 바닥과 만나는 벽을 세어 볼까?”'),
+{...fact('겨냥도',[['직육면체의 겨냥도에서 보이는 모서리는 모두 몇 개인가요?',9,{12:'모서리 전체의 수예요. 보이지 않는 3개를 빼 보세요.',3:'보이지 않는 모서리의 수예요.'},['모서리는 모두 12개예요.','보이지 않는 모서리는 3개예요.','12 − 3 = 9, 답은 9개']],['직육면체의 겨냥도에서 보이지 않는 모서리는 모두 몇 개인가요?',3,{9:'보이는 모서리의 수예요. 점선을 세어 보세요.',4:'점선은 보이지 않는 꼭짓점 하나에서 나와요. 다시 세어 보세요.'},['보이지 않는 꼭짓점이 1개 있어요.','그 꼭짓점에서 점선 3개가 나와요.','답은 3개']],['직육면체의 겨냥도에서 보이는 꼭짓점은 모두 몇 개인가요?',7,{8:'꼭짓점 전체의 수예요. 보이지 않는 꼭짓점이 1개 있어요.',4:'앞면의 꼭짓점만 세었나요? 위와 옆도 세어 보세요.'},['꼭짓점은 모두 8개예요.','보이지 않는 꼭짓점은 1개예요.','8 − 1 = 7, 답은 7개']]],'“점선은 모두 어디에서 만나고 있어?”'),fig:()=>cub(5,3,3)},
+{k:'모서리 길이의 합',v:[[6,4,3],[7,5,2],[8,3,5]],u:'cm',fig:(w,d,h)=>cub(w,d,h,{l:[w+' cm',d+' cm',h+' cm'],s:.9}),ask:(w,d,h)=>`가로 ${w} cm, 세로 ${d} cm, 높이 ${h} cm인 직육면체의 모든 모서리 길이의 합은 몇 cm인가요?`,ans:(w,d,h)=>(w+d+h)*4,w:(w,d,h)=>({[w+d+h]:'한 개씩만 더했어요. 길이가 같은 모서리는 4개씩 있어요.',[(w+d+h)*3]:'보이는 모서리만 더했네요. 숨은 모서리도 있어요.',[(w+d+h)*2]:'길이가 같은 모서리는 2개가 아니라 4개씩이에요.',[w*d*h]:'곱하지 말고 길이를 모두 더해 보세요.'}),
+ steps:(w,d,h)=>['길이가 같은 모서리가 4개씩 3종류 있어요.',`(${w} + ${d} + ${h}) × 4`,`${w+d+h} × 4 = ${(w+d+h)*4}, 답은 ${(w+d+h)*4} cm`],tip:()=>'“길이가 같은 모서리는 몇 개씩 있을까?”'},
+{k:'정육면체의 모서리',v:[[7],[9],[6]],u:'cm',ask:a=>`한 모서리의 길이가 ${a} cm인 정육면체의 모든 모서리 길이의 합은 몇 cm인가요?`,ans:a=>a*12,w:a=>({[a*6]:'면의 수를 곱했네요. 모서리는 몇 개인가요?',[a*8]:'꼭짓점의 수를 곱했네요. 모서리는 몇 개인가요?',[a*9]:'보이는 모서리만 세었네요. 숨은 모서리도 3개 있어요.',[a*4]:'한 면의 둘레예요. 모서리는 모두 12개예요.'}),
+ steps:a=>['정육면체는 모서리 12개의 길이가 모두 같아요.',`${a} × 12 = ${a*12}, 답은 ${a*12} cm`],tip:()=>'“모서리가 모두 몇 개였지?”'},
+{k:'한 모서리의 길이',v:[[96],[60],[132]],u:'cm',ask:s=>`모든 모서리 길이의 합이 ${s} cm인 정육면체가 있습니다. 한 모서리의 길이는 몇 cm인가요?`,ans:s=>s/12,w:s=>({[s/6]:'면의 수로 나누었네요. 모서리는 12개예요.',[s/4]:'4로 나누었네요. 모서리는 모두 12개예요.'}),
+ steps:s=>['모서리 12개의 길이가 모두 같아요.',`${s} ÷ 12 = ${s/12}, 답은 ${s/12} cm`],tip:()=>'“똑같은 길이가 몇 개 모인 걸까?”'},
+{k:'전개도에서 마주 보는 면',v:[['다','마',['가','라','마'],'다'],['나','라',['라','다','바'],'나'],['가','바',['다','바','나'],'가']],fig:()=>net(4,2,3,{n:['가','나','다','라','마','바']}).replace(/class="c[123]"/g,'class="c0"'),ask:a=>`전개도를 접어 직육면체를 만들 때, 면 ${a}와 마주 보는 면을 고르세요.`.replace('면 가와','면 가와'),o:(a,b,o)=>o,ans:(a,b)=>b,w:(a,b,o)=>Object.fromEntries(o.filter(x=>x!==b).map(x=>[x,`면 ${a}와 면 ${x}는 접었을 때 만나는 면이에요.`])),
+ steps:(a,b)=>[a==='가'?'면 가와 면 바는 옆면 줄의 위와 아래에 붙어 있어요.':'한 줄로 이어진 옆면에서는 한 칸 건너 있는 면끼리 마주 봐요.',`면 ${a}와 마주 보는 면은 면 ${b}`],tip:()=>'“종이에 그려서 접어 볼까? 옆에 붙은 면은 마주 볼 수 있을까?”'},
+{k:'전개도의 길이',v:[[5,3,4],[6,4,2],[7,2,3]],u:'cm',fig:(w,d,h)=>net(w,d,h,{s:.7}),ask:(w,d,h)=>`가로 ${w} cm, 세로 ${d} cm, 높이 ${h} cm인 직육면체의 전개도입니다. 옆면 4개가 한 줄로 이어진 부분의 전체 가로 길이는 몇 cm인가요?`,ans:(w,d)=>(w+d)*2,w:(w,d,h)=>({[w+d]:'옆면 2개의 길이예요. 옆면은 4개가 이어져 있어요.',[w*4]:'옆면 4개의 가로 길이가 모두 같지는 않아요.',[(w+d+h)*2]:'높이는 위아래 방향이에요. 가로 방향만 더해 보세요.'}),
+ steps:(w,d)=>[`옆면의 가로 길이는 차례로 ${d}, ${w}, ${d}, ${w} cm예요.`,`(${w} + ${d}) × 2 = ${(w+d)*2}`,`답은 ${(w+d)*2} cm`],tip:()=>'“옆면 네 개의 가로 길이를 하나씩 적어 볼까?”'},
+{k:'상자에 리본 묶기',v:[[20,15,10,25],[30,20,10,20],[25,20,15,30]],u:'cm',ask:(w,d,h,k)=>`가로 ${w} cm, 세로 ${d} cm, 높이 ${h} cm인 상자를 가로 방향과 세로 방향으로 리본을 한 번씩 둘러 묶었습니다. 매듭에 ${k} cm를 썼다면 리본은 모두 몇 cm인가요?`,ans:(w,d,h,k)=>2*w+2*d+4*h+k,w:(w,d,h,k)=>({[2*w+2*d+4*h]:`매듭에 쓴 ${k} cm도 더해 주세요.`,[2*w+2*d+2*h+k]:'높이는 앞, 뒤, 양옆에서 모두 4번 지나가요.',[(w+d+h)*4+k]:'리본은 가로와 세로를 2번씩만 지나가요.'}),
+ steps:(w,d,h,k)=>[`가로 방향으로 한 바퀴는 ${w} × 2 + ${h} × 2 = ${2*w+2*h}`,`세로 방향으로 한 바퀴는 ${d} × 2 + ${h} × 2 = ${2*d+2*h}`,`매듭까지 더하면 ${2*w+2*h} + ${2*d+2*h} + ${k} = ${2*w+2*d+4*h+k}, 답은 ${2*w+2*d+4*h+k} cm`],tip:()=>'“상자에 끈을 둘러 보자. 높이는 몇 번 지나갈까?”'}
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='yukmyeonche-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>소수의 곱셈 함께 공부</title>
+<meta name="description" content="초등 5학년 2학기 4단원 소수의 곱셈. 소수점을 왜 그 자리에 찍는지 100칸 그림으로 보고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/sosugop/">
+<meta property="og:title" content="소수의 곱셈: 100칸으로 소수를 곱하고 문제 10개 풀기">
+<meta property="og:description" content="소수점을 왜 그 자리에 찍는지 100칸 그림으로 보고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/sosugop/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121a05);--ink:light-dark(#1d2806,#f4fbe0);--field:light-dark(#bfe05a,#4e6b10);--onfield:light-dark(#1d2806,#f4fbe0);--pale:light-dark(#f0f9d8,#26330c);--leaf:light-dark(#7a2f8f,#e6b0f5);--onleaf:light-dark(#fff,#2a0a33);--line:light-dark(#c2d58a,#566b2a);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.rw{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:center;margin:10px 0;text-align:center}.bar{display:flex;gap:6px}.whole{display:flex;flex:1 1 0;height:44px;border:2px solid var(--ink);border-radius:8px;overflow:hidden}.whole i{flex:1;border-left:1.5px solid var(--ink)}.whole i:first-child{border-left:0}
+.whole .on{background:var(--field)}.whole .on2{background:light-dark(#7fd0de,#1d6f80)}.whole .cut{background:repeating-linear-gradient(45deg,var(--line) 0 4px,transparent 4px 9px)}
+.cap{font-weight:700;margin:14px 0 0}.gap{height:10px}.say{line-height:2}.vis .big{line-height:2.2}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:460px;width:100%}.tb div{display:grid;grid-template-columns:1fr 1fr}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:9px 12px;text-align:center}.tb b{background:var(--pale);display:grid;place-items:center}.tb span{font-weight:700;font-size:22px}
+.lab .tb{margin-inline:auto}.nl{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:700 16px "Noto Sans KR",sans-serif}#fig{margin-bottom:14px}
+.tray{display:grid;grid-template-columns:repeat(5,auto);gap:4px;background:var(--pale);border:2px solid var(--line);border-radius:16px;padding:10px}.tray.w{border-style:dashed;border-color:var(--bad)}.tray i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc04d,#ef7a08)}
+.ar{display:grid;width:100%;max-width:420px;border:2.5px solid var(--ink);margin:0 auto}.vis .ar{margin:0;max-width:340px}.ar i{border:1px solid var(--ink)}.ar .on,.part>.on{background:color-mix(in srgb,var(--field) 45%,var(--bg))}.ar .on2,.part>.on2{background:light-dark(#ffe9a8,#5a4a12)}.ar .ov,.part>.ov{background:light-dark(#ff8f5a,#b5501e)}
+.part{display:grid;grid-template-columns:44px 6fr 1.6fr;grid-template-rows:auto 110px 62px;max-width:380px;text-align:center}.part>*{display:grid;place-items:center;font-weight:700}.part>span{border:2px solid var(--ink);margin:-1px;font-size:20px}
+.ax{stroke:var(--leaf);stroke-width:4;stroke-dasharray:12 6}
+.mid{display:flex;justify-content:center}.bx3{max-width:100%;height:auto}.c0{fill:var(--pale)}.c1{fill:var(--field)}.c2{fill:light-dark(#ffe08a,#7a5c0a)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.so{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.da{stroke:var(--ink);stroke-width:2.2;stroke-dasharray:6 6}.bx3 text{font-size:17px}
+.key{display:grid;gap:8px}.key b{padding:5px 12px;border-radius:10px;border:2px solid var(--ink)}.c1b{background:var(--field)}.c2b{background:light-dark(#ffe08a,#7a5c0a)}.c3b{background:light-dark(#8fd3e8,#1d6078)}
+.st{display:flex;gap:14px;align-items:end;justify-content:center;width:max-content;max-width:100%;margin:0 auto}.vis .st{margin:0}.st>div{text-align:center}.st span{display:flex;flex-direction:column-reverse;gap:3px;height:calc(var(--h)*27px);width:46px}.st i{height:24px;border:2px solid var(--ink);border-radius:6px}.st .on{background:var(--field)}.st .on2{background:light-dark(#ffb65c,#a85208)}.st .mv{background:light-dark(#ffb65c,#a85208);border-style:dashed}.st b{font-size:20px}
+.arr{font-size:28px;font-weight:700}.bag{width:100px;height:auto;display:block;margin:0 auto}.nl text{font-size:21px}.gd text{font-size:20px}.lab .bag{width:200px}.bg{text-align:center}.bg b{font-size:22px}.wd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.wd span{padding:12px 4px;text-align:center;font-weight:700;border-radius:10px;font-size:15px;background:var(--pale)}.wd span:nth-child(3){background:color-mix(in srgb,var(--field) 55%,var(--bg))}.wd span:nth-child(n+4){background:var(--field)}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>5학년 2학기 수학 4단원</p><h1>소수의 곱셈</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<b>세로로 색칠할 만큼</b><div class="pick" id="na"></div><b>가로로 색칠할 만큼</b><div class="pick" id="nb"></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">계산하기 전에 답이 얼마쯤일지 먼저 물어봐 주세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>소수 × 자연수: 여러 번 더하기</h3><p class="speech">“우유를 한 컵에 0.3 L씩 4컵 따랐어. 모두 몇 L일까?”</p></div>
+<div><div class="vis" id="v0"></div><p>0.3은 0.1이 3개입니다. 4컵이면 0.1이 12개이니 1.2 L예요. <b>0.1이 모두 몇 개인지 세면</b> 소수점 자리가 저절로 정해집니다.</p><dl><dt>자주 하는 실수</dt><dd>0.12라고 씁니다. “한 컵이 0.3인데 4컵이 더 적을 수 있을까?”라고 물어봐 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“0.3 + 0.3 + 0.3 + 0.3은?” 더해도 1.2가 나온다는 걸 확인하게 하세요.</dd></dl></div></article>
+<article class="idea"><div><h3>자연수 × 소수: 1보다 작은지 먼저 보기</h3><p class="speech">“5 m의 0.7배만큼 리본을 잘랐어. 5 m보다 길까, 짧을까?”</p></div>
+<div><div class="vis" id="v1"></div><p>0.7은 1보다 작으니 5보다 짧습니다. 5 × 7 = 35이니 5 × 0.7 = 3.5 m예요. <b>1보다 작은 수를 곱하면 처음보다 작아진다</b>는 건 분수의 곱셈과 똑같습니다.</p><dl><dt>자주 하는 실수</dt><dd>소수점을 빠뜨려 35라고 씁니다. 처음 길이와 비교하는 습관을 들이면 바로 알아차려요.</dd><dt>알아들었는지 확인하기</dt><dd>“5 × 1.2는 5보다 클까?” 1보다 큰 수를 곱하니 크다고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>소수 × 소수: 100칸에서 겹친 칸</h3><p class="speech">“가로 0.4, 세로 0.3만큼 색칠했어. 겹친 칸은 100칸 중에 몇 칸일까?”</p></div>
+<div><div class="vis" id="v2"></div><p>12칸이니 0.12입니다. 분수로 바꿔도 <span class="fr" role="img" aria-label="3/10"><span class="f"><i>3</i><i>10</i></span></span> × <span class="fr" role="img" aria-label="4/10"><span class="f"><i>4</i><i>10</i></span></span> = <span class="fr" role="img" aria-label="12/100"><span class="f"><i>12</i><i>100</i></span></span>로 같아요. <b>0.1의 0.1은 0.01</b>이라서 소수 두 자리가 됩니다.</p><dl><dt>자주 하는 실수</dt><dd>1.2라고 씁니다. 0.4의 일부만 가져왔으니 0.4보다 작아야 한다고 알려 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“0.5 × 0.5는 0.5보다 클까?” 반의 반이니 작다고 답하면 이해한 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>1보다 큰 소수: 자연수처럼 곱하고 어림으로 확인</h3><p class="speech">“1.2 × 1.3은 1에 가까울까, 10에 가까울까, 100에 가까울까?”</p></div>
+<div><div class="vis" id="v3"></div><p>1과 1을 곱한 것보다 조금 크니 1에 가깝습니다. 12 × 13 = 156에 소수점을 찍으면 1.56이에요. <b>곱하는 두 수의 소수점 아래 자리 수를 더한 만큼</b> 뒤에서부터 세어 찍습니다.</p><dl><dt>자주 하는 실수</dt><dd>덧셈처럼 소수점 자리를 맞춰 15.6이라고 씁니다. 먼저 짐작한 값과 비교하게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“12 × 13 = 156이면 1.2 × 0.13은?” 소수점 아래가 한 자리와 두 자리이니 세 자리, 0.156이라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>10, 100을 곱하면 소수점이 움직인다</h3><p class="speech">“3.14에 10을 곱하면 소수점은 어느 쪽으로 몇 칸 갈까?”</p></div>
+<div><div class="vis" id="v4"></div><p>오른쪽으로 한 칸 가서 31.4입니다. 100을 곱하면 두 칸 가서 314예요. 반대로 <b>0.1을 곱하면 왼쪽으로 한 칸</b> 가서 0.314가 됩니다.</p><dl><dt>자주 하는 실수</dt><dd>자연수처럼 뒤에 0만 붙여 3.140이라고 씁니다. 3.140은 3.14와 같은 수라고 알려 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“3.14를 314로 만들려면 얼마를 곱해야 해?” 100이라고 답하면 거꾸로도 이해한 거예요.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../hapdong/">이전 단원: 합동과 대칭</a><a style="color:inherit;padding:8px 0" href="../yukmyeonche/">다음 단원: 직육면체와 정육면체</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 종이띠: c는 칸마다 붙일 색 이름, d는 한 장을 나눈 조각 수, W는 줄에 놓을 장 수 ----------
+const strip=(c,d,W=1)=>`<span class="bar">${Array.from({length:W},(_,k)=>`<span class="whole" style="flex-basis:${100/W}%">${Array.from({length:d},(_,i)=>`<i class="${c[k*d+i]||''}"></i>`).join('')}</span>`).join('')}</span>`;
+const on=(n,c='on')=>Array(n).fill(c);
+const row=(l,c,d,W)=>`<div class="rw"><span>${fx(l)}</span>${strip(c,d,W)}</div>`;
+const br=(n,d,c,W)=>row(n+'/'+d,on(n,c),d,W);
+// ---------- 100칸에서 겹친 칸 세기 ----------
+const area=(a,c)=>`<span class="ar" style="grid-template-columns:repeat(10,1fr);aspect-ratio:1;max-width:330px">${Array.from({length:100},(_,i)=>{const r=Math.floor(i/10),k=i%10;return`<i class="${r<a&&k<c?'ov':k<c?'on':r<a?'on2':''}"></i>`}).join('')}</span>`;
+const f=x=>String(+(+x).toFixed(6)),r6=x=>+(+x).toFixed(6),NN=[1,2,3,4,5,6,7,8,9];
+let ai=2,bi=3;
+function lab(){
+  const a=NN[ai],b=NN[bi];
+  $('plates').innerHTML=area(a,b);
+  $('say').textContent=`0.${a} × 0.${b} = ${f(a*b/100)}. 100칸 중 겹친 칸이 ${a*b}칸이에요.`;
+  picks('na',NN,ai,x=>'0.'+x);picks('nb',NN,bi,x=>'0.'+x);
+}
+onPick('na',i=>{ai=i;lab()});onPick('nb',i=>{bi=i;lab()});lab();
+// ---------- 설명 그림 ----------
+const VIS=[
+ ()=>[1,2,3,4].map(()=>row('0.3',on(3),10)).join('')+'<p class="big">0.1이 12개 → 1.2</p>',
+ ()=>row('5 m',on(10,'on2'),10)+row('3.5 m',on(7),10)+'<p class="big">5 × 0.7 = 3.5</p>',
+ ()=>area(3,4)+'<p class="big">0.3 × 0.4 = 12칸 = 0.12</p>',
+ ()=>'<ul class="lines"><li><mark>12 × 13 = 156</mark></li><li>1.2 → 소수점 아래 한 자리</li><li>1.3 → 소수점 아래 한 자리</li><li>1.2 × 1.3 = <mark>1.56</mark> → 두 자리</li></ul>',
+ ()=>`<div class="tb">${[['3.14 × 0.1','0.314'],['3.14 × 1','3.14'],['3.14 × 10','31.4'],['3.14 × 100','314']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>`];
+// ---------- 문제: 곱하는 수는 글자로 적어 소수점 아래 자리 수를 센다 ----------
+const dec=s=>(s.split('.')[1]||'').length,int=s=>+s.replace('.',''),rot=(a,k)=>a.map((_,i)=>a[(i+k)%a.length]);
+const shift=(a,b)=>{const x=r6(a*b);return{[r6(x*10)]:'숫자는 맞아요. 소수점의 위치를 다시 보세요. 답이 너무 커요.',[r6(x/10)]:'숫자는 맞아요. 소수점의 위치를 다시 보세요. 답이 너무 작아요.',[r6(x*100)]:'소수점을 빠뜨리지 않았나요? 답이 얼마쯤일지 먼저 어림해 보세요.'}};
+const KN=['영','한','두','세','네'];
+const work=(a,b)=>{const n=int(a)*int(b),d=dec(a)+dec(b),raw=(n/10**d).toFixed(d),x=f(a*b);return[`자연수처럼 곱하면 ${int(a)} × ${int(b)} = ${n}`,`소수점 아래 자리 수는 ${dec(a)} + ${dec(b)} = ${d}이니 뒤에서부터 ${KN[d]} 자리를 세어 찍어요. ${raw}`.replace(/(\d)이니/,(m,k)=>J(k,'이니','니')),raw===x?`답은 ${x}`:`소수점 아래 끝자리 0은 지워도 돼요. 답은 ${x}`]};
+const calcQ=(k,v,tip)=>({k,v,dec:1,ask:(a,b)=>`${a} × ${J(b,'을','를')} 계산하세요.`,ans:(a,b)=>r6(a*b),w:shift,steps:work,tip:()=>tip});
+const Q=[
+calcQ('소수 × 자연수',[['0.6','7'],['1.7','3'],['0.8','9']],'“0.1이 모두 몇 개일까?”'),
+calcQ('자연수 × 소수',[['8','0.4'],['6','1.3'],['12','0.7']],'“곱하는 수가 1보다 커, 작아? 그럼 답은?”'),
+calcQ('1보다 작은 소수끼리',[['0.7','0.6'],['0.9','0.3'],['0.8','0.4']],'“100칸 중에 몇 칸이 겹칠까?”'),
+calcQ('1보다 큰 소수끼리',[['1.6','2.3'],['2.4','1.7'],['3.2','1.4']],'“답이 얼마쯤일지 먼저 어림해 볼까?”'),
+calcQ('끝자리가 0이 되는 곱',[['0.5','0.8'],['2.5','1.4'],['1.5','0.6']],'“끝에 나온 0도 자리 수에 넣어서 세었어?”'),
+{k:'소수점의 이동',v:[['3.28','10'],['0.47','100'],['56.1','0.1']],dec:1,ask:(a,b)=>`${a} × ${J(b,'을','를')} 계산하세요.`,ans:(a,b)=>r6(a*b),w:(a,b)=>({[r6(a)]:'소수점이 움직이지 않았어요. 곱하는 수의 0이 몇 개인지 보세요.',[r6(a/b)]:'소수점을 반대쪽으로 옮겼네요.',[r6(a*b*10)]:'한 칸 더 옮겼네요.',...(b==='100'?{[r6(a*10)]:'0이 2개이니 두 칸 옮겨야 해요.'}:{})}),
+ steps:(a,b)=>[b==='0.1'?'0.1을 곱하면 소수점이 왼쪽으로 한 칸 가요.':`${J(b,'을','를')} 곱하면 소수점이 오른쪽으로 ${b.length-1}칸 가요.`,`${a} → ${f(a*b)}`,`답은 ${f(a*b)}`],tip:()=>'“답이 처음 수보다 커져야 할까, 작아져야 할까?”'},
+{k:'자연수의 곱 이용하기',v:[['27','14','2.7','1.4'],['43','16','0.43','1.6'],['35','21','3.5','0.21']],dec:1,ask:(A,B,a,b)=>`${A} × ${B} = ${A*B}입니다. 이것을 이용하여 ${a} × ${J(b,'을','를')} 구하세요.`,ans:(A,B,a,b)=>r6(a*b),w:(A,B,a,b)=>({...shift(a,b),[A*B]:'소수점을 찍어야 해요. 두 수의 소수점 아래 자리 수를 더해 보세요.'}),
+ steps:(A,B,a,b)=>[`${J(a,'은','는')} 소수점 아래 ${KN[dec(a)]} 자리, ${J(b,'은','는')} ${KN[dec(b)]} 자리예요.`,`${A*B}의 뒤에서부터 ${KN[dec(a)+dec(b)]} 자리를 세어 소수점을 찍어요.`,`답은 ${f(a*b)}`],tip:()=>'“숫자는 이미 나와 있어. 소수점만 어디에 찍을까?”'},
+{k:'결과의 크기 어림하기',v:[[6],[9],[14]],ask:n=>`계산하지 않고 어림해 보세요. 계산 결과가 ${n}보다 작은 것을 고르세요.`,o:n=>rot([`${n} × 0.98`,`${n} × 1.02`,`${n} × 1.1`],n%4),ans:n=>`${n} × 0.98`,w:n=>({[`${n} × 1.02`]:`1.02는 1보다 조금 커요. 그러면 ${n}보다 커져요.`,[`${n} × 1.1`]:`1보다 큰 수를 곱하면 ${n}보다 커져요.`}),
+ steps:n=>['곱하는 수가 1보다 큰지 작은지만 보면 돼요.','1.02와 1.1은 1보다 크고, 0.98은 1보다 작아요.',`답은 ${n} × 0.98`],tip:()=>'“1을 곱하면 그대로야. 1보다 작은 수를 곱하면?”'},
+{...calcQ('달린 거리',[['0.8','12'],['1.5','14'],['0.9','25']],'“10분이면 몇 km일까? 먼저 어림해 보자.”'),u:'km',ask:(a,b)=>`1분에 ${a} km씩 가는 자동차가 있습니다. 같은 빠르기로 ${b}분 동안 가면 모두 몇 km를 가나요?`},
+{...calcQ('화단의 넓이',[['2.4','1.5'],['3.6','2.5'],['1.8','1.2']],'“넓이는 어떻게 구했지? 답은 얼마쯤일까?”'),u:'m²',ask:(a,b)=>`가로가 ${a} m, 세로가 ${b} m인 직사각형 모양 화단의 넓이는 몇 m²인가요?`,w:(a,b)=>({...shift(a,b),[r6((+a+ +b)*2)]:'둘레를 구했네요. 넓이는 가로 × 세로예요.',[r6(+a+ +b)]:'가로와 세로를 더했네요. 넓이는 곱해서 구해요.'})}
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='sosugop-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>

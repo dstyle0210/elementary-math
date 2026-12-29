@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>평균과 가능성 함께 공부</title>
+<meta name="description" content="초등 5학년 2학기 6단원 평균과 가능성. 평균이 왜 더해서 나누는 것인지 막대로 보고, 일이 일어날 가능성을 문제로 익혀 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/pyeonggyun/">
+<meta property="og:title" content="평균과 가능성: 막대를 고르게 만들고 문제 10개 풀기">
+<meta property="og:description" content="평균이 왜 더해서 나누는 것인지 막대로 보고, 일이 일어날 가능성을 문제로 익혀 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/pyeonggyun/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#081a14);--ink:light-dark(#0a2a20,#e6faf3);--field:light-dark(#8fe0c4,#1c6650);--onfield:light-dark(#0a2a20,#e6faf3);--pale:light-dark(#e2f8f0,#103327);--leaf:light-dark(#8a1f4d,#ffb0cc);--onleaf:light-dark(#fff,#3a0a1f);--line:light-dark(#a3d6c5,#37705d);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:460px;width:100%}.tb div{display:grid;grid-template-columns:1fr 1fr}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:9px 12px;text-align:center}.tb b{background:var(--pale);display:grid;place-items:center}.tb span{font-weight:700;font-size:22px}
+.lab .tb{margin-inline:auto}.nl{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:700 16px "Noto Sans KR",sans-serif}#fig{margin-bottom:14px}
+.tray{display:grid;grid-template-columns:repeat(5,auto);gap:4px;background:var(--pale);border:2px solid var(--line);border-radius:16px;padding:10px}.tray.w{border-style:dashed;border-color:var(--bad)}.tray i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc04d,#ef7a08)}
+.ar{display:grid;width:100%;max-width:420px;border:2.5px solid var(--ink);margin:0 auto}.vis .ar{margin:0;max-width:340px}.ar i{border:1px solid var(--ink)}.ar .on,.part>.on{background:color-mix(in srgb,var(--field) 45%,var(--bg))}.ar .on2,.part>.on2{background:light-dark(#ffe9a8,#5a4a12)}.ar .ov,.part>.ov{background:light-dark(#ff8f5a,#b5501e)}
+.part{display:grid;grid-template-columns:44px 6fr 1.6fr;grid-template-rows:auto 110px 62px;max-width:380px;text-align:center}.part>*{display:grid;place-items:center;font-weight:700}.part>span{border:2px solid var(--ink);margin:-1px;font-size:20px}
+.ax{stroke:var(--leaf);stroke-width:4;stroke-dasharray:12 6}
+.mid{display:flex;justify-content:center}.bx3{max-width:100%;height:auto}.c0{fill:var(--pale)}.c1{fill:var(--field)}.c2{fill:light-dark(#ffe08a,#7a5c0a)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.so{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.da{stroke:var(--ink);stroke-width:2.2;stroke-dasharray:6 6}.bx3 text{font-size:17px}
+.key{display:grid;gap:8px}.key b{padding:5px 12px;border-radius:10px;border:2px solid var(--ink)}.c1b{background:var(--field)}.c2b{background:light-dark(#ffe08a,#7a5c0a)}.c3b{background:light-dark(#8fd3e8,#1d6078)}
+.st{display:flex;gap:14px;align-items:end;justify-content:center;width:max-content;max-width:100%;margin:0 auto}.vis .st{margin:0}.st>div{text-align:center}.st span{display:flex;flex-direction:column-reverse;gap:3px;height:calc(var(--h)*27px);width:46px}.st i{height:24px;border:2px solid var(--ink);border-radius:6px}.st .on{background:var(--field)}.st .on2{background:light-dark(#ffb65c,#a85208)}.st .mv{background:light-dark(#ffb65c,#a85208);border-style:dashed}.st b{font-size:20px}
+.arr{font-size:28px;font-weight:700}.bag{width:100px;height:auto;display:block;margin:0 auto}.nl text{font-size:21px}.gd text{font-size:20px}.lab .bag{width:200px}.bg{text-align:center}.bg b{font-size:22px}.wd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.wd span{padding:12px 4px;text-align:center;font-weight:700;border-radius:10px;font-size:15px;background:var(--pale)}.wd span:nth-child(3){background:color-mix(in srgb,var(--field) 55%,var(--bg))}.wd span:nth-child(n+4){background:var(--field)}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>5학년 2학기 수학 6단원</p><h1>평균과 가능성</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<div class="pick" id="mode"></div><div id="m0"><b>자료를 골라요</b><div class="pick" id="dt"></div><button type="button" class="go" id="lv"></button></div><div id="m1"><b>빨간 구슬의 수</b><div class="pick" id="rs"></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">평균은 ‘고르게 나눈 값’이라고 말해 주세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>평균: 많은 쪽에서 덜어 고르게</h3><p class="speech">“사탕을 3개, 5개, 7개 가지고 있어. 세 명이 똑같아지려면 어떻게 옮기면 될까?”</p></div>
+<div><div class="vis" id="v0"></div><p>7개에서 2개를 3개 쪽으로 옮기면 모두 5개가 됩니다. 이렇게 <b>고르게 한 값이 평균</b>이에요. 옮기기만 했으니 사탕의 전체 개수는 그대로입니다.</p><dl><dt>자주 하는 실수</dt><dd>평균은 꼭 자료 안에 있는 수라고 생각합니다. 2개와 5개를 고르게 하면 3.5개처럼 없던 수가 나올 수도 있어요.</dd><dt>알아들었는지 확인하기</dt><dd>“평균이 가장 큰 수보다 클 수 있을까?” 덜어서 나눴으니 그럴 수 없다고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>모두 더해서 사람 수로 나누기</h3><p class="speech">“옮기기가 복잡하면, 한곳에 다 모은 다음 똑같이 나눠 보자.”</p></div>
+<div><div class="vis" id="v1"></div><p>4, 6, 5, 9를 모으면 24이고, 4명이 나누면 6입니다. <b>평균 = 자료 값의 합 ÷ 자료의 수</b>예요. 모아서 나누는 것이 고르게 하는 가장 빠른 방법입니다.</p><dl><dt>자주 하는 실수</dt><dd>값이 0인 자료를 빼고 나눕니다. 0개를 가진 사람도 한 명이니 사람 수에 넣어야 해요.</dd><dt>알아들었는지 확인하기</dt><dd>“한 명이 0개를 가지고 더 들어오면 평균은 어떻게 될까?” 줄어든다고 답하면 이해한 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>평균을 알면 전체도 안다</h3><p class="speech">“세 명의 평균이 6개래. 그럼 사탕은 모두 몇 개일까?”</p></div>
+<div><div class="vis" id="v2"></div><p>고르게 나눠 6개씩이니 모두 6 × 3 = 18개입니다. 두 명이 4개와 9개라면 나머지 한 명은 18 − 13 = 5개예요. <b>평균 × 자료의 수 = 자료 값의 합</b>을 이용합니다.</p><dl><dt>자주 하는 실수</dt><dd>평균에서 알고 있는 수를 바로 뺍니다. 먼저 전체 개수부터 구하게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>구한 수를 넣어 평균을 다시 구해 보게 하세요. 4, 9, 5의 평균은 6입니다.</dd></dl></div></article>
+<article class="idea"><div><h3>가능성을 말로 나타내기</h3><p class="speech">“내일 해가 서쪽에서 뜰까? 동전을 던지면 숫자 면이 나올까?”</p></div>
+<div><div class="vis" id="v3"></div><p>해가 서쪽에서 뜨는 일은 불가능하고, 동전의 숫자 면은 반반입니다. 가능성은 <b>불가능하다, ~아닐 것 같다, 반반이다, ~일 것 같다, 확실하다</b>로 말해요.</p><dl><dt>자주 하는 실수</dt><dd>바라는 마음과 가능성을 섞습니다. “네가 원하는 거 말고, 실제로 일어날 것 같아?”라고 물어봐 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>하루 동안 “확실한 일”과 “불가능한 일”을 하나씩 찾아보게 하세요.</dd></dl></div></article>
+<article class="idea"><div><h3>가능성을 수로 나타내기</h3><p class="speech">“주머니에 파란 구슬만 4개 있어. 하나를 꺼냈을 때 파란 구슬일 가능성은?”</p></div>
+<div><div class="vis" id="v4"></div><p>확실하니 1입니다. 빨간 구슬일 가능성은 0이고, 빨간 구슬과 파란 구슬이 2개씩이면 <span class="fr" role="img" aria-label="1/2"><span class="f"><i>1</i><i>2</i></span></span>이에요. <b>불가능하면 0, 반반이면 <span class="fr" role="img" aria-label="1/2"><span class="f"><i>1</i><i>2</i></span></span>, 확실하면 1</b>입니다.</p><dl><dt>자주 하는 실수</dt><dd>구슬의 개수를 그대로 써서 가능성이 4라고 합니다. 가능성은 1보다 클 수 없다고 알려 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“주사위를 굴려서 짝수가 나올 가능성은?” 여섯 개 중 세 개, 반반이니 <span class="fr" role="img" aria-label="1/2"><span class="f"><i>1</i><i>2</i></span></span>이라고 답하면 됩니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../yukmyeonche/">이전 단원: 직육면체와 정육면체</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 막대: 평균보다 높은 칸은 다른 색, 옮겨 온 칸은 점선 ----------
+const sum=a=>a.reduce((p,q)=>p+q,0);
+const bars=(a,lv=0,q=-1)=>{const m=sum(a)/a.length,H=Math.max(...a);return`<div class="st" style="--h:${H}">${a.map((n,i)=>`<div><span>${Array.from({length:lv?m:n},(_,k)=>`<i class="${lv?(k>=n?'mv':'on'):k>=m?'on2':'on'}"></i>`).join('')}</span><b>${i===q?'?':lv?m:n}</b></div>`).join('')}</div>`};
+const bag=(r,b)=>`<svg class="bag" viewBox="0 0 120 130" aria-hidden="true"><path d="M30 34Q2 70 14 108q6 16 46 16t46-16q12-38-16-74z" fill="var(--pale)" stroke="var(--ink)" stroke-width="3"/><path d="M28 34q32 12 64 0l6-20q-38 10-76 0z" fill="var(--field)" stroke="var(--ink)" stroke-width="3"/>${Array.from({length:r+b},(_,i)=>`<circle cx="${42+i%2*36}" cy="${68+Math.floor(i/2)*32}" r="13" fill="${i<r?'#e8404f':'#3b7de0'}" stroke="var(--ink)" stroke-width="2"/>`).join('')}</svg>`;
+const DT=[[3,5,7],[4,6,5,9],[2,8,3,7,5],[0,6,4,2]],WD=['불가능하다','~아닐 것 같다','반반이다','~일 것 같다','확실하다'],RS=[0,1,2,3,4];
+let md=0,di=1,lv=0,ri=2;
+function lab(){
+  picks('mode',['평균','가능성'],md);$('m0').hidden=md!==0;$('m1').hidden=md!==1;
+  if(!md){
+    const a=DT[di],m=sum(a)/a.length;
+    $('plates').innerHTML=bars(a,lv);$('say').textContent=lv?`(${a.join(' + ')}) ÷ ${a.length} = ${sum(a)} ÷ ${a.length} = ${m}. 평균은 ${J(m,'이에요','예요')}.`:'높이가 달라요. 많은 쪽에서 덜어 고르게 만들면 몇 칸이 될까요?';
+    picks('dt',DT,di,x=>x.join(', '));$('lv').textContent=lv?'처음 모습 보기':'고르게 하기';
+  }else{
+    const r=RS[ri];$('plates').innerHTML=`<div class="mid">${bag(r,4-r)}</div>`;
+    $('say').innerHTML=fx(`구슬 4개 중 빨간 구슬이 ${r}개예요. 하나를 꺼낼 때 빨간 구슬일 가능성은 ‘${WD[r]}’${r%2?'라고 말해요.':`이고, 수로는 ${r===2?'1/2이에요.':r?'1이에요.':'0이에요.'}`}`);
+    picks('rs',RS,ri);
+  }
+}
+onPick('mode',i=>{md=i;lab()});onPick('dt',i=>{di=i;lv=0;lab()});onPick('rs',i=>{ri=i;lab()});$('lv').onclick=()=>{lv=1-lv;lab()};lab();
+// ---------- 설명 그림 ----------
+const VIS=[
+ ()=>`<div class="ln">${bars([3,5,7])}<span class="arr">→</span>${bars([3,5,7],1)}</div>`,
+ ()=>bars([4,6,5,9])+'<p class="big">(4 + 6 + 5 + 9) ÷ 4 = 24 ÷ 4 = 6</p>',
+ ()=>'<div class="ln"><b class="pill">4개</b><b class="pill">9개</b><b class="pill">?</b></div><p class="big">전체는 6 × 3 = 18개<br>18 − 4 − 9 = 5개</p>',
+ ()=>`<div class="wd">${WD.map(x=>`<span>${x}</span>`).join('')}</div>`,
+ ()=>`<div class="ln">${[[0,4,'0'],[2,2,'1/2'],[4,0,'1']].map(([r,b,t])=>`<div class="bg">${bag(r,b)}<b>${fx(t)}</b></div>`).join('')}</div><p class="big">빨간 구슬을 꺼낼 가능성</p>`];
+// ---------- 문제: v는 자료 세트 ----------
+const PO=['0','1/2','1'],r6=x=>+x.toFixed(6);
+const avg=(k,v,u,ask,tip)=>({k,v,u,ask:(...a)=>ask(a),ans:(...a)=>sum(a)/a.length,w:(...a)=>{const W={[sum(a)]:'모두 더하기까지 잘했어요. 이제 자료의 수로 나눠 보세요.'},z=a.filter(x=>x).length;if(z<a.length)W[r6(sum(a)/z)]='0인 자료도 하나로 세어야 해요.';W[r6(sum(a)/(a.length+1))]='자료의 수를 다시 세어 보세요.';delete W[sum(a)/a.length];return W},
+ steps:(...a)=>[`모두 더하면 ${a.join(' + ')} = ${sum(a)}`,`자료는 모두 ${a.length}개예요.${a.includes(0)?' 0도 세어요.':''}`,`${sum(a)} ÷ ${a.length} = ${sum(a)/a.length}, 답은 ${sum(a)/a.length}`],tip:()=>tip});
+const poss=(k,v,ask,opt,tip)=>({k,v,ask,o:()=>opt,ans:(t,a)=>a,w:(t,a,s,y)=>Object.fromEntries(opt.filter(x=>x!==a).map(x=>[x,y])),steps:(t,a,s)=>[s,`답은 ${a}`],tip:()=>tip});
+const Q=[
+avg('평균 구하기',[[4,8,6],[7,9,5,11],[12,15,9]],'',a=>`${a.join(', ')}의 평균을 구하세요.`,'“모두 모으면 얼마야? 몇 명이 나누는 걸까?”'),
+avg('점수의 평균',[[82,90,86,94],[76,84,80,88],[91,85,88,96]],'점',a=>`수학 단원평가 점수가 차례로 ${a.join('점, ')}점입니다. 점수의 평균은 몇 점인가요?`,'“평균이 가장 높은 점수보다 높을 수 있을까?” 먼저 어림하게 해 주세요.'),
+avg('0이 있는 자료',[[5,0,7,8],[12,6,0,6],[10,0,8,2,5]],'개',a=>`고리 던지기를 ${a.length}번 해서 넣은 고리의 수가 차례로 ${a.join('개, ')}개입니다. 한 번에 넣은 고리 수의 평균은 몇 개인가요?`,'“하나도 못 넣은 것도 한 번 던진 걸까?”'),
+{k:'평균으로 전체 구하기',v:[[15,6],[24,5],[32,4]],u:'쪽',ask:(m,n)=>`책을 하루에 평균 ${m}쪽씩 ${n}일 동안 읽었습니다. 읽은 쪽수는 모두 몇 쪽인가요?`,ans:(m,n)=>m*n,w:(m,n)=>({[m+n]:'더하지 말고, 날마다 똑같이 읽었다고 생각해 보세요.'}),steps:(m,n)=>[`날마다 똑같이 ${m}쪽씩 읽은 것과 같아요.`,`${m} × ${n} = ${m*n}, 답은 ${m*n}쪽`],tip:()=>'“날마다 똑같이 읽었다고 생각하면 모두 몇 쪽이야?”'},
+{k:'모르는 값 찾기',v:[[10,[7,12]],[9,[6,9,14]],[17,[15,20,18]]],ask:(m,a)=>`${a.length+1}개의 수 ${a.join(', ')}, □의 평균이 ${J(m,'이에요','예요').replace('이에요','입니다').replace('예요','입니다')}. □는 얼마인가요?`,ans:(m,a)=>m*(a.length+1)-sum(a),w:(m,a)=>({[m*(a.length+1)]:'네모까지 모두 더한 값이에요. 알고 있는 수를 빼 보세요.',[m]:'평균과 □가 같다는 뜻은 아니에요.',[m*a.length-sum(a)]:`□도 하나의 수예요. 모두 ${a.length+1}개로 계산해 보세요.`}),
+ steps:(m,a)=>[`모두 더한 값은 ${m} × ${a.length+1} = ${m*(a.length+1)}`,`알고 있는 수의 합은 ${a.join(' + ')} = ${sum(a)}`,`${m*(a.length+1)} − ${sum(a)} = ${m*(a.length+1)-sum(a)}, 답은 ${m*(a.length+1)-sum(a)}`],tip:()=>'“평균을 알면 전체도 알 수 있어. 전체는 얼마일까?”'},
+{k:'평균 비교하기',v:[[4,36,5,40],[6,42,5,40],[3,33,4,40]],ask:(a,x,b,y)=>`제기차기를 했습니다. 가 모둠은 ${a}명이 모두 ${x}개, 나 모둠은 ${b}명이 모두 ${y}개를 찼습니다. 한 명이 찬 제기 수의 평균이 더 많은 모둠을 고르세요.`,o:()=>['가 모둠','나 모둠'],ans:(a,x,b,y)=>x/a>y/b?'가 모둠':'나 모둠',w:(a,x,b,y)=>({[x/a>y/b?'나 모둠':'가 모둠']:`사람 수로 나누어 비교해 보세요. 가 모둠의 평균은 ${x/a}개예요.`}),
+ steps:(a,x,b,y)=>[`가 모둠: ${x} ÷ ${a} = ${x/a}개`,`나 모둠: ${y} ÷ ${b} = ${y/b}개`,`평균이 더 많은 모둠은 ${x/a>y/b?'가 모둠':'나 모둠'}`],tip:()=>'“사람 수가 다른데 전체 개수로만 비교해도 될까?”'},
+{k:'한 명이 더 왔을 때',v:[[5,12,13],[4,10,12],[3,8,9]],u:'개',ask:(n,m,k)=>`${n}명이 가진 구슬 수의 평균은 ${m}개입니다. 한 명이 더 와서 ${n+1}명의 평균이 ${k}개가 되었다면, 새로 온 사람이 가진 구슬은 몇 개인가요?`,ans:(n,m,k)=>k*(n+1)-m*n,w:(n,m,k)=>({[k]:'새 평균이에요. 평균을 끌어올리려면 더 많이 가지고 있어야 해요.',[k-m]:'평균의 차이가 아니라 전체 개수의 차이를 구해 보세요.',[k*(n+1)]:`${n+1}명이 가진 전체 구슬이에요. 처음 ${n}명의 구슬을 빼 보세요.`}),
+ steps:(n,m,k)=>[`처음 ${n}명의 구슬은 ${m} × ${n} = ${m*n}개`,`${n+1}명의 구슬은 ${k} × ${n+1} = ${k*(n+1)}개`,`${k*(n+1)} − ${m*n} = ${k*(n+1)-m*n}, 답은 ${k*(n+1)-m*n}개`],tip:()=>'“처음에 구슬이 모두 몇 개였을까? 한 명이 온 다음에는?”'},
+poss('가능성을 말로',[['동전을 한 번 던지면 숫자 면이 나올 것입니다.','반반이다','숫자 면과 그림 면, 둘 중 하나예요.','동전에는 숫자 면과 그림 면이 하나씩 있어요.'],['내일 아침에 해가 동쪽에서 뜰 것입니다.','확실하다','해는 언제나 동쪽에서 떠요.','해가 뜨는 방향은 날마다 바뀔까요?'],['주사위를 한 번 굴리면 눈의 수가 7이 나올 것입니다.','불가능하다','주사위의 눈은 1부터 6까지예요.','주사위에 7이 있는지 생각해 보세요.']],t=>`일이 일어날 가능성을 바르게 나타낸 말을 고르세요. “${t}”`,['불가능하다','반반이다','확실하다'],'“정말 일어날까? 절대 안 일어날까?”'),
+poss('가능성을 수로',[['빨간 구슬 3개와 파란 구슬 3개가 든 주머니','1/2','빨간 구슬이 전체의 절반이니 반반이에요.','빨간 구슬과 파란 구슬의 수가 같아요.'],['파란 구슬만 5개가 든 주머니','0','빨간 구슬이 하나도 없으니 불가능해요.','주머니 안에 빨간 구슬이 있는지 보세요.'],['빨간 구슬만 6개가 든 주머니','1','모두 빨간 구슬이니 확실해요.','무엇을 꺼내도 빨간 구슬이에요.']],t=>`${t}에서 구슬 하나를 꺼냅니다. 꺼낸 구슬이 빨간색일 가능성을 수로 나타내세요.`,PO,'“절대 안 되면 0, 꼭 되면 1이야. 이건 어디쯤일까?”'),
+poss('주사위의 가능성',[['짝수가','1/2','짝수는 2, 4, 6으로 여섯 개 중 세 개예요.','1부터 6까지에서 짝수를 세어 보세요.'],['6 이하의 수가','1','1부터 6까지 모두 6 이하예요.','6도 6 이하에 들어가요.'],['6 초과인 수가','0','6보다 큰 눈은 없어요.','초과에는 6이 들어가지 않아요.']],t=>`주사위를 한 번 굴릴 때, 눈의 수로 ${t} 나올 가능성을 수로 나타내세요.`,PO,'“주사위의 눈을 다 써 놓고 되는 것에 동그라미를 쳐 볼까?”')
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='pyeonggyun-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>

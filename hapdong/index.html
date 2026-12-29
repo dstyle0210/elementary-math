@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>합동과 대칭 함께 공부</title>
+<meta name="description" content="초등 5학년 2학기 3단원 합동과 대칭. 합동, 선대칭도형, 점대칭도형을 도형을 움직이며 이해하고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/hapdong/">
+<meta property="og:title" content="합동과 대칭: 도형을 밀고 뒤집고 돌려 보며 문제 10개 풀기">
+<meta property="og:description" content="합동, 선대칭도형, 점대칭도형을 도형을 움직이며 이해하고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/hapdong/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#210b1b);--ink:light-dark(#35102b,#ffeaf8);--field:light-dark(#f5a6df,#82296b);--onfield:light-dark(#35102b,#ffeaf8);--pale:light-dark(#ffe8f8,#3a1631);--leaf:light-dark(#1d3f8f,#a9c2ff);--onleaf:light-dark(#fff,#0a1836);--line:light-dark(#e3b0d5,#74406a);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.gd{width:100%;height:auto;display:block}.vis .gd{max-width:420px}.g0{fill:none;stroke:var(--line);stroke-width:1}.s1{fill:var(--field);stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.s2{fill:light-dark(#ffd970,#7a5c0a);stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.gh{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:5 5}.h{stroke:var(--ink);stroke-width:2;stroke-dasharray:5 4}.ol{stroke-width:5}
+svg text{fill:var(--ink);font:700 15px "Noto Sans KR",sans-serif}.fg{max-width:100%;height:auto;display:block}#fig{margin-bottom:14px}
+.pair{display:grid;grid-template-columns:2fr 3fr;gap:12px;align-items:end}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:460px;width:100%}.tb div{display:grid;grid-template-columns:1fr 1fr}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:9px 12px;text-align:center}.tb b{background:var(--pale);display:grid;place-items:center}.tb span{font-weight:700;font-size:22px}
+.lab .tb{margin-inline:auto}.nl{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:700 16px "Noto Sans KR",sans-serif}#fig{margin-bottom:14px}
+.tray{display:grid;grid-template-columns:repeat(5,auto);gap:4px;background:var(--pale);border:2px solid var(--line);border-radius:16px;padding:10px}.tray.w{border-style:dashed;border-color:var(--bad)}.tray i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc04d,#ef7a08)}
+.ar{display:grid;width:100%;max-width:420px;border:2.5px solid var(--ink);margin:0 auto}.vis .ar{margin:0;max-width:340px}.ar i{border:1px solid var(--ink)}.ar .on,.part>.on{background:color-mix(in srgb,var(--field) 45%,var(--bg))}.ar .on2,.part>.on2{background:light-dark(#ffe9a8,#5a4a12)}.ar .ov,.part>.ov{background:light-dark(#ff8f5a,#b5501e)}
+.part{display:grid;grid-template-columns:44px 6fr 1.6fr;grid-template-rows:auto 110px 62px;max-width:380px;text-align:center}.part>*{display:grid;place-items:center;font-weight:700}.part>span{border:2px solid var(--ink);margin:-1px;font-size:20px}
+.ax{stroke:var(--leaf);stroke-width:4;stroke-dasharray:12 6}
+.mid{display:flex;justify-content:center}.bx3{max-width:100%;height:auto}.c0{fill:var(--pale)}.c1{fill:var(--field)}.c2{fill:light-dark(#ffe08a,#7a5c0a)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.so{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.da{stroke:var(--ink);stroke-width:2.2;stroke-dasharray:6 6}.bx3 text{font-size:17px}
+.key{display:grid;gap:8px}.key b{padding:5px 12px;border-radius:10px;border:2px solid var(--ink)}.c1b{background:var(--field)}.c2b{background:light-dark(#ffe08a,#7a5c0a)}.c3b{background:light-dark(#8fd3e8,#1d6078)}
+.st{display:flex;gap:14px;align-items:end;justify-content:center;width:max-content;max-width:100%;margin:0 auto}.vis .st{margin:0}.st>div{text-align:center}.st span{display:flex;flex-direction:column-reverse;gap:3px;height:calc(var(--h)*27px);width:46px}.st i{height:24px;border:2px solid var(--ink);border-radius:6px}.st .on{background:var(--field)}.st .on2{background:light-dark(#ffb65c,#a85208)}.st .mv{background:light-dark(#ffb65c,#a85208);border-style:dashed}.st b{font-size:20px}
+.arr{font-size:28px;font-weight:700}.bag{width:100px;height:auto;display:block;margin:0 auto}.nl text{font-size:21px}.gd text{font-size:20px}.lab .bag{width:200px}.bg{text-align:center}.bg b{font-size:22px}.wd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.wd span{padding:12px 4px;text-align:center;font-weight:700;border-radius:10px;font-size:15px;background:var(--pale)}.wd span:nth-child(3){background:color-mix(in srgb,var(--field) 55%,var(--bg))}.wd span:nth-child(n+4){background:var(--field)}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>5학년 2학기 수학 3단원</p><h1>합동과 대칭</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<b>어떻게 움직일까?</b><div class="pick" id="mv"></div><b>도형</b><div class="pick" id="sp"></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">종이를 직접 오려서 접고 돌려 보세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>합동: 포개면 완전히 겹친다</h3><p class="speech">“종이 두 장을 겹쳐서 한 번에 오렸어. 두 모양을 포개면 어떻게 될까?”</p></div>
+<div><div class="vis" id="v0"></div><p>완전히 겹칩니다. <b>모양과 크기가 같아서 포개었을 때 완전히 겹치는 두 도형</b>을 합동이라고 해요. 밀거나 뒤집거나 돌려서 겹쳐도 합동입니다.</p><dl><dt>자주 하는 실수</dt><dd>모양만 같으면 합동이라고 생각합니다. 크기가 다른 정사각형 두 개를 포개 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“뒤집어야 겹치는 것도 합동이야?” 맞다고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>대응변과 대응각: 겹치는 것끼리 짝</h3><p class="speech">“두 삼각형을 포갰을 때, 이 꼭짓점은 저쪽의 어느 꼭짓점이랑 만날까?”</p></div>
+<div><div class="vis" id="v1"></div><p>포개었을 때 만나는 꼭짓점을 대응점, 겹치는 변을 대응변, 겹치는 각을 대응각이라고 합니다. 합동인 도형은 <b>대응변의 길이가 같고 대응각의 크기가 같아요.</b></p><dl><dt>자주 하는 실수</dt><dd>놓인 자리만 보고 짝을 짓습니다. 뒤집힌 도형은 왼쪽과 오른쪽이 바뀐다고 알려 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>짝이 되는 꼭짓점에 같은 색 점을 찍게 하세요. 색만 따라가면 변과 각의 짝도 찾을 수 있습니다.</dd></dl></div></article>
+<article class="idea"><div><h3>선대칭도형: 접으면 겹친다</h3><p class="speech">“한 줄로 반을 접어 볼까? 양쪽이 딱 겹치면 그 줄이 대칭축이야.”</p></div>
+<div><div class="vis" id="v2"></div><p><b>한 직선을 따라 접었을 때 완전히 겹치는 도형</b>이 선대칭도형입니다. 접은 직선이 대칭축이에요. 대칭축은 여러 개일 수도 있습니다.</p><dl><dt>자주 하는 실수</dt><dd>평행사변형에도 대칭축이 있다고 생각합니다. 종이로 오려 접어 보면 겹치지 않는 걸 바로 알 수 있어요.</dd><dt>알아들었는지 확인하기</dt><dd>“정사각형의 대칭축은 몇 개야?” 가로, 세로, 대각선 두 개까지 4개라고 답하면 최고입니다.</dd></dl></div></article>
+<article class="idea"><div><h3>점대칭도형: 반 바퀴 돌리면 겹친다</h3><p class="speech">“가운데를 핀으로 꽂고 반 바퀴 돌려 봐. 처음이랑 똑같아 보여?”</p></div>
+<div><div class="vis" id="v3"></div><p><b>한 점을 중심으로 180° 돌렸을 때 처음 도형과 완전히 겹치는 도형</b>이 점대칭도형입니다. 가운데 점이 대칭의 중심이에요. 평행사변형은 점대칭도형입니다.</p><dl><dt>자주 하는 실수</dt><dd>정삼각형도 점대칭도형이라고 생각합니다. 반 바퀴 돌리면 뾰족한 쪽이 아래로 가서 겹치지 않아요.</dd><dt>알아들었는지 확인하기</dt><dd>책을 거꾸로 돌려서 보게 하세요. 똑같이 보이면 점대칭도형입니다.</dd></dl></div></article>
+<article class="idea"><div><h3>대칭인 도형 그리기: 칸을 세자</h3><p class="speech">“거울에서 3칸 떨어져 서 있으면, 거울 속의 나는 몇 칸 떨어져 있을까?”</p></div>
+<div><div class="vis" id="v4"></div><p>똑같이 3칸입니다. 선대칭도형에서 <b>대응점은 대칭축에서 같은 거리</b>에 있어요. 꼭짓점마다 칸을 세어 점을 찍고 이으면 됩니다. 점대칭도형은 대칭의 중심에서 반대쪽으로 같은 거리에 찍습니다.</p><dl><dt>자주 하는 실수</dt><dd>모양을 눈대중으로 옮겨 그립니다. 선을 긋기 전에 점부터 모두 찍게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>다 그린 다음 대칭축을 따라 접어 보게 하세요. 스스로 맞았는지 확인할 수 있습니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../bunsugop/">이전 단원: 분수의 곱셈</a><a style="color:inherit;padding:8px 0" href="../sosugop/">다음 단원: 소수의 곱셈</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 모눈 위의 도형: 한 칸은 화면에서 30 ----------
+const U=30,pt=a=>a.map(([x,y])=>`${x*U},${y*U}`).join(' ');
+const pg=(a,c)=>`<polygon points="${pt(a)}" class="${c}"/>`;
+const tx=(x,y,t)=>`<text x="${x*U}" y="${y*U}" text-anchor="middle">${t}</text>`;
+const ln=(x,y,X,Y,c='h')=>`<line x1="${x*U}" y1="${y*U}" x2="${X*U}" y2="${Y*U}" class="${c}"/>`;
+const dot=(x,y)=>`<circle cx="${x*U}" cy="${y*U}" r="6" fill="var(--key,var(--leaf))" stroke="var(--ink)" stroke-width="2"/>`;
+const grid=(w,h,s,l='')=>{let g='';for(let i=0;i<=w;i++)g+=`M${i*U} 0V${h*U}`;for(let i=0;i<=h;i++)g+=`M0 ${i*U}H${w*U}`;return`<svg class="gd" viewBox="-2 -2 ${w*U+4} ${h*U+4}" role="img" aria-label="${l}"><path d="${g}" class="g0"/>${s}</svg>`};
+const slide=(a,d)=>a.map(([x,y])=>[x+d,y]),flip=(a,m)=>a.map(([x,y])=>[2*m-x,y]),half=(a,cx,cy)=>a.map(([x,y])=>[2*cx-x,2*cy-y]);
+// ---------- 도형 움직이기 ----------
+const SP=[['깃발',[[2,1],[5,1],[5,4],[3,4],[3,7],[2,7]]],['집 반쪽',[[7,1],[7,7],[3,7],[3,4]]],['삼각형',[[2,6],[7,1],[7,6]]]],MV=['밀기','뒤집기','반 바퀴 돌리기'];
+let sp=0,mv=0;
+function lab(){
+  const[n,a]=SP[sp],t=a.some(p=>p[0]===7);
+  $('plates').innerHTML=grid(14,8,pg(a,'s1')+pg(mv===0?slide(a,7):mv===1?flip(a,7):half(a,7,4),'s2')+(mv===1?ln(7,0,7,8,'ax'):mv===2?dot(7,4):''),n+' '+MV[mv]);
+  $('say').textContent=mv===0?'밀어도 모양과 크기는 그대로예요. 두 도형은 합동이에요.':mv===1?`뒤집어도 합동이에요.${t?' 두 도형을 합치면 가운데 선이 대칭축인 선대칭도형이 돼요.':' 두 도형은 가운데 선에서 같은 거리에 있어요.'}`:`반 바퀴 돌려도 합동이에요.${t?' 두 도형을 합치면 가운데 점이 대칭의 중심인 점대칭도형이 돼요.':' 두 도형은 가운데 점에서 같은 거리에 있어요.'}`;
+  picks('mv',MV,mv);picks('sp',SP,sp,x=>x[0]);
+}
+onPick('mv',i=>{mv=i;lab()});onPick('sp',i=>{sp=i;lab()});lab();
+// ---------- 설명 그림 ----------
+const T=[[1,1],[1,4],[3,4]];
+const VIS=[
+ ()=>grid(13,5,pg(T,'s1')+pg(slide(T,3),'s2')+pg(flip(T,4.5).map(([x,y])=>[x+1,y]),'s2')+pg(half(T,6.5,2.5),'s2'))+'<p class="big">밀기, 뒤집기, 돌리기 모두 합동</p>',
+ ()=>grid(13,6,pg([[2,1],[1,5],[5,5]],'s1')+pg([[11,1],[12,5],[8,5]],'s2')+tx(2,.8,'ㄱ')+tx(.6,5.5,'ㄴ')+tx(5.4,5.5,'ㄷ')+tx(11,.8,'ㄹ')+tx(12.4,5.5,'ㅁ')+tx(7.6,5.5,'ㅂ'))+'<p class="big">변 ㄴㄷ의 대응변은 변 ㅁㅂ</p>',
+ ()=>grid(14,6,pg([[4,1],[6,3],[6,5],[2,5],[2,3]],'s1')+ln(4,0,4,6,'ax')+pg([[9,1],[13,1],[13,5],[9,5]],'s2')+ln(11,.3,11,5.7,'ax')+ln(8.3,3,13.7,3,'ax')+ln(8.5,.5,13.5,5.5,'ax')+ln(13.5,.5,8.5,5.5,'ax'))+'<p class="big">대칭축 1개, 정사각형은 4개</p>',
+ ()=>grid(12,6,pg([[4,1],[11,1],[8,5],[1,5]],'s1')+ln(4,1,8,5)+ln(11,1,1,5)+dot(6,3))+'<p class="big">대응점을 이으면 모두 중심을 지나요</p>',
+ ()=>grid(12,7,pg([[6,1],[3,2],[4,4],[2,6],[6,6]],'s1')+pg([[6,1],[9,2],[8,4],[10,6],[6,6]],'gh')+ln(6,0,6,7,'ax')+ln(3,2,9,2)+dot(3,2)+dot(9,2)+tx(4.8,2.75,'3칸')+tx(7.2,2.75,'3칸'))+'<p class="big">대칭축에서 같은 칸만큼</p>'];
+// ---------- 문제: v는 숫자나 보기 세트 ----------
+const NAME=['가','나','다'],spin=s=>[...s].reverse().map(c=>({6:'9',9:'6'}[c]||c)).join('');
+const tri=(a,b)=>[[0,0],[0,b],[a,b]],at=(p,x,y)=>p.map(([u,v])=>[u+x,v+y]);
+const pickQ=(k,ask,sets,why,tip)=>({k,v:sets,ask:()=>ask,o:(...s)=>s.slice(0,3),ans:(...s)=>s[3],w:(...s)=>Object.fromEntries(s.slice(0,3).filter(x=>x!==s[3]).map(x=>[x,why[x]])),steps:(...s)=>[...s.slice(0,3).filter(x=>x!==s[3]).map(x=>why[x]),why[s[3]]+` 답은 ${s[3]}`],tip:()=>tip});
+const Q=[
+{k:'합동인 도형 찾기',v:[[3,2,0],[4,2,1],[2,3,2]],fig:(a,b,i)=>{const opt=[tri(a+1,b),tri(a,b+1)];let k=0;const c=[0,1,2].map(j=>j===i?half(tri(a,b),a/2,b/2):opt[k++]);return grid(23,6,pg(at(tri(a,b),1,1),'s1')+c.map((p,j)=>pg(at(p,7+j*6-1,1),'s2')+tx(8+j*6,5.7,NAME[j])).join('')).replace(/<text/g,'<text style="font-size:34px"')},ask:()=>'맨 왼쪽 도형과 합동인 도형을 고르세요.',o:()=>NAME,ans:(a,b,i)=>NAME[i],w:(a,b,i)=>Object.fromEntries(NAME.filter((_,j)=>j!==i).map(x=>[x,'모양은 비슷하지만 크기가 달라요. 변의 칸 수를 세어 보세요.'])),
+ steps:(a,b,i)=>[`맨 왼쪽 도형은 직각을 낀 두 변이 ${a}칸, ${b}칸이에요.`,'돌려 놓아도 변의 칸 수가 같으면 합동이에요.',`변의 칸 수가 모두 같은 것은 ${NAME[i]}`],tip:()=>'“포개면 딱 맞을까? 변의 칸 수를 세어 보자.”'},
+{k:'대응변의 길이',v:[[4,6,5],[7,9,6],[5,8,7]],u:'cm',fig:(p,q,r)=>{const x=(p*p+q*q-r*r)/(2*q),y=Math.sqrt(p*p-x*x),k=7/q,A=[[x*k,0],[0,y*k],[7,y*k]],B=flip(A,7.75+.5);const L=(P,n,d)=>P.map(([u,v],i)=>tx(u+(i===1?-d:i===2?d:0),v+(i?.7:-.35),n[i])).join('');return`<svg class="gd" viewBox="-30 -30 556 ${y*k*U+66}" aria-hidden="true">${pg(A,'s1')+pg(B,'s2')+L(A,['ㄱ','ㄴ','ㄷ'],.2)+L(B,['ㄹ','ㅁ','ㅂ'],-.2)}</svg>`},ask:(p,q,r)=>`삼각형 ㄱㄴㄷ과 삼각형 ㄹㅁㅂ은 합동입니다. 변 ㄱㄴ은 ${p} cm, 변 ㄴㄷ은 ${q} cm, 변 ㄷㄱ은 ${r} cm일 때 변 ㅁㅂ은 몇 cm인가요?`,ans:(p,q)=>q,w:(p,q,r)=>({[p]:'변 ㄱㄴ의 대응변은 변 ㄹㅁ이에요. 점 ㅁ과 점 ㅂ의 짝부터 찾아보세요.',[r]:'변 ㄷㄱ의 대응변은 변 ㅂㄹ이에요. 점 ㅁ과 점 ㅂ의 짝부터 찾아보세요.'}),
+ steps:(p,q)=>['포개면 점 ㄴ은 점 ㅁ과, 점 ㄷ은 점 ㅂ과 만나요.','변 ㅁㅂ의 대응변은 변 ㄴㄷ이에요.',`대응변의 길이는 같으니 답은 ${q} cm`],tip:()=>'“점 ㅁ이랑 만나는 점은 어디야? 점 ㅂ은?”'},
+{k:'대응각의 크기',v:[[70,50],[80,45],[65,75]],u:'도',ask:(a,b)=>`삼각형 ㄱㄴㄷ과 삼각형 ㄹㅁㅂ은 합동이고, 점 ㄱ, ㄴ, ㄷ의 대응점은 차례로 점 ㄹ, ㅁ, ㅂ입니다. 각 ㄱ이 ${a}°, 각 ㄴ이 ${b}°일 때 각 ㅂ은 몇 도인가요?`,ans:(a,b)=>180-a-b,w:(a,b)=>({[a]:'각 ㄱ의 대응각은 각 ㄹ이에요.',[b]:'각 ㄴ의 대응각은 각 ㅁ이에요.',[a+b]:'두 각을 더하기만 했네요. 삼각형의 세 각의 합은 180°예요.'}),
+ steps:(a,b)=>['각 ㅂ의 대응각은 각 ㄷ이에요.',`삼각형의 세 각의 합은 180°이니 각 ㄷ은 180 − ${a} − ${b} = ${180-a-b}`,`답은 ${180-a-b}도`],tip:()=>'“각 ㅂ의 짝은 어느 각이야? 그 각은 어떻게 구할까?”'},
+{k:'대칭축의 수',v:[['정삼각형',3],['정사각형',4],['정오각형',5]],u:'개',ask:t=>`${t}의 대칭축은 모두 몇 개인가요?`,ans:(t,n)=>n,w:(t,n)=>({1:'다른 방향으로도 접을 수 있어요.',...(n===4?{2:'가로와 세로 말고 대각선으로도 접어 보세요.'}:{}),[n*2]:'같은 직선을 두 번 세지 않았는지 보세요.'}),
+ steps:(t,n)=>[n===4?'가로와 세로로 접으면 겹쳐요. 2개':'꼭짓점과 마주 보는 변의 가운데를 이어 접으면 겹쳐요.',n===4?'두 대각선으로 접어도 겹쳐요. 2개':`꼭짓점이 ${n}개이니 이런 직선도 ${n}개예요.`,`답은 ${n}개`],tip:()=>'“종이로 오려서 직접 접어 볼까?”'},
+pickQ('언제나 선대칭도형',"어떤 모양이든 언제나 선대칭도형인 것을 고르세요.",[['평행사변형','이등변삼각형','직각삼각형','이등변삼각형'],['사다리꼴','평행사변형','마름모','마름모'],['직사각형','평행사변형','사다리꼴','직사각형']],{평행사변형:'평행사변형은 비스듬하면 접어도 겹치지 않아요.',직각삼각형:'직각삼각형은 두 변의 길이가 다르면 겹치지 않아요.',사다리꼴:'사다리꼴은 양옆의 변이 다르게 기울면 겹치지 않아요.',이등변삼각형:'이등변삼각형은 가운데로 접으면 언제나 겹쳐요.',마름모:'마름모는 두 대각선으로 접으면 언제나 겹쳐요.',직사각형:'직사각형은 가로와 세로로 접으면 언제나 겹쳐요.'},'“접었을 때 딱 겹치는 선이 있을까?”'),
+{k:'대칭축까지의 거리',v:[[4],[7],[9]],u:'cm',ask:a=>`선대칭도형에서 점 ㄱ은 대칭축에서 ${a} cm 떨어져 있습니다. 점 ㄱ과 점 ㄱ의 대응점 사이의 거리는 몇 cm인가요?`,ans:a=>a*2,w:a=>({[a]:'대칭축까지의 거리예요. 건너편의 대응점까지 가야 해요.'}),
+ steps:a=>[`대응점도 대칭축에서 ${a} cm 떨어져 있어요.`,`${a} + ${a} = ${a*2}, 답은 ${a*2} cm`],tip:()=>'“거울 속의 나는 거울에서 얼마나 떨어져 있을까?”'},
+{k:'선대칭도형의 둘레',v:[[3,5,4],[6,2,7],[4,8,5]],u:'cm',ask:(a,b,c)=>`선대칭도형을 대칭축으로 나누었더니, 한쪽의 바깥 변의 길이가 ${a} cm, ${b} cm, ${c} cm였습니다. 이 선대칭도형의 둘레는 몇 cm인가요?`,ans:(a,b,c)=>(a+b+c)*2,w:(a,b,c)=>({[a+b+c]:'한쪽만 더했어요. 반대쪽에도 똑같은 변이 있어요.'}),
+ steps:(a,b,c)=>[`한쪽 바깥 변의 합은 ${a} + ${b} + ${c} = ${a+b+c}`,'반대쪽 대응변의 길이도 똑같아요.',`${a+b+c} × 2 = ${(a+b+c)*2}, 답은 ${(a+b+c)*2} cm`],tip:()=>'“반대쪽 변들의 길이는 얼마일까?”'},
+pickQ('점대칭도형 찾기','점대칭도형을 고르세요.',[['정삼각형','평행사변형','정오각형','평행사변형'],['직사각형','사다리꼴','이등변삼각형','직사각형'],['정오각형','정삼각형','정육각형','정육각형']],{정삼각형:'정삼각형은 반 바퀴 돌리면 뾰족한 쪽이 아래로 가요.',정오각형:'정오각형은 반 바퀴 돌리면 뾰족한 쪽이 아래로 가요.',사다리꼴:'사다리꼴은 반 바퀴 돌리면 긴 변이 위로 가요.',이등변삼각형:'이등변삼각형은 반 바퀴 돌리면 뾰족한 쪽이 아래로 가요.',평행사변형:'평행사변형은 반 바퀴 돌리면 처음과 완전히 겹쳐요.',직사각형:'직사각형은 반 바퀴 돌리면 처음과 완전히 겹쳐요.',정육각형:'정육각형은 반 바퀴 돌리면 처음과 완전히 겹쳐요.'},'“책을 거꾸로 돌려서 볼까? 똑같이 보이는 게 뭐야?”'),
+{k:'대칭의 중심까지의 거리',v:[[12],[18],[26]],u:'cm',ask:d=>`점대칭도형에서 점 ㄱ과 대응점 사이의 거리는 ${d} cm입니다. 점 ㄱ에서 대칭의 중심까지의 거리는 몇 cm인가요?`,ans:d=>d/2,w:d=>({[d]:'대응점까지의 거리예요. 대칭의 중심은 그 한가운데에 있어요.',[d*2]:'곱하지 말고 반으로 나눠 보세요.'}),
+ steps:d=>['대칭의 중심은 두 대응점의 한가운데에 있어요.',`${d} ÷ 2 = ${d/2}, 답은 ${d/2} cm`],tip:()=>'“중심은 두 점의 어디쯤에 있을까?”'},
+{k:'돌려도 같은 수',v:[['66','69','98','69'],['16','89','88','88'],['619','616','868','619']],ask:()=>'종이에 쓴 수를 반 바퀴 돌려서 보았습니다. 처음과 똑같은 수로 보이는 것을 고르세요.',o:(a,b,c)=>[a,b,c],ans:(a,b,c,r)=>r,w:(a,b,c,r)=>Object.fromEntries([a,b,c].filter(x=>x!==r).map(x=>[x,`${J(x,'은','는')} 반 바퀴 돌리면 ${J(spin(x),'으로','로').replace(/([0-9]*[178])으로/,'$1로')} 보여요.`])),
+ steps:(a,b,c,r)=>['반 바퀴 돌리면 6은 9로, 9는 6으로 보이고, 숫자의 순서도 거꾸로 돼요.',[a,b,c].map(x=>`${x} → ${spin(x)}`).join(', '),`처음과 같은 것은 ${r}`],tip:()=>'“종이에 써서 직접 돌려 볼까?”'}
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='hapdong-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>
