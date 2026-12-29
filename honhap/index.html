@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>혼합 계산 함께 공부</title>
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/honhap/">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/honhap/preview.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="자연수의 혼합 계산: 사탕으로 배우고 문제 10개 풀기">
+<meta property="og:description" content="초등 5학년 1학기 1단원. 왜 곱셈을 먼저 하는지 그림으로 보고, 단계별 풀이가 있는 문제를 무료로 풀어 보세요.">
+<meta name="description" content="초등 5학년 1학기 1단원 자연수의 혼합 계산을 집에서 함께 공부하는 페이지. 사탕 봉지 그림으로 곱셈을 먼저 하는 까닭을 보고, 식에서 먼저 계산할 기호를 눌러 순서를 익히고, 단계별 풀이가 있는 문제 10개를 푼다. 딸기 분홍 바탕에 둥근 글씨. 초등 수학 학습지, 계산 순서, 괄호, 엄마표 수학.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#210d15);--ink:light-dark(#33101d,#ffe9ee);--field:light-dark(#ff9fb2,#8f2f4c);--onfield:light-dark(#33101d,#fff0f3);--pale:light-dark(#ffe7ec,#381824);--leaf:light-dark(#0b5668,#86d6e6);--onleaf:light-dark(#fff,#06242c);--line:light-dark(#dfa3b1,#74404f);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:34px;height:22px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.x{font:400 30px Jua,sans-serif;margin:0 4px}
+.pick.w button{flex:1 1 130px;font-weight:700;font-size:18px}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:46px;height:30px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>5학년 1학기 수학 1단원</p><h1>자연수의 혼합 계산</h1></div>
+<nav aria-label="페이지 안내"><a href="#order">순서 눌러 보기</a><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ra" viewBox="0 0 40 26"><path d="M11 13L1 4q4 9 0 18zM29 13l10-9q-4 9 0 18z" fill="#b01c38"/><circle cx="20" cy="13" r="11.5" fill="#e8304f"/><path d="M12 8q8 6 16 0M10 15q10 7 20 0" fill="none" stroke="#fff" stroke-width="2.4" opacity=".75"/></symbol><symbol id="gr" viewBox="0 0 40 26"><path d="M11 13L1 4q4 9 0 18zM29 13l10-9q-4 9 0 18z" fill="#55309f"/><circle cx="20" cy="13" r="11.5" fill="#7a4fd0"/><path d="M12 8q8 6 16 0M10 15q10 7 20 0" fill="none" stroke="#fff" stroke-width="2.4" opacity=".75"/></symbol></defs></svg>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<b>괄호가 있을 때와 없을 때</b><div class="pick w" id="mode"></div>
+<b>딸기 사탕</b><div class="pick" id="pa"></div>
+<b>포도 사탕</b><div class="pick" id="pb"></div>
+<b>봉지 수</b><div class="pick" id="pc"></div>
+</div>
+</div>
+</section>
+
+<style>
+#order .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px 48px;margin-top:20px}
+#ex{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font:400 clamp(30px,5vw,46px)/1.2 Jua,sans-serif;min-height:132px;align-content:center}
+#ex button{font:inherit;width:58px;height:58px;padding:0;background:var(--field);border-color:var(--field);color:var(--onfield)}
+#om{font-weight:700;min-height:3.4em}
+#hist{list-style:none;padding:0;margin:0;font-size:19px;font-weight:700;min-height:190px}#hist li{padding:4px 0}
+@media(max-width:640px){#order .in{grid-template-columns:minmax(0,1fr)}#ex button{width:50px;height:50px}#hist{min-height:0}}
+</style>
+<section class="band" id="order" style="padding-bottom:0">
+<h2>먼저 계산할 기호를 눌러 보세요</h2>
+<div class="in"><div><div class="pick" id="es"></div><div id="ex"></div><p id="om" role="status"></p><button type="button" id="er">이 식 다시 하기</button></div>
+<ul id="hist"></ul></div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lines{list-style:none;padding:0;margin:8px 0 14px;font-size:20px;font-weight:700}.lines li{padding:4px 0}.lines mark,#hist mark{background:var(--field);color:var(--onfield);border-radius:8px;padding:2px 6px}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">“곱셈 먼저”를 외우게 하기 전에 장면으로 까닭을 보여 주세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>왜 곱셈을 먼저 할까</h3><p class="speech">“사탕 2개가 있는데, 3개씩 든 봉지를 4개 더 받았어. 모두 몇 개야?”</p></div>
+<div><p>2 + 3 × 4에서 3 × 4는 ‘3개씩 4봉지’라는 한 덩어리입니다. 봉지에 든 사탕부터 세어야 낱개와 더할 수 있어요.</p><div class="plates" style="min-height:0;justify-content:flex-start;margin:12px 0"><svg class="g" aria-hidden="true"><use href="#ra"/></svg><svg class="g" aria-hidden="true"><use href="#ra"/></svg><span class="x">+</span><div class="plate"><svg class="g" aria-hidden="true"><use href="#gr"/></svg><svg class="g" aria-hidden="true"><use href="#gr"/></svg><svg class="g" aria-hidden="true"><use href="#gr"/></svg></div><div class="plate"><svg class="g" aria-hidden="true"><use href="#gr"/></svg><svg class="g" aria-hidden="true"><use href="#gr"/></svg><svg class="g" aria-hidden="true"><use href="#gr"/></svg></div><div class="plate"><svg class="g" aria-hidden="true"><use href="#gr"/></svg><svg class="g" aria-hidden="true"><use href="#gr"/></svg><svg class="g" aria-hidden="true"><use href="#gr"/></svg></div><div class="plate"><svg class="g" aria-hidden="true"><use href="#gr"/></svg><svg class="g" aria-hidden="true"><use href="#gr"/></svg><svg class="g" aria-hidden="true"><use href="#gr"/></svg></div></div><ul class="lines"><li>2 + <mark>3 × 4</mark></li><li>= 2 + 12 = 14</li></ul><dl><dt>자주 하는 실수</dt><dd>앞에서부터 계산해 5 × 4 = 20이라고 합니다. 그러면 낱개 2개까지 봉지마다 들어간 셈이 돼요.</dd><dt>알아들었는지 확인하기</dt><dd>“2 + 3 × 4를 덧셈으로만 쓰면?” 2 + 3 + 3 + 3 + 3이라고 쓰면 이해한 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>같은 편끼리는 앞에서부터</h3><p class="speech">“버스에 32명이 타고 있었어. 15명이 내리고 8명이 탔어. 지금 몇 명이야?”</p></div>
+<div><p>덧셈과 뺄셈만 있으면 일이 일어난 순서대로, 앞에서부터 계산합니다. 곱셈과 나눗셈만 있을 때도 같아요.</p><ul class="lines"><li><mark>32 − 15</mark> + 8 = 17 + 8 = 25</li><li><mark>24 ÷ 4</mark> × 2 = 6 × 2 = 12</li></ul><dl><dt>자주 하는 실수</dt><dd>뒤의 15 + 8을 먼저 더해 32 − 23 = 9라고 합니다. 새로 탄 8명까지 내린 셈이 돼요.</dd><dt>알아들었는지 확인하기</dt><dd>“곱셈이 나눗셈보다 먼저야?” 아니에요. 둘은 같은 편이라 앞에 있는 것부터 합니다.</dd></dl></div></article>
+<article class="idea"><div><h3>괄호는 “이것부터 묶어서”</h3><p class="speech">“5000원으로 1200원짜리 떡볶이랑 800원짜리 어묵을 샀어. 얼마가 남을까?”</p></div>
+<div><p>산 것을 한꺼번에 묶어서 빼려면 괄호가 필요합니다. 괄호 안은 언제나 가장 먼저 계산해요.</p><ul class="lines"><li>5000 − <mark>(1200 + 800)</mark></li><li>= 5000 − 2000 = 3000</li></ul><dl><dt>자주 하는 실수</dt><dd>괄호를 빼고 5000 − 1200 + 800이라고 씁니다. 그러면 4600원이 되어 어묵값을 오히려 돌려받은 셈이에요.</dd><dt>알아들었는지 확인하기</dt><dd>“괄호가 없으면 어묵값은 어떻게 돼?” 더해진다고 답하면 괄호가 왜 필요한지 아는 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>섞여 있으면 이 순서로</h3><p class="speech">“묶인 것부터, 그다음 곱하기 나누기, 마지막에 더하기 빼기야.”</p></div>
+<div><p>한 번에 하나만 계산하고, 나머지는 그대로 내려 적게 해 주세요. 줄을 맞춰 쓰면 실수가 줄어듭니다.</p><ul class="lines"><li>30 − <mark>(5 + 7)</mark> × 2 ÷ 6</li><li>= 30 − <mark>12 × 2</mark> ÷ 6</li><li>= 30 − <mark>24 ÷ 6</mark></li><li>= <mark>30 − 4</mark></li><li>= 26</li></ul><dl><dt>자주 하는 실수</dt><dd>계산한 부분만 쓰고 나머지 수를 빠뜨립니다. 아직 계산하지 않은 수와 기호를 손가락으로 짚으며 옮겨 적게 하세요.</dd></dl></div></article>
+<article class="idea"><div><h3>이야기를 식 하나로 쓰기</h3><p class="speech">“먼저 두 번에 나눠서 풀어 봐. 그다음 두 식을 하나로 합쳐 보자.”</p></div>
+<div><p>문장제에서 식 하나로 쓰기가 어려우면, 나눠 푼 식을 거꾸로 끼워 넣으면 됩니다. 떡볶이 문제를 두 번에 나눠 풀면 이렇습니다.</p><ul class="lines"><li>1200 + 800 = <mark>2000</mark></li><li>5000 − <mark>2000</mark> = 3000</li></ul><p>두 번째 식의 2000 자리에 (1200 + 800)을 넣으면 5000 − (1200 + 800)이 됩니다.</p><dl><dt>자주 하는 실수</dt><dd>끼워 넣을 때 괄호를 빠뜨립니다. “먼저 계산한 식은 괄호로 싸서 넣는다”고 알려 주세요. 곱셈처럼 괄호가 없어도 먼저 계산하는 식이면 나중에 빼도 됩니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><p><a href="../yaksu/" style="color:inherit;font-size:17px;font-weight:700">다음 단원: 약수와 배수</a></p><p style="margin-top:12px">문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것
+const J=(n,y,x)=>n+('013678'.includes(String(n).slice(-1))?y:x);
+
+// ---------- 식 계산기: 식을 조각으로 나누고 한 번에 하나씩 계산 ----------
+const tok=s=>s.match(/\d+|[-+×÷()]/g).map(x=>/\d/.test(x)?+x:x);
+const isOp=x=>typeof x==='string'&&'+-×÷'.includes(x), pr=o=>'×÷'.includes(o)?2:1;
+const fmt=t=>t.join(' ').replace(/\( /g,'(').replace(/ \)/g,')').replace(/-/g,'−');
+// 지금 계산할 수 없는 까닭: p 괄호, m 곱셈·나눗셈이 먼저, s 앞에서부터. 빈 문자열이면 계산해도 된다
+const why=(t,i)=>{
+  if(typeof t[i-1]!=='number'||typeof t[i+1]!=='number')return'p';
+  const l=t[i-2],r=t[i+2];
+  if(isOp(l)&&pr(l)>=pr(t[i]))return pr(l)>pr(t[i])?'m':'s';
+  return isOp(r)&&pr(r)>pr(t[i])?'m':'';
+};
+const val=(a,o,b)=>o==='+'?a+b:o==='-'?a-b:o==='×'?a*b:a/b;
+const run=(t,i)=>{
+  const n=[...t.slice(0,i-1),val(t[i-1],t[i],t[i+1]),...t.slice(i+2)],j=i-1;
+  if(n[j-1]==='('&&n[j+1]===')')n.splice(j-1,3,n[j]);
+  return n;
+};
+// 학교에서 배우는 순서로 다음에 계산할 자리
+const nextOp=t=>{
+  let d=0,best=-1,score=-1;
+  t.forEach((x,i)=>{if(x==='(')d++;else if(x===')')d--;else if(isOp(x)&&!why(t,i)&&d*10+pr(x)>score){score=d*10+pr(x);best=i}});
+  return best;
+};
+const calc=s=>{let t=tok(s);while(t.length>1)t=run(t,nextOp(t));return t[0]};
+const steps=s=>{
+  let t=tok(s);const out=[];
+  while(t.length>1){
+    const i=nextOp(t),p=t[i-2]==='(',o=t[i],v=val(t[i-1],o,t[i+1]),e=fmt(t.slice(i-1,i+2)),n=run(t,i);
+    out.push(`${p?'괄호 안을 먼저 계산해요.':pr(o)===2?(t.some(x=>x==='+'||x==='-')?'덧셈, 뺄셈보다 먼저 계산해요.':'앞에서부터 계산해요.'):n.length>1?'앞에서부터 계산해요.':'마지막 계산이에요.'} <b>${e} = ${v}</b>${n.length>1?`<br>남은 식: <b>${fmt(n)}</b>`:''}`);t=n;
+  }
+  return out;
+};
+
+// ---------- 사탕 봉지 ----------
+const cd=(k,n)=>`<svg class="g" aria-hidden="true"><use href="#${k}"/></svg>`.repeat(n);
+const A={a:2,b:3,c:4,m:0};
+function lab(){
+  const{a,b,c,m}=A;
+  $('plates').innerHTML=m?`<div class="plate">${cd('ra',a)}${cd('gr',b)}</div>`.repeat(c):`${cd('ra',a)}<span class="x">+</span>`+`<div class="plate">${cd('gr',b)}</div>`.repeat(c);
+  $('say').textContent=m?`(${a} + ${b}) × ${c} = ${a+b} × ${c} = ${(a+b)*c}. 딸기와 포도를 함께 넣은 봉지가 ${c}개예요.`:`${a} + ${b} × ${c} = ${a} + ${b*c} = ${a+b*c}. 딸기 사탕은 봉지 밖에 따로 있어요.`;
+  $('mode').innerHTML=[`${a} + ${b} × ${c}`,`(${a} + ${b}) × ${c}`].map((x,i)=>`<button type="button" data-m="${i}" aria-pressed="${i===m}">${x}</button>`).join('');
+  for(const k of'abc')$('p'+k).innerHTML=[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" aria-pressed="${n===A[k]}">${n}</button>`).join('');
+}
+$('mode').onclick=e=>{const m=e.target.dataset.m;if(m){A.m=+m;lab();$('mode').children[m].focus()}};
+for(const k of'abc')$('p'+k).onclick=e=>{const n=+e.target.dataset.n;if(n){A[k]=n;lab();$('p'+k).children[n-1].focus()}};
+lab();
+
+// ---------- 순서 눌러 보기 ----------
+const EX=['12 + 6 × 3','40 - 18 + 7','36 ÷ 4 × 3','50 - (8 + 6) × 3','9 + 24 ÷ (11 - 3) × 5'];
+let ei=3,et=tok(EX[3]),eh=[];
+const MSG={p:'괄호가 아직 남아 있어요. 괄호 안을 먼저 계산해야 이 기호를 쓸 수 있어요.',m:'바로 옆에 곱셈이나 나눗셈이 있어요. 그 덩어리부터 계산해 보세요.',s:'같은 편끼리는 앞에서부터예요. 앞에 있는 기호를 먼저 눌러 보세요.'};
+const NAME={'+':'더하기','-':'빼기','×':'곱하기','÷':'나누기'};
+function order(m){
+  $('es').innerHTML=EX.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===ei}" aria-label="${i+1}번 식">${i+1}</button>`).join('');
+  $('ex').innerHTML=et.map((x,i)=>isOp(x)?`<button type="button" data-i="${i}" aria-label="${NAME[x]}">${x==='-'?'−':x}</button>`:`<span>${x}</span>`).join('');
+  $('hist').innerHTML=eh.map((x,i)=>`<li>${i?'= ':''}${x}</li>`).join('')+`<li>${eh.length?'= ':''}${fmt(et)}</li>`;
+  $('om').textContent=et.length===1?`다 했어요! 답은 ${J(et[0],'이에요','예요')}.`:m||'어떤 기호부터 계산해야 할까요?';
+}
+const pickEx=i=>{ei=i;et=tok(EX[i]);eh=[];order()};
+$('es').onclick=e=>{const i=e.target.dataset.i;if(i){pickEx(+i);$('es').children[i].focus()}};
+$('er').onclick=()=>pickEx(ei);
+$('ex').onclick=e=>{
+  const i=+(e.target.closest('button')?.dataset.i??-1);if(i<0)return;
+  const w=why(et,i);if(w){order(MSG[w]);$('ex').querySelector(`[data-i="${i}"]`).focus();return}
+  const v=val(et[i-1],et[i],et[i+1]);
+  eh.push(`${fmt(et.slice(0,i-1))} <mark>${fmt(et.slice(i-1,i+2))}</mark> ${fmt(et.slice(i+2))}`.replace('( ','(').replace(' )',')'));
+  const said=`${fmt(et.slice(i-1,i+2))} = ${v}. 맞아요!`;et=run(et,i);order(said);($('ex').querySelector('button')||$('er')).focus();
+};
+order();
+
+// ---------- 문제: v는 숫자 세트, e는 식. 답과 풀이는 식에서 계산 ----------
+const same='두 수를 먼저 묶어서 계산했네요. 괄호가 없으면 앞에서부터 차례로 계산해요.', left='앞에서부터 차례로 계산했네요. 곱셈이나 나눗셈을 먼저 해야 해요.', nop='괄호를 못 본 것 같아요. 괄호 안을 가장 먼저 계산해요.';
+const far='맨 앞에 있지만 뺄셈과 덧셈은 나중이에요. 괄호나 곱셈, 나눗셈이 있는지 먼저 찾아보세요.';
+const Q=[
+{k:'덧셈과 뺄셈',v:[[32,15,8],[45,18,6],[50,27,9]],e:(a,b,c)=>`${a} - ${b} + ${c}`,w:(a,b,c)=>({[a-b-c]:same}),tip:(a,b,c)=>`“${a}명 있는 버스에서 ${b}명이 내리고 ${c}명이 탔어. 순서대로 말해 볼까?”`},
+{k:'곱셈과 나눗셈',v:[[48,6,2],[36,4,3],[60,5,4]],e:(a,b,c)=>`${a} ÷ ${b} × ${c}`,w:(a,b,c)=>({[a/(b*c)]:same}),tip:()=>'“곱셈과 나눗셈은 같은 편이야. 그럼 어느 쪽부터 할까?”'},
+{k:'괄호가 있는 식',v:[[40,12,9],[52,17,8],[63,25,14]],e:(a,b,c)=>`${a} - (${b} + ${c})`,w:(a,b,c)=>({[a-b+c]:nop}),tip:(a,b,c)=>`“${a}개 중에서 ${b}개랑 ${c}개를 한꺼번에 줬어. 먼저 뭘 알아야 할까?”`},
+{k:'곱셈이 섞인 식',v:[[30,4,5,7],[50,6,7,12],[45,3,8,6]],e:(a,b,c,d)=>`${a} - ${b} × ${c} + ${d}`,w:(a,b,c,d)=>({[(a-b)*c+d]:left,[a-b*c-d]:'곱셈은 잘했어요. 남은 뺄셈과 덧셈은 앞에서부터 해요.'}),tip:(a,b,c)=>`“${b}개씩 ${c}묶음이 한 덩어리야. 덩어리에 동그라미를 쳐 볼까?”`},
+{k:'나눗셈이 섞인 식',v:[[24,36,6,5],[28,42,7,9],[36,27,9,6]],e:(a,b,c,d)=>`${a} + ${b} ÷ ${c} - ${d}`,w:(a,b,c,d)=>({[(a+b)/c-d]:left}),tip:()=>'“나눗셈 양옆의 두 수만 먼저 묶어 볼까? 나머지는 그대로 내려 적자.”'},
+{k:'괄호와 곱셈',v:[[7,12,5,6],[6,15,8,9],[8,11,6,7]],e:(a,b,c,d)=>`${a} × (${b} - ${c}) + ${d}`,w:(a,b,c,d)=>({[a*b-c+d]:nop,[a*(b-c+d)]:'괄호 안은 잘했어요. 그다음은 덧셈보다 곱셈이 먼저예요.'}),tip:(a,b,c)=>`“(${b} − ${c})${J(c,'을','를').slice(-1)} 계산하면 수 하나가 돼. 그 수로 바꿔서 다시 써 볼까?”`},
+{k:'모두 섞인 식',v:[[20,'+',14,'-',8,5,3],[35,'-',4,'+',8,6,9],[15,'+',20,'-',12,9,6]],e:(a,o,b,q,c,d,f)=>`${a} ${o} (${b} ${q} ${c}) × ${d} ÷ ${f}`,w:(a,o,b,q,c,d,f)=>({[val(a,o,val(b,q,c))*d/f]:'괄호 안은 잘했어요. 그다음은 곱셈과 나눗셈이 먼저예요.'}),tip:()=>'“계산할 차례마다 번호를 붙여 볼까? 1번은 어디야?”'},
+{k:'가장 먼저 계산할 곳',v:[['25 - 3 × (4 + 2) ÷ 9',['25 − 3','3 × 4','4 + 2'],[far,nop]],['40 - 2 × (9 - 3) ÷ 4',['40 − 2','2 × 9','9 − 3'],[far,nop]],['18 + 24 ÷ 6 × 2',['18 + 24','6 × 2','24 ÷ 6'],[far,'곱셈과 나눗셈은 같은 편이에요. 앞에 있는 나눗셈을 먼저 해요.']]],
+ e:s=>s,o:(s,o)=>[o[1],o[2],o[0]],ans:(s,o)=>o[2],ask:s=>`${fmt(tok(s))}에서 가장 먼저 계산해야 하는 곳을 고르세요.`,w:(s,o,m)=>({[o[0]]:m[0],[o[1]]:m[1]}),tip:()=>'“괄호가 있어? 없으면 곱셈이나 나눗셈이 있어?” 차례로 물어봐 주세요.'},
+{k:'사탕 포장하기',v:[[50,6,7,8],[60,8,6,5],[45,4,9,7]],u:'개',e:(a,b,c,d)=>`${a} - ${b} × ${c} + ${d}`,ask:(a,b,c,d)=>`사탕이 ${a}개 있습니다. 한 봉지에 ${b}개씩 ${c}봉지를 포장해서 선물하고, 사탕 ${J(d,'개','개')}를 새로 받았습니다. 지금 사탕은 몇 개인가요?`,
+ w:(a,b,c,d)=>({[a-b*c]:`포장하고 남은 사탕이에요. 새로 받은 ${d}개도 더해 주세요.`,[b*c]:'선물한 사탕의 수예요. 처음 있던 사탕에서 빼 보세요.',[a-b*c-d]:'새로 받은 사탕은 빼지 말고 더해야 해요.',[(a-b)*c+d]:left}),tip:()=>'“선물한 사탕은 모두 몇 개야? 그걸 식으로 쓰면?” 한 덩어리씩 식으로 옮기게 해 주세요.'},
+{k:'거스름돈',v:[[10000,800,700,5],[10000,900,600,4],[20000,1200,800,6]],u:'원',e:(a,b,c,d)=>`${a} - (${b} + ${c}) × ${d}`,ask:(a,b,c,d)=>`${b}원짜리 볼펜 1자루와 ${c}원짜리 공책 1권을 한 세트로 묶어 팝니다. ${d}세트를 사고 ${a}원을 냈다면 거스름돈은 얼마인가요?`,
+ w:(a,b,c,d)=>({[(b+c)*d]:'물건값을 구했네요. 낸 돈에서 빼면 거스름돈이에요.',[a-b+c*d]:'볼펜과 공책을 괄호로 묶어야 세트가 돼요.',[a-b-c*d]:`볼펜은 1자루만 산 셈이 됐어요. ${d}세트면 볼펜도 ${d}자루예요.`,[a-b-c]:`1세트만 샀을 때의 거스름돈이에요. ${d}세트를 샀어요.`}),tip:()=>'“한 세트는 얼마야? 그걸 구한 식을 괄호로 싸 볼까?”'}
+];
+// 따로 정하지 않은 질문, 답, 풀이는 식에서 만든다
+Q.forEach(q=>{
+  q.ans??=(...p)=>calc(q.e(...p));q.ask??=(...p)=>`${fmt(tok(q.e(...p)))}을 계산하세요.`.replace(/(\d+)(\)?)을 계산/,(m,n,c)=>J(n,'@','#').replace('@',c+'을 계산').replace('#',c+'를 계산'));
+  q.steps=(...p)=>{const e=q.e(...p),s=steps(e);return q.o?[s[0]]:q.u?[`식 하나로 쓰면 <b>${fmt(tok(e))}</b>`,...s,`답은 ${calc(e)}${q.u}예요.`.replace('개예요','개예요').replace('원예요','원이에요')]:s};
+});
+// ---------- 상태 ----------
+const KEY='honhap-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+function grade(q,p,raw){
+  const ans=q.ans(...p),W=q.w(...p);
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,'맞았어요! 계산 순서를 잘 찾았어요.']:[0,W[raw]]}
+  const got=(raw.replace(/,/g,'').match(/\d+/g)||[]).map(Number);
+  if(!got.length)return[0,'답을 숫자로 써 주세요.'];
+  if(got.length>1)return[0,'계산한 답만 수 하나로 써 주세요.'];
+  return got[0]===ans?[1,'맞았어요! 순서대로 잘 계산했네요.']:[0,W[got[0]]||'순서나 계산을 다시 살펴보세요. 풀이를 한 단계만 열어 봐도 좋아요.'];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').textContent=r.m;$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${x}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+function show(){
+  const q=Q[S.c],p=P(),r=rec();
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').textContent=q.ask(...p);$('tip').textContent=q.tip(...p);
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}>${x}</label>`).join('')}</div>`
+   :`<input id="a" aria-label="답" inputmode="numeric" placeholder="답${q.u?' ('+q.u+')':''}">`)+'<button class="go">답 확인</button>';
+  if($('a'))$('a').value=r.a;
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=e.target.value;save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>
