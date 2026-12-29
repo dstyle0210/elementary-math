@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>초등 수학 함께 공부</title>
-<meta name="description" content="초등 5학년 1학기와 2학기 수학을 집에서 함께 공부하는 곳. 엄마가 아이에게 설명하는 말과 단계별 풀이가 있는 문제를 단원별로 모았습니다.">
+<meta name="description" content="초등 1학년부터 6학년까지, 학기마다 무엇을 배우는지 보고 집에서 함께 공부하는 곳. 5학년은 설명과 문제가 모두 있습니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dstyle0210.github.io/elementary-math/">
-<meta property="og:title" content="초등 수학 함께 공부: 5학년 1학기, 2학기">
-<meta property="og:description" content="그림으로 이해하고, 엄마 말로 설명하고, 단계별 풀이로 문제까지. 회원가입 없이 무료로 풀어 보세요.">
+<meta property="og:title" content="초등 수학 함께 공부: 1학년부터 6학년까지">
+<meta property="og:description" content="초등 1학년부터 6학년까지, 학기마다 무엇을 배우는지 보고 집에서 함께 공부하는 곳. 5학년은 설명과 문제가 모두 있습니다.">
 <meta property="og:image" content="https://dstyle0210.github.io/elementary-math/preview.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
@@ -36,69 +36,32 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 .pic .nl{width:min(100%,360px)}.nl text{fill:var(--ink);font:700 18px "Noto Sans KR",sans-serif}.ar{display:grid;border:2.5px solid var(--ink);width:min(100%,210px)}.ar i{border:1px solid var(--ink);aspect-ratio:1}.ar .q{background:light-dark(#ffe9a8,#5a4a12)}.ar .r{background:light-dark(#c9dbff,#294d9e)}.ar .z{background:light-dark(#ff8f5a,#b5501e)}.st{display:flex;gap:10px;align-items:end}.st span{display:grid;gap:3px;width:42px}.st i{height:18px;border:2px solid var(--ink);border-radius:5px;background:light-dark(#8fe0c4,#1c6650)}.st .x{background:light-dark(#ffb65c,#a85208)}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(max-width:640px){.two{grid-template-columns:1fr}.pic{min-height:0}}
+.fr{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;line-height:1.15;font-size:.86em;margin:-2px 3px}.fr i{font-style:normal;padding:1px 5px}.fr i:first-child{border-bottom:2px solid currentColor}
+.ko{color:var(--on)}.ko a{color:inherit;font-weight:700}
+.hak{display:grid;grid-template-columns:1fr 1fr}.hak section{color:var(--on);padding:clamp(24px,3.4vw,44px) max(5vw,16px)}.hak h2{font-size:clamp(32px,4.4vw,46px)}.hak p{margin:6px 0 18px}
+.sem{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px}
+.sem a{display:block;text-decoration:none;color:inherit;border:2.5px solid var(--on);border-radius:16px;padding:10px 16px 12px;font:400 27px/1.25 Jua,"Noto Sans KR",sans-serif}.sem small{display:block;font:700 15px/1.5 "Noto Sans KR",sans-serif}
+.sem .ok{background:var(--on);color:light-dark(#fff,#2f1a14)}.sem a:hover{text-decoration:underline}.sem a:focus-visible{outline:3px solid var(--on);outline-offset:3px}
+.ready{display:inline-block;background:var(--card);color:var(--ink);border-radius:14px;padding:10px 18px;margin-top:18px;font-weight:700}
+.dan{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.dan li{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-top:2px solid var(--line)}.dan li:nth-child(-n+2){border-top:0}.dan>li>b{font:400 34px/1.1 Jua,sans-serif}.dan h2{font-size:26px;margin-bottom:6px}.dan .ex{display:block;font-weight:700;margin-top:6px}
+.mv{display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:700;margin-bottom:12px}.mv a{color:inherit;padding:8px 0}
+@media(max-width:700px){.hak,.dan{grid-template-columns:1fr}.dan li:nth-child(2){border-top:2px solid var(--line)}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<radialGradient id="o" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffc04d"/><stop offset="1" stop-color="#ef7a08"/></radialGradient>
-<symbol id="gyul" viewBox="0 0 26 28"><ellipse cx="13" cy="17" rx="12" ry="10.5" fill="url(#o)"/><path d="M13 8c1-5 5-7 9-6-1 4-4 6-9 6z" fill="#2f8a4e"/><circle cx="13" cy="8.4" r="1.6" fill="#17603a"/></symbol>
-<symbol id="ra" viewBox="0 0 40 26"><path d="M11 13L1 4q4 9 0 18zM29 13l10-9q-4 9 0 18z" fill="#b01c38"/><circle cx="20" cy="13" r="11.5" fill="#e8304f"/><path d="M12 8q8 6 16 0M10 15q10 7 20 0" fill="none" stroke="#fff" stroke-width="2.4" opacity=".75"/></symbol>
-<symbol id="gr" viewBox="0 0 40 26"><path d="M11 13L1 4q4 9 0 18zM29 13l10-9q-4 9 0 18z" fill="#55309f"/><circle cx="20" cy="13" r="11.5" fill="#7a4fd0"/><path d="M12 8q8 6 16 0M10 15q10 7 20 0" fill="none" stroke="#fff" stroke-width="2.4" opacity=".75"/></symbol>
-<symbol id="fl" viewBox="0 0 60 60"><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(0 30 30)"/><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(72 30 30)"/><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(144 30 30)"/><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(216 30 30)"/><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(288 30 30)"/><circle cx="30" cy="30" r="7.5" fill="#ffd33d" stroke="#d9a400" stroke-width="1.5"/></symbol>
-</defs></svg>
 <header class="band">
 <h1>초등 수학 함께 공부</h1>
-<p>그림으로 뜻을 알고, 엄마가 읽어 줄 말로 설명하고, 문제 10개를 단계별 풀이와 함께 풀어요. 5학년 <a href="#t1">1학기</a>와 <a href="#t2">2학기</a> 열두 단원이 모두 있어요.</p>
+<p>학년과 학기를 고르면 어떤 단원을 배우는지 볼 수 있어요. 지금은 5학년에서 그림 설명과 문제까지 공부할 수 있고, 다른 학년은 준비중이에요.</p>
 <p style="margin-top:18px"><a class="ihae" href="ihae/">수학이해하기</a></p>
 </header>
-<main>
-<div class="band term" id="t1"><h2>5학년 1학기</h2></div>
-<div class="two">
-<a href="honhap/" class="a"><p>1단원</p><h3>자연수의 혼합 계산</h3><p>왜 곱셈을 먼저 할까요? 사탕 봉지로 알아봐요.</p><div class="pic" id="p1" aria-hidden="true"></div><p class="done" data-key="honhap-v1"></p><span class="go">1단원 공부하기</span></a>
-<a href="yaksu/" class="b"><p>2단원</p><h3>약수와 배수</h3><p>귤 12개를 남김없이 나누려면 접시가 몇 개일까요?</p><div class="pic" id="p2" aria-hidden="true"></div><p class="done" data-key="yaksu-v1"></p><span class="go">2단원 공부하기</span></a>
-<a href="daeeung/" class="c"><p>3단원</p><h3>대응 관계</h3><p>꽃이 늘면 꽃잎은 어떻게 늘어날까요?</p><div class="pic" id="p3" aria-hidden="true"></div><p class="done" data-key="daeeung-v1"></p><span class="go">3단원 공부하기</span></a>
-<a href="yakbun/" class="d"><p>4단원</p><h3>약분과 통분</h3><p>잘게 잘라도 크기가 같은 까닭을 종이띠로 봐요.</p><div class="pic" id="p4" aria-hidden="true"></div><p class="done" data-key="yakbun-v1"></p><span class="go">4단원 공부하기</span></a>
-<a href="bunsu/" class="e"><p>5단원</p><h3>분수의 덧셈과 뺄셈</h3><p>조각 크기가 다르면 어떻게 더할까요?</p><div class="pic" id="p5" aria-hidden="true"></div><p class="done" data-key="bunsu-v1"></p><span class="go">5단원 공부하기</span></a>
-<a href="dagak/" class="f"><p>6단원</p><h3>다각형의 둘레와 넓이</h3><p>도형을 자르고 붙이면 공식이 보여요.</p><div class="pic" id="p6" aria-hidden="true"></div><p class="done" data-key="dagak-v1"></p><span class="go">6단원 공부하기</span></a>
-</div>
-<div class="band term" id="t2"><h2>5학년 2학기</h2></div>
-<div class="two">
-<a href="beomwi/" class="g"><p>1단원</p><h3>수의 범위와 올림·버림·반올림</h3><p>딱 120 cm인 아이는 놀이 기구를 탈 수 있을까요?</p><div class="pic" id="p7" aria-hidden="true"></div><p class="done" data-key="beomwi-v1"></p><span class="go">1단원 공부하기</span></a>
-<a href="bunsugop/" class="h"><p>2단원</p><h3>분수의 곱셈</h3><p>곱했는데 왜 작아질까요? 겹친 칸을 세어 봐요.</p><div class="pic" id="p8" aria-hidden="true"></div><p class="done" data-key="bunsugop-v1"></p><span class="go">2단원 공부하기</span></a>
-<a href="hapdong/" class="i"><p>3단원</p><h3>합동과 대칭</h3><p>접으면 딱 겹치고, 돌려도 딱 겹쳐요.</p><div class="pic" id="p9" aria-hidden="true"></div><p class="done" data-key="hapdong-v1"></p><span class="go">3단원 공부하기</span></a>
-<a href="sosugop/" class="j"><p>4단원</p><h3>소수의 곱셈</h3><p>소수점은 왜 그 자리에 찍을까요?</p><div class="pic" id="p10" aria-hidden="true"></div><p class="done" data-key="sosugop-v1"></p><span class="go">4단원 공부하기</span></a>
-<a href="yukmyeonche/" class="k"><p>5단원</p><h3>직육면체와 정육면체</h3><p>과자 상자를 펼치면 어떤 모양이 될까요?</p><div class="pic" id="p11" aria-hidden="true"></div><p class="done" data-key="yukmyeonche-v1"></p><span class="go">5단원 공부하기</span></a>
-<a href="pyeonggyun/" class="l"><p>6단원</p><h3>평균과 가능성</h3><p>많은 쪽에서 덜어 고르게 만들면 평균이에요.</p><div class="pic" id="p12" aria-hidden="true"></div><p class="done" data-key="pyeonggyun-v1"></p><span class="go">6단원 공부하기</span></a>
-</div>
+<main class="hak">
+<section class="a"><h2>1학년</h2><p>수를 세고, 처음으로 더하고 빼요.</p><div class="sem"><a href="1-1/" aria-label="1학년 1학기, 준비중">1학기<small>준비중</small></a><a href="1-2/" aria-label="1학년 2학기, 준비중">2학기<small>준비중</small></a></div></section>
+<section class="b"><h2>2학년</h2><p>곱셈구구를 외우고, 길이와 시각을 배워요.</p><div class="sem"><a href="2-1/" aria-label="2학년 1학기, 준비중">1학기<small>준비중</small></a><a href="2-2/" aria-label="2학년 2학기, 준비중">2학기<small>준비중</small></a></div></section>
+<section class="c"><h2>3학년</h2><p>나눗셈과 분수, 소수를 처음 만나요.</p><div class="sem"><a href="3-1/" aria-label="3학년 1학기, 준비중">1학기<small>준비중</small></a><a href="3-2/" aria-label="3학년 2학기, 준비중">2학기<small>준비중</small></a></div></section>
+<section class="d"><h2>4학년</h2><p>큰 수를 계산하고, 각도와 도형을 배워요.</p><div class="sem"><a href="4-1/" aria-label="4학년 1학기, 준비중">1학기<small>준비중</small></a><a href="4-2/" aria-label="4학년 2학기, 준비중">2학기<small>준비중</small></a></div></section>
+<section class="e"><h2>5학년</h2><p>분수와 소수를 곱하고, 넓이를 구해요.</p><div class="sem"><a href="5-1/" class="ok" aria-label="5학년 1학기, 공부하기">1학기<small>공부하기</small></a><a href="5-2/" class="ok" aria-label="5학년 2학기, 공부하기">2학기<small>공부하기</small></a></div></section>
+<section class="f"><h2>6학년</h2><p>비와 비율, 원과 입체도형을 배워요.</p><div class="sem"><a href="6-1/" aria-label="6학년 1학기, 준비중">1학기<small>준비중</small></a><a href="6-2/" aria-label="6학년 2학기, 준비중">2학기<small>준비중</small></a></div></section>
 </main>
 <footer class="band"><p>회원가입 없이 무료로 쓸 수 있습니다. 푼 기록은 이 기기의 브라우저에만 남습니다.</p></footer>
-<script>
-{
-const pic=(k,n)=>`<svg viewBox="${k==='gyul'?'0 0 26 28':'0 0 40 26'}"><use href="#${k}"/></svg>`.repeat(n);
-const bag=(k,n)=>`<span class="bag">${pic(k,n)}</span>`;
-document.getElementById('p1').innerHTML=pic('ra',2)+'<b>+</b>'+bag('gr',3).repeat(4);
-document.getElementById('p2').innerHTML=bag('gyul',3).repeat(4);
-document.getElementById('p3').innerHTML='<svg class="fl" viewBox="0 0 60 60"><use href="#fl"/></svg>'.repeat(3)+'<b>× 5</b>';
-const bars=a=>`<span class="bars">${a.map(c=>`<span>${c.map(x=>`<i class="${x}"></i>`).join('')}</span>`).join('')}</span>`,on=(c,n,d)=>Array.from({length:d},(_,i)=>i<n?c:'');
-document.getElementById('p4').innerHTML=bars([on('y',1,2),on('y',2,4),on('y',4,8)]);
-document.getElementById('p5').innerHTML=bars([on('v',1,2),on('t',1,3),['v','v','v','t','t','']]);
-document.getElementById('p6').innerHTML='<svg class="sh" viewBox="0 0 250 126"><g stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"><path d="M63 3h184l-60 120z" fill="light-dark(#ffd970,#7a5c0a)"/><path d="M63 3l124 120H3z" fill="light-dark(#7ed69b,#1f6b3b)"/><path d="M63 3v120" fill="none" stroke-dasharray="6 5"/></g></svg>';
-const put=(k,h)=>document.getElementById('p'+k).innerHTML=h,S='stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"';
-put(7,`<svg class="nl" viewBox="0 0 360 84"><path d="M6 46h348" ${S}/>${[118,119,120,121,122,123].map((n,i)=>`<path d="M${30+i*60} 39v14" ${S}/><text x="${30+i*60}" y="76" text-anchor="middle">${n}</text>`).join('')}<path d="M150 24h200" stroke="light-dark(#ff9a76,#c25a34)" stroke-width="13"/><path d="M150 24h200M342 16l10 8-10 8M150 24v22" fill="none" ${S}/><circle cx="150" cy="24" r="9" fill="var(--ink)"/></svg>`);
-const ar=(R,C,a,c)=>`<span class="ar" style="grid-template-columns:repeat(${C},1fr)">${Array.from({length:R*C},(_,i)=>{const y=i/C<a,x=i%C<c;return`<i class="${x&&y?'z':x?'r':y?'q':''}"></i>`}).join('')}</span>`;
-put(8,ar(3,5,2,4));
-put(9,`<svg class="sh" viewBox="0 0 260 130"><path d="M130 14L62 40l28 28-56 48h96z" fill="light-dark(#f5a6df,#82296b)" ${S}/><path d="M130 14l68 26-28 28 56 48h-96z" fill="light-dark(#ffd970,#7a5c0a)" ${S}/><path d="M130 2v126" stroke="light-dark(#1d3f8f,#a9c2ff)" stroke-width="4" stroke-dasharray="10 6"/></svg>`);
-put(10,ar(10,10,3,4));
-put(11,`<svg class="sh" viewBox="0 0 260 130"><g ${S}><path d="M60 45h110v76H60z" fill="light-dark(#e8b27a,#7a4a1c)"/><path d="M60 45l36-36h110l-36 36z" fill="light-dark(#ffe08a,#7a5c0a)"/><path d="M170 45l36-36v76l-36 36z" fill="light-dark(#8fd3e8,#1d6078)"/><path d="M96 9v76h110M96 85l-36 36" fill="none" stroke-dasharray="6 6"/></g></svg>`);
-put(12,`<span class="st">${[3,5,7].map(n=>`<span>${Array.from({length:n},(_,i)=>`<i class="${n-i>5?'x':''}"></i>`).join('')}</span>`).join('')}</span><b>→ 5</b>`);
-// 이 기기에서 맞힌 문제 수: 각 단원 페이지가 저장한 기록을 읽기만 한다
-const show=()=>document.querySelectorAll('.done').forEach(e=>{
-  let n=0;
-  try{const s=JSON.parse(localStorage.getItem(e.dataset.key));n=s.v.filter((v,i)=>s.q[i+'-'+v]?.ok).length}catch{}
-  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'문제 10개가 기다리고 있어요';
-});
-show();addEventListener('pageshow',show);
-}
-</script>
 </body>
 </html>
