@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>다각형의 둘레와 넓이 함께 공부</title>
+<meta name="description" content="초등 5학년 1학기 6단원 다각형의 둘레와 넓이. 넓이 공식이 왜 그런지 도형을 자르고 붙이며 알아보고, 단계별 풀이가 있는 문제를 무료로 풀어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/dagak/">
+<meta property="og:title" content="다각형의 둘레와 넓이: 도형을 자르고 붙여 보고 문제 10개 풀기">
+<meta property="og:description" content="넓이 공식이 왜 그런지 도형을 자르고 붙이며 알아보고, 단계별 풀이가 있는 문제를 무료로 풀어 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/dagak/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1c11);--ink:light-dark(#0c2a18,#e7f8ec);--field:light-dark(#7ed69b,#1f6b3b);--onfield:light-dark(#0c2a18,#e7f8ec);--pale:light-dark(#e1f6e7,#12301d);--leaf:light-dark(#1d3f8f,#a9c2ff);--onleaf:light-dark(#fff,#0a1836);--line:light-dark(#9fcdae,#3d6e4d);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.gd{width:100%;height:auto;display:block}.vis .gd{max-width:420px}.g0{fill:none;stroke:var(--line);stroke-width:1}.s1{fill:var(--field);stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.s2{fill:light-dark(#ffd970,#7a5c0a);stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.gh{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:5 5}.h{stroke:var(--ink);stroke-width:2;stroke-dasharray:5 4}.ol{stroke-width:5}
+svg text{fill:var(--ink);font:700 15px "Noto Sans KR",sans-serif}.fg{max-width:100%;height:auto;display:block}#fig{margin-bottom:14px}
+.pair{display:grid;grid-template-columns:2fr 3fr;gap:12px;align-items:end}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>5학년 1학기 수학 6단원</p><h1>다각형의 둘레와 넓이</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<b>도형을 골라요</b><div class="pick" id="sh"></div><b id="bl"></b><div class="pick" id="bs"></div><b id="hl"></b><div class="pick" id="hs"></div><div id="tw"><b>윗변 (cm)</b><div class="pick" id="ts"></div></div><button type="button" class="go" id="cut"></button>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">공식을 외우기 전에 종이를 직접 자르고 붙여 보세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>둘레: 가장자리를 한 바퀴</h3><p class="speech">“꽃밭 가장자리에 울타리를 치려고 해. 한 바퀴 빙 돌면 몇 cm일까?”</p></div>
+<div><div class="vis" id="v0"></div><p>가로 6 cm, 세로 4 cm인 직사각형은 가로와 세로가 두 번씩 나오니 (6 + 4) × 2 = 20 cm입니다. 정다각형은 변의 길이가 모두 같으니 <b>한 변의 길이에 변의 수를 곱하면</b> 됩니다.</p><dl><dt>자주 하는 실수</dt><dd>숫자가 적힌 두 변만 더해 10 cm라고 합니다. 손가락으로 한 바퀴 돌며 지나간 변을 세게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“한 변이 3 cm인 정육각형은?” 3 × 6 = 18 cm라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>넓이: 1 cm² 타일이 몇 장</h3><p class="speech">“한 변이 1 cm인 타일로 바닥을 빈틈없이 덮으려면 몇 장이 필요할까?”</p></div>
+<div><div class="vis" id="v1"></div><p>한 줄에 6장씩 4줄이니 6 × 4 = 24장, 넓이는 24 cm²입니다. <b>직사각형의 넓이는 가로 × 세로</b>예요. 둘레는 가장자리의 길이, 넓이는 안쪽을 덮는 크기입니다.</p><dl><dt>자주 하는 실수</dt><dd>1 m²를 100 cm²라고 생각합니다. 가로로 100장, 세로로 100줄이니 10000 cm²예요.</dd><dt>알아들었는지 확인하기</dt><dd>“울타리를 칠 때는 둘레야, 넓이야? 잔디를 깔 때는?” 울타리는 둘레, 잔디는 넓이입니다.</dd></dl></div></article>
+<article class="idea"><div><h3>평행사변형: 잘라서 옮기면 직사각형</h3><p class="speech">“한쪽에 튀어나온 삼각형을 잘라서 반대쪽에 붙이면 무슨 모양이 될까?”</p></div>
+<div><div class="vis" id="v2"></div><p>옮겨 붙이면 가로가 밑변, 세로가 높이인 직사각형이 됩니다. 그래서 <b>밑변 × 높이</b>예요. 밑변 6 cm, 높이 4 cm이면 24 cm²입니다.</p><dl><dt>자주 하는 실수</dt><dd>비스듬한 변의 길이를 높이로 씁니다. 높이는 밑변에서 똑바로 세운 길이라고 알려 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“더 많이 기울이면 넓이가 달라질까?” 밑변과 높이가 같으면 그대로라고 답하면 이해한 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>삼각형: 두 개를 붙이면 평행사변형</h3><p class="speech">“똑같은 삼각형을 하나 더 만들어서 거꾸로 붙여 봐. 무슨 모양이야?”</p></div>
+<div><div class="vis" id="v3"></div><p>평행사변형이 됩니다. 삼각형은 그 절반이니 <b>밑변 × 높이 ÷ 2</b>예요. 밑변 6 cm, 높이 4 cm이면 6 × 4 ÷ 2 = 12 cm²입니다.</p><dl><dt>자주 하는 실수</dt><dd>2로 나누는 걸 잊습니다. “지금 구한 건 삼각형 몇 개의 넓이야?”라고 물어봐 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“왜 2로 나눠?” 두 개를 붙여서 구했기 때문이라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>마름모와 사다리꼴도 같은 방법으로</h3><p class="speech">“마름모를 딱 맞는 직사각형으로 둘러싸 봐. 마름모는 그중에 얼마만큼일까?”</p></div>
+<div><div class="vis" id="v4"></div><p>마름모는 두 대각선을 가로와 세로로 하는 직사각형의 절반입니다. 그래서 <b>한 대각선 × 다른 대각선 ÷ 2</b>예요. 사다리꼴은 똑같은 것 두 개를 붙이면 평행사변형이 되니 <b>(윗변 + 아랫변) × 높이 ÷ 2</b>입니다.</p><dl><dt>자주 하는 실수</dt><dd>사다리꼴에서 윗변과 아랫변 중 하나만 씁니다. 두 개를 붙인 평행사변형의 밑변을 손으로 짚어 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“공식을 잊어버리면 어떻게 할래?” 자르거나 붙여서 아는 모양으로 바꾼다고 답하면 최고의 답입니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../bunsu/">이전 단원: 분수의 덧셈과 뺄셈</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 모눈 위의 도형: 한 칸이 1 cm, 화면에서는 30 ----------
+const U=30,pt=a=>a.map(([x,y])=>`${x*U},${y*U}`).join(' ');
+const pg=(a,c)=>`<polygon points="${pt(a)}" class="${c}"/>`;
+const tx=(x,y,t)=>`<text x="${x*U}" y="${y*U}" text-anchor="middle">${t}</text>`;
+const ln=(x,y,X,Y)=>`<line x1="${x*U}" y1="${y*U}" x2="${X*U}" y2="${Y*U}" class="h"/>`;
+const grid=(w,h,s,l='')=>{let g='';for(let i=0;i<=w;i++)g+=`M${i*U} 0V${h*U}`;for(let i=0;i<=h;i++)g+=`M0 ${i*U}H${w*U}`;return`<svg class="gd" viewBox="-2 -2 ${w*U+4} ${h*U+4}" role="img" aria-label="${l}"><path d="${g}" class="g0"/>${s}</svg>`};
+// 도형마다 꼭짓점, 자르고 붙인 모습, 공식
+const SH=[
+ {t:'직사각형',f:(b,h)=>[pg([[1,1],[1+b,1],[1+b,1+h],[1,1+h]],'s1'),''],a:(b,h)=>b*h,e:(b,h)=>`가로 × 세로 = ${b} × ${h}`,j:'1 cm² 타일이 빈틈없이 깔려요.'},
+ {t:'평행사변형',f:(b,h,t,cut)=>cut?[pg([[3,1],[3+b,1],[1+b,1+h],[3,1+h]],'s1')+pg([[1+b,1+h],[3+b,1+h],[3+b,1]],'s2')+pg([[1,1+h],[3,1+h],[3,1]],'gh'),'']:[pg([[3,1],[3+b,1],[1+b,1+h],[1,1+h]],'s1')+ln(3,1,3,1+h),''],a:(b,h)=>b*h,e:(b,h)=>`밑변 × 높이 = ${b} × ${h}`,j:'삼각형을 잘라 옮기면 직사각형이 돼요.'},
+ {t:'삼각형',f:(b,h,t,cut)=>[(cut?pg([[3,1],[3+b,1],[1+b,1+h]],'s2'):'')+pg([[3,1],[1+b,1+h],[1,1+h]],'s1')+ln(3,1,3,1+h),''],a:(b,h)=>b*h/2,e:(b,h)=>`밑변 × 높이 ÷ 2 = ${b} × ${h} ÷ 2`,j:'똑같은 삼각형을 붙이면 평행사변형이 돼요.'},
+ {t:'마름모',f:(b,h,t,cut)=>[(cut?pg([[1,1],[1+b,1],[1+b,1+h],[1,1+h]],'s2'):'')+pg([[1+b/2,1],[1+b,1+h/2],[1+b/2,1+h],[1,1+h/2]],'s1')+ln(1,1+h/2,1+b,1+h/2)+ln(1+b/2,1,1+b/2,1+h),''],a:(b,h)=>b*h/2,e:(b,h)=>`두 대각선의 곱 ÷ 2 = ${b} × ${h} ÷ 2`,j:'둘러싼 직사각형의 절반이에요.'},
+ {t:'사다리꼴',f:(b,h,t,cut)=>[(cut?pg([[2+t,1],[2+t+b,1],[1+t+b,1+h],[1+b,1+h]],'s2'):'')+pg([[2,1],[2+t,1],[1+b,1+h],[1,1+h]],'s1')+ln(2,1,2,1+h),''],a:(b,h,t)=>(b+t)*h/2,e:(b,h,t)=>`(윗변 + 아랫변) × 높이 ÷ 2 = (${t} + ${b}) × ${h} ÷ 2`,j:'똑같은 사다리꼴을 붙이면 평행사변형이 돼요.'}];
+const BS=[3,4,5,6,7,8],HS=[2,3,4,5,6],TS=[2,3,4,5];
+let si=2,b0=3,h0=2,t0=1,cut=0;
+function lab(){
+  const s=SH[si],b=BS[b0],h=HS[h0],t=TS[t0];
+  $('plates').innerHTML=grid(16,8,s.f(b,h,t,cut)[0],`${s.t}, 넓이 ${s.a(b,h,t)} 제곱센티미터`);
+  $('say').textContent=`${s.e(b,h,t)} = ${s.a(b,h,t)} cm². ${cut||si===0?s.j:'‘자르고 붙이기’를 눌러 까닭을 보세요.'}`;
+  picks('sh',SH,si,x=>x.t);picks('bs',BS,b0);picks('hs',HS,h0);picks('ts',TS,t0);
+  $('bl').textContent=si===0?'가로 (cm)':si===3?'한 대각선 (cm)':si===4?'아랫변 (cm)':'밑변 (cm)';$('hl').textContent=si===0?'세로 (cm)':si===3?'다른 대각선 (cm)':'높이 (cm)';
+  $('tw').hidden=si!==4;$('cut').hidden=si===0;$('cut').textContent=cut?'처음 모습 보기':'자르고 붙이기';
+}
+onPick('sh',i=>{si=i;lab()});onPick('bs',i=>{b0=i;lab()});onPick('hs',i=>{h0=i;lab()});onPick('ts',i=>{t0=i;lab()});$('cut').onclick=()=>{cut=1-cut;lab()};lab();
+// ---------- 설명 그림 ----------
+const VIS=[
+ ()=>grid(8,6,pg([[1,1],[7,1],[7,5],[1,5]],'s1 ol')+tx(4,.8,'6 cm')+tx(4,5.75,'6 cm')+tx(.45,3.2,'4')+tx(7.5,3.2,'4'))+'<p class="big">(6 + 4) × 2 = 20 cm</p>',
+ ()=>grid(6,4,Array.from({length:24},(_,i)=>`<rect x="${i%6*U+2}" y="${Math.floor(i/6)*U+2}" width="${U-4}" height="${U-4}" rx="4" class="s1"/>`).join(''))+'<p class="big">6 × 4 = 24 cm²</p>',
+ ()=>grid(10,6,SH[1].f(6,4,0,1)[0])+'<p class="big">밑변 × 높이 = 6 × 4 = 24 cm²</p>',
+ ()=>grid(10,6,SH[2].f(6,4,0,1)[0])+'<p class="big">밑변 × 높이 ÷ 2 = 6 × 4 ÷ 2 = 12 cm²</p>',
+ ()=>`<div class="pair">${grid(8,6,SH[3].f(6,4,0,1)[0])}${grid(12,6,SH[4].f(6,4,3,1)[0])}</div><p class="big">마름모 6 × 4 ÷ 2 = 12 cm²<br>사다리꼴 (3 + 6) × 4 ÷ 2 = 18 cm²</p>`];
+// ---------- 문제 그림: 길이 비율대로 그린다 ----------
+const fig=(w,h,f)=>{const k=Math.min(220/w,130/h);return`<svg class="fg" viewBox="-46 -26 ${w*k+92} ${h*k+56}" style="width:${w*k+92}px" aria-hidden="true">${f(k)}</svg>`};
+const P2=(k,a,c='s1')=>`<polygon points="${a.map(([x,y])=>`${x*k},${y*k}`).join(' ')}" class="${c}"/>`,T2=(x,y,t,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}">${t}</text>`,D2=(k,x,y,X,Y)=>`<line x1="${x*k}" y1="${y*k}" x2="${X*k}" y2="${Y*k}" class="h"/>`;
+const num=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+const Q=[
+{k:'직사각형의 둘레',v:[[8,5],[12,7],[9,6]],u:'cm',fig:(a,b)=>fig(a,b,k=>P2(k,[[0,0],[a,0],[a,b],[0,b]])+T2(a*k/2,b*k+20,a+' cm')+T2(-6,b*k/2+5,b+' cm','end')),ask:(a,b)=>`가로가 ${a} cm, 세로가 ${b} cm인 직사각형의 둘레는 몇 cm인가요?`,ans:(a,b)=>(a+b)*2,w:(a,b)=>({[a+b]:'두 변만 더했어요. 한 바퀴를 돌면 변이 몇 개인가요?',[a*b]:'넓이를 구했네요. 둘레는 가장자리의 길이예요.'}),
+ steps:(a,b)=>['가로가 두 번, 세로가 두 번 나와요.',`(${a} + ${b}) × 2`,`${a+b} × 2 = ${(a+b)*2}, 답은 ${(a+b)*2} cm`],tip:()=>'“손가락으로 한 바퀴 돌면서 지나간 변을 세어 볼까?”'},
+{k:'정다각형의 둘레',v:[['정오각형',5,6],['정육각형',6,7],['정팔각형',8,4]],u:'cm',fig:(t,n,s)=>{const a=Array.from({length:n},(_,i)=>{const r=(i+.5)/n*2*Math.PI+Math.PI/2;return[1+Math.cos(r),1+Math.sin(r)]});return fig(2,2,k=>P2(k,a)+T2(k,(1+Math.cos(Math.PI/n))*k+20,s+' cm'))},ask:(t,n,s)=>`한 변의 길이가 ${s} cm인 ${t}의 둘레는 몇 cm인가요?`,ans:(t,n,s)=>n*s,w:(t,n,s)=>({[n+s]:'변의 길이와 변의 수를 더했네요. 같은 길이가 몇 번 나오나요?'}),
+ steps:(t,n,s)=>[`${t}은 길이가 같은 변이 ${n}개예요.`,`${s} × ${n}`,`${s} × ${n} = ${n*s}, 답은 ${n*s} cm`],tip:(t)=>`“${t}은 변이 몇 개야? 길이는 모두 어때?”`},
+{k:'직사각형의 넓이',v:[[9,6],[12,5],[8,7]],u:'cm²',fig:(a,b)=>fig(a,b,k=>P2(k,[[0,0],[a,0],[a,b],[0,b]])+T2(a*k/2,b*k+20,a+' cm')+T2(-6,b*k/2+5,b+' cm','end')),ask:(a,b)=>`가로가 ${a} cm, 세로가 ${b} cm인 직사각형의 넓이는 몇 cm²인가요?`,ans:(a,b)=>a*b,w:(a,b)=>({[(a+b)*2]:'둘레를 구했네요. 넓이는 안쪽을 덮는 타일의 수예요.',[a+b]:'두 변을 더했네요. 한 줄에 몇 장씩 몇 줄인지 생각해 보세요.'}),
+ steps:(a,b)=>[`1 cm² 타일이 한 줄에 ${a}장씩 ${b}줄 들어가요.`,`가로 × 세로 = ${a} × ${b}`,`${a} × ${b} = ${a*b}, 답은 ${a*b} cm²`],tip:()=>'“타일을 한 줄에 몇 장 깔 수 있어? 몇 줄이야?”'},
+{k:'넓이의 단위',v:[['3 m²','cm²',30000,{300:'1 m는 100 cm이지만, 1 m²는 가로 100장, 세로 100줄이에요.',3000:'0의 개수를 다시 세어 보세요. 100 × 100은 얼마인가요?'},'1 m² = 100 cm × 100 cm = 10,000 cm²','3 × 10,000 = 30,000'],['5 km²','m²',5000000,{5000:'1 km는 1,000 m이지만, 1 km²는 가로 1,000장, 세로 1,000줄이에요.',50000:'0의 개수를 다시 세어 보세요. 1,000 × 1,000은 얼마인가요?'},'1 km² = 1,000 m × 1,000 m = 1,000,000 m²','5 × 1,000,000 = 5,000,000'],['40,000 cm²','m²',4,{400:'1 m²는 100 cm²가 아니라 10,000 cm²예요.',40:'1 m²는 10,000 cm²예요. 다시 나누어 보세요.'},'1 m² = 100 cm × 100 cm = 10,000 cm²','40,000 ÷ 10,000 = 4']],ask:(a,b)=>`${a}는 몇 ${b}인가요?`,ans:(a,b,r)=>r,w:(a,b,r,W)=>W,
+ steps:(a,b,r,W,x,y)=>[x,y,`답은 ${num(r)} ${b}`],tip:()=>'“한 변이 1 m인 정사각형에 1 cm 타일을 깔면 한 줄에 몇 장이야? 몇 줄이야?”'},
+{k:'평행사변형의 넓이',v:[[9,4,5],[12,5,6],[7,6,8]],u:'cm²',fig:(b,h,s)=>{const x=Math.sqrt(s*s-h*h);return fig(b+x,h,k=>P2(k,[[x,0],[b+x,0],[b,h],[0,h]])+D2(k,x,0,x,h)+T2(b*k/2,h*k+20,b+' cm')+T2(x*k+6,h*k/2+5,h+' cm','start')+T2(x*k/2-8,h*k/2,s+' cm','end'))},ask:(b,h,s)=>`밑변이 ${b} cm, 높이가 ${h} cm, 비스듬한 변이 ${s} cm인 평행사변형의 넓이는 몇 cm²인가요?`,ans:(b,h)=>b*h,w:(b,h,s)=>({[b*s]:'비스듬한 변을 곱했네요. 밑변에서 똑바로 세운 높이를 써야 해요.',[b*h/2]:'평행사변형은 2로 나누지 않아요. 잘라 옮기면 직사각형이 돼요.',[(b+s)*2]:'둘레를 구했네요. 넓이를 구해 보세요.'}),
+ steps:(b,h,s)=>['삼각형을 잘라 옮기면 직사각형이 돼요.',`밑변 × 높이예요. 비스듬한 변 ${s} cm는 쓰지 않아요.`,`${b} × ${h} = ${b*h}, 답은 ${b*h} cm²`],tip:()=>'“높이는 어디야? 밑변에서 똑바로 세운 선을 짚어 볼까?”'},
+{k:'삼각형의 넓이',v:[[10,6],[8,7],[12,5]],u:'cm²',fig:(b,h)=>fig(b,h,k=>P2(k,[[b*.35,0],[b,h],[0,h]])+D2(k,b*.35,0,b*.35,h)+T2(b*k/2,h*k+20,b+' cm')+T2(b*.35*k+6,h*k*.65,h+' cm','start')),ask:(b,h)=>`밑변이 ${b} cm, 높이가 ${h} cm인 삼각형의 넓이는 몇 cm²인가요?`,ans:(b,h)=>b*h/2,w:(b,h)=>({[b*h]:'삼각형 두 개를 붙인 평행사변형의 넓이예요. 하나만 구하려면 어떻게 할까요?',[b+h]:'밑변과 높이를 더했네요. 곱한 다음 2로 나눠요.'}),
+ steps:(b,h)=>['똑같은 삼각형 두 개를 붙이면 평행사변형이 돼요.',`평행사변형의 넓이는 ${b} × ${h} = ${b*h}`,`${b*h} ÷ 2 = ${b*h/2}, 답은 ${b*h/2} cm²`],tip:()=>'“지금 구한 건 삼각형 몇 개의 넓이야?”'},
+{k:'마름모의 넓이',v:[[10,8],[12,7],[14,6]],u:'cm²',fig:(a,b)=>fig(a,b,k=>P2(k,[[a/2,0],[a,b/2],[a/2,b],[0,b/2]])+D2(k,0,b/2,a,b/2)+D2(k,a/2,0,a/2,b)+T2(a*k*.27,b*k/2-6,a+' cm')+T2(a*k/2+5,b*k*.67,b+' cm','start')),ask:(a,b)=>`두 대각선의 길이가 ${a} cm, ${b} cm인 마름모의 넓이는 몇 cm²인가요?`,ans:(a,b)=>a*b/2,w:(a,b)=>({[a*b]:'마름모를 둘러싼 직사각형의 넓이예요. 마름모는 그 절반이에요.',[(a+b)*2]:'둘레를 구하는 방법이 아니에요. 대각선을 가로와 세로로 하는 직사각형을 그려 보세요.'}),
+ steps:(a,b)=>['마름모를 직사각형으로 둘러싸면 가로와 세로가 두 대각선과 같아요.',`직사각형의 넓이는 ${a} × ${b} = ${a*b}`,`마름모는 그 절반이에요. ${a*b} ÷ 2 = ${a*b/2}, 답은 ${a*b/2} cm²`],tip:()=>'“마름모를 딱 맞는 상자에 넣으면 상자의 가로와 세로는 얼마일까?”'},
+{k:'사다리꼴의 넓이',v:[[4,8,5],[5,9,6],[3,7,8]],u:'cm²',fig:(t,b,h)=>{const x=(b-t)*.35;return fig(b,h,k=>P2(k,[[x,0],[x+t,0],[b,h],[0,h]])+D2(k,x,0,x,h)+T2((x+t/2)*k,-8,t+' cm')+T2(b*k/2,h*k+20,b+' cm')+T2(x*k+6,h*k/2+5,h+' cm','start'))},ask:(t,b,h)=>`윗변이 ${t} cm, 아랫변이 ${b} cm, 높이가 ${h} cm인 사다리꼴의 넓이는 몇 cm²인가요?`,ans:(t,b,h)=>(t+b)*h/2,w:(t,b,h)=>({[(t+b)*h]:'사다리꼴 두 개를 붙인 넓이예요. 2로 나눠 주세요.',[b*h]:'아랫변만 곱했네요. 윗변과 아랫변을 더해서 써야 해요.',[b*h/2]:'윗변을 빠뜨렸어요. 윗변과 아랫변을 더해 보세요.',[t*h/2]:'아랫변을 빠뜨렸어요. 윗변과 아랫변을 더해 보세요.'}),
+ steps:(t,b,h)=>[`똑같은 사다리꼴 두 개를 붙이면 밑변이 ${t} + ${b} = ${t+b} cm인 평행사변형이 돼요.`,`평행사변형의 넓이는 ${t+b} × ${h} = ${(t+b)*h}`,`${(t+b)*h} ÷ 2 = ${(t+b)*h/2}, 답은 ${(t+b)*h/2} cm²`],tip:()=>'“두 개를 붙이면 밑변의 길이는 얼마가 될까?”'},
+{k:'높이 구하기',v:[[24,8],[35,10],[45,9]],u:'cm',fig:(s,b)=>{const h=2*s/b;return fig(b,h,k=>P2(k,[[b*.35,0],[b,h],[0,h]])+D2(k,b*.35,0,b*.35,h)+T2(b*k/2,h*k+20,b+' cm')+T2(b*.35*k+6,h*k*.65,'?','start'))},ask:(s,b)=>`넓이가 ${s} cm²이고 밑변이 ${b} cm인 삼각형이 있습니다. 이 삼각형의 높이는 몇 cm인가요?`,ans:(s,b)=>2*s/b,w:(s,b)=>({[s/b]:'직사각형이라면 맞아요. 삼각형은 두 개를 붙인 넓이로 생각해야 해요.',[s*2]:'두 개를 붙인 넓이까지 잘 구했어요. 이제 밑변으로 나눠 보세요.'}),
+ steps:(s,b)=>[`삼각형 두 개를 붙인 평행사변형의 넓이는 ${s} × 2 = ${s*2}`,`밑변 × 높이 = ${s*2}이니 ${b} × 높이 = ${s*2}`.replace(/(\d+)이니/,(m,n)=>J(n,'이니','니')),`${s*2} ÷ ${b} = ${s*2/b}, 답은 ${s*2/b} cm`],tip:()=>'“삼각형 두 개를 붙인 넓이부터 구해 볼까?”'},
+{k:'잘라 낸 꽃밭',v:[[10,8,4,3],[12,9,5,4],[15,10,6,5]],u:'m²',fig:(a,b,c,d)=>fig(a,b,k=>P2(k,[[0,0],[a-c,0],[a-c,d],[a,d],[a,b],[0,b]])+P2(k,[[a-c,0],[a,0],[a,d],[a-c,d]],'gh')+T2(a*k/2,b*k+20,a+' m')+T2(-6,b*k/2+5,b+' m','end')+T2((a-c/2)*k,-8,c+' m')+T2(a*k+6,d*k/2+5,d+' m','start')),ask:(a,b,c,d)=>`가로 ${a} m, 세로 ${b} m인 직사각형 모양 꽃밭의 한쪽 구석에 가로 ${c} m, 세로 ${d} m인 직사각형 모양 창고를 지었습니다. 남은 꽃밭의 넓이는 몇 m²인가요?`,ans:(a,b,c,d)=>a*b-c*d,w:(a,b,c,d)=>({[a*b]:'전체 꽃밭의 넓이예요. 창고가 차지한 넓이를 빼 주세요.',[c*d]:'창고의 넓이예요. 전체 꽃밭에서 빼 보세요.',[a*b+c*d]:'창고를 지으면 꽃밭이 줄어들어요. 더하지 말고 빼 보세요.',[(a-c)*(b-d)]:'가로와 세로를 모두 줄이면 너무 많이 빠져요. 창고의 넓이만 빼 보세요.'}),
+ steps:(a,b,c,d)=>[`전체 꽃밭은 ${a} × ${b} = ${a*b} m²`,`창고는 ${c} × ${d} = ${c*d} m²`,`${a*b} − ${c*d} = ${a*b-c*d}, 답은 ${a*b-c*d} m²`],tip:()=>'“전체에서 없어진 곳은 어디야? 그 넓이부터 구해 볼까?”'}
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='dagak-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="numeric" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>

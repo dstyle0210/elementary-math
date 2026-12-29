@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대응 관계 함께 공부</title>
+<meta name="description" content="초등 5학년 1학기 3단원 대응 관계. 함께 변하는 두 양의 규칙을 그림과 표로 찾고, 단계별 풀이가 있는 문제를 무료로 풀어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/daeeung/">
+<meta property="og:title" content="대응 관계: 꽃과 꽃잎으로 규칙을 찾고 문제 10개 풀기">
+<meta property="og:description" content="함께 변하는 두 양의 규칙을 그림과 표로 찾고, 단계별 풀이가 있는 문제를 무료로 풀어 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/daeeung/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a26);--ink:light-dark(#0c2433,#e8f6ff);--field:light-dark(#6cc5f5,#14587f);--onfield:light-dark(#0c2433,#e8f6ff);--pale:light-dark(#dff2fd,#10293a);--leaf:light-dark(#123a7a,#a9ccff);--onleaf:light-dark(#fff,#08203f);--line:light-dark(#9cc9e2,#37607a);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.fl{width:clamp(40px,5.4vw,62px);height:auto}.vis .fl{width:44px}.ph{max-width:100%;height:auto;display:inline-block;vertical-align:middle}.vis .ph{zoom:.8}
+#plates{text-align:center;min-height:150px!important;display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:560px}.tb div{display:grid;grid-template-columns:minmax(6.6em,1.6fr);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:7px 4px;text-align:center}.tb b{background:var(--pale);font-size:15px}.tb span{border-left:2px solid var(--line);font-weight:700}
+.vis .tb div,#fig .tb div,.shot .tb div{grid-template-columns:4.6em}
+.age{display:grid;grid-template-columns:auto auto;gap:12px;align-items:center;justify-content:center;font-weight:700}.cells{display:flex;gap:4px}.cells i{width:clamp(20px,3vw,34px);aspect-ratio:1;border-radius:7px;border:2px solid var(--ink)}.cells .on{background:var(--field)}.cells .on2{background:#ff9fb2}
+.two2{display:flex;align-items:center;gap:14px;margin:8px 0}.arr{font-weight:700;text-align:center;line-height:1.5}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>5학년 1학기 수학 3단원</p><h1>대응 관계</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p><div id="tab"></div><p id="eq"></p></div>
+<div>
+<b>무엇의 관계를 볼까?</b><div class="pick" id="mode"></div><b id="nl"></b><div class="pick" id="ns"></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">기호는 나중입니다. 그림을 보며 말로 먼저 규칙을 찾게 해 주세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>함께 변하는 두 가지 찾기</h3><p class="speech">“꽃 한 송이에 꽃잎이 5장이야. 꽃이 2송이, 3송이가 되면 꽃잎은 몇 장일까?”</p></div>
+<div><div class="vis" id="v0"></div><p>꽃이 1, 2, 3송이로 늘면 꽃잎은 5, 10, 15장이 됩니다. 이렇게 <b>짝을 지어 함께 변하는 관계</b>가 대응 관계입니다. 두 줄짜리 표로 적으면 규칙이 잘 보입니다.</p><dl><dt>자주 하는 실수</dt><dd>표를 옆으로만 읽어 “꽃잎이 5씩 커진다”에서 멈춥니다. 위아래로 읽으며 꽃의 수와 꽃잎의 수가 어떤 관계인지 물어봐 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“꽃이 10송이면?” 표를 다 채우지 않고 50장이라고 답하면 관계를 찾은 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>규칙은 말로 먼저, 두 방향으로</h3><p class="speech">“꽃의 수를 알면 꽃잎의 수를 어떻게 구해? 거꾸로 꽃잎의 수만 알면?”</p></div>
+<div><div class="vis" id="v1"></div><p>꽃의 수에 5를 곱하면 꽃잎의 수가 되고, 꽃잎의 수를 5로 나누면 꽃의 수가 됩니다. <b>같은 관계를 두 방향으로</b> 말할 수 있어야 식도 쉽게 씁니다.</p><dl><dt>자주 하는 실수</dt><dd>한 방향만 말하고 끝냅니다. “꽃잎이 30장이면 꽃은 몇 송이야?”처럼 거꾸로도 물어봐 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>아이가 문제를 내 보게 하세요. 두 방향 문제를 모두 낼 수 있으면 충분합니다.</dd></dl></div></article>
+<article class="idea"><div><h3>말을 □와 △로 바꾸기</h3><p class="speech">“매번 ‘꽃의 수’라고 쓰면 길잖아. 꽃의 수는 □, 꽃잎의 수는 △라고 별명을 붙이자.”</p></div>
+<div><div class="vis" id="v2"></div><p>‘꽃잎의 수는 꽃의 수의 5배’를 그대로 옮기면 △ = □ × 5입니다. 거꾸로 쓰면 □ = △ ÷ 5예요. <b>기호는 새로운 수학이 아니라 줄임말</b>입니다.</p><dl><dt>자주 하는 실수</dt><dd>□ = △ × 5처럼 자리를 바꿔 씁니다. 무엇을 □로 정했는지 먼저 적어 두게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>□에 2, △에 10을 넣어 보게 하세요. 10 = 2 × 5로 맞으면 바르게 쓴 식입니다.</dd></dl></div></article>
+<article class="idea"><div><h3>언제나 차이가 같은 관계</h3><p class="speech">“네가 12살일 때 형은 15살이야. 네가 20살이 되면 형은 몇 살일까?”</p></div>
+<div><div class="vis" id="v3"></div><p>형은 언제나 3살 많으니 23살입니다. 내 나이를 □, 형의 나이를 △라고 하면 △ = □ + 3이에요. 대응 관계에는 <b>곱하는 관계도 있고 더하는 관계도</b> 있습니다.</p><dl><dt>자주 하는 실수</dt><dd>내 나이가 2배가 되면 형의 나이도 2배가 된다고 생각합니다. 내가 24살이면 형은 30살이 아니라 27살이에요.</dd><dt>알아들었는지 확인하기</dt><dd>“형이 40살이면 너는?” 37살이라고 답하면 거꾸로도 이해한 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>하나가 더 필요한 관계</h3><p class="speech">“사진을 한 줄로 이어 붙일 거야. 양쪽 끝이랑 사진이 이어지는 곳마다 누름못을 하나씩 꽂으면 몇 개가 필요할까?”</p></div>
+<div><div class="vis" id="v4"></div><p>사진이 1장이면 누름못은 2개, 2장이면 3개, 3장이면 4개입니다. 언제나 <b>사진보다 하나 더</b> 필요하니 △ = □ + 1이에요. 나무 심기나 통나무 자르기 문제도 이렇게 그려 보면 풀립니다.</p><dl><dt>자주 하는 실수</dt><dd>사진 한 장에 2개가 필요하니 2배라고 생각합니다. 이어지는 곳의 누름못은 두 사진이 함께 쓴다는 걸 그림에서 짚어 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“사진이 20장이면?” 그리지 않고 21개라고 답하면 규칙을 찾은 거예요.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../yaksu/">이전 단원: 약수와 배수</a><a style="color:inherit;padding:8px 0" href="../yakbun/">다음 단원: 약분과 통분</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 그림 ----------
+const flower=`<svg class="fl" viewBox="0 0 60 60" aria-hidden="true">${[0,72,144,216,288].map(a=>`<ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(${a} 30 30)"/>`).join('')}<circle cx="30" cy="30" r="7.5" fill="#ffd33d" stroke="#d9a400" stroke-width="1.5"/></svg>`;
+const photos=n=>{const w=62;let s='';for(let i=0;i<n;i++)s+=`<g transform="translate(${14+i*w} 20)"><rect width="${w}" height="52" fill="#fff" stroke="#33566b" stroke-width="2"/><rect x="5" y="6" width="${w-10}" height="34" fill="#a9dcf7"/><path d="M5 40l16-17 11 10 9-7 16 14z" fill="#5c9c6c"/><circle cx="${w-16}" cy="15" r="4.5" fill="#ffd33d"/></g>`;for(let i=0;i<=n;i++)s+=`<circle cx="${14+i*w}" cy="21" r="7" fill="#e5354b" stroke="#8f1526" stroke-width="1.5"/>`;return`<svg class="ph" viewBox="0 0 ${28+n*w} 80" style="width:${(28+n*w)*1.1}px" aria-hidden="true">${s}</svg>`};
+const cells=(n,c)=>`<span class="cells">${`<i class="${c}"></i>`.repeat(n)}</span>`;
+const tbl=(a,b,xs,ys)=>`<div class="tb" role="table"><div role="row"><b role="rowheader">${a}</b>${xs.map(x=>`<span role="cell">${x}</span>`).join('')}</div><div role="row"><b role="rowheader">${b}</b>${ys.map(x=>`<span role="cell">${x}</span>`).join('')}</div></div>`;
+// ---------- 규칙 찾기 ----------
+const M=[
+ {t:'꽃과 꽃잎',a:'꽃의 수',b:'꽃잎의 수',f:n=>n*5,p:n=>flower.repeat(n),e:'△ = □ × 5',s:n=>`꽃이 ${n}송이면 꽃잎은 ${n} × 5 = ${n*5}장이에요.`},
+ {t:'사진과 누름못',a:'사진의 수',b:'누름못의 수',f:n=>n+1,p:photos,e:'△ = □ + 1',s:n=>`사진이 ${n}장이면 누름못은 ${n} + 1 = ${n+1}개예요.`},
+ {t:'동생과 형',a:'동생의 나이',b:'형의 나이',f:n=>n+3,p:n=>`<div class="age"><span>동생</span>${cells(n,'on')}<span>형</span>${cells(n+3,'on2')}</div>`,e:'△ = □ + 3',s:n=>`동생이 ${n}살이면 형은 ${n} + 3 = ${n+3}살이에요.`}];
+let md=0,nn=3;
+function lab(){
+  const m=M[md],xs=[1,2,3,4,5,6];
+  $('plates').innerHTML=m.p(nn);$('say').textContent=m.s(nn);
+  $('tab').innerHTML=tbl('□ '+m.a,'△ '+m.b,xs,xs.map(x=>x<=nn?m.f(x):'?'));$('eq').innerHTML=`${m.a}를 □, ${m.b}를 △라고 하면 <span style="white-space:nowrap">${m.e}</span>`;
+  picks('mode',M,md,x=>x.t);picks('ns',xs,nn-1);$('nl').textContent=m.a;
+}
+onPick('mode',i=>{md=i;lab()});onPick('ns',i=>{nn=i+1;lab()});lab();
+// ---------- 설명 그림 ----------
+const VIS=[
+ ()=>[1,2,3].map(n=>`<div class="ln"><span>${flower.repeat(n)}</span><b>${n*5}장</b></div>`).join(''),
+ ()=>`<div class="two2"><b class="pill">꽃의 수</b><span class="arr">× 5 →<br>← ÷ 5</span><b class="pill">꽃잎의 수</b></div>`+tbl('꽃','꽃잎',[1,2,3,4],[5,10,15,20]),
+ ()=>`<div class="ln"><b class="pill">□</b><span>꽃의 수</span></div><div class="ln"><b class="pill">△</b><span>꽃잎의 수</span></div><p class="big">△ = □ × 5<br>□ = △ ÷ 5</p>`,
+ ()=>tbl('나 □','형 △',[12,13,20,24],[15,16,23,27])+'<p class="big">△ = □ + 3</p>',
+ ()=>[1,2,3].map(n=>`<div class="ln"><span>${photos(n)}</span><b>누름못 ${n+1}개</b></div>`).join('')+'<p class="big">△ = □ + 1</p>'];
+// ---------- 문제: v는 숫자 세트 ----------
+const rot=(a,k)=>a.map((_,i)=>a[(i+k)%a.length]);
+const Q=[
+{k:'곱하는 관계',v:[['자동차','대','바퀴',4,6],['문어','마리','다리',8,5],['세발자전거','대','바퀴',3,9]],u:'개',ask:(a,c,b,k,n)=>`${a} 한 ${c}에 ${b}가 ${k}개 있습니다. ${a} ${n}${c}의 ${b}는 모두 몇 개인가요?`,ans:(a,c,b,k,n)=>k*n,w:(a,c,b,k,n)=>({[k+n]:`두 수를 더했네요. 한 ${c}마다 ${k}개씩 늘어나요.`}),
+ steps:(a,c,b,k,n)=>[`1${c}면 ${k}개, 2${c}면 ${k*2}개, 3${c}면 ${k*3}개예요.`,`${b}의 수는 ${a}의 수의 ${k}배예요.`,`${n} × ${k} = ${k*n}, 답은 ${k*n}개예요.`],tip:(a,c,b,k)=>`“1${c}, 2${c}, 3${c}일 때를 표로 적어 볼까?”`},
+{k:'거꾸로 구하기',v:[['강아지','마리','다리',4,28],['거미','마리','다리',8,48],['잠자리','마리','날개',4,36]],u:'마리',ask:(a,c,b,k,m)=>`${a} 한 ${c}의 ${b}는 ${k}개입니다. ${b}가 모두 ${m}개라면 ${a}는 몇 ${c}인가요?`,ans:(a,c,b,k,m)=>m/k,w:(a,c,b,k,m)=>({[m*k]:`${b}의 수를 이미 알고 있어요. 곱하지 말고 거꾸로 나누어 보세요.`,[m-k]:'빼는 관계가 아니에요. 몇 배인지 생각해 보세요.'}),
+ steps:(a,c,b,k,m)=>[`${b}의 수는 ${a}의 수의 ${k}배예요.`,`거꾸로 ${a}의 수는 ${b}의 수를 ${Ro(k)} 나눈 수예요.`,`${m} ÷ ${k} = ${m/k}, 답은 ${m/k}마리예요.`],tip:(a,c,b,k)=>`“${k}개씩 묶으면 몇 묶음이 될까?”`},
+{k:'표를 식으로 쓰기',v:[[6],[4],[9]],fig:k=>tbl('□','△',[1,2,3,4],[1,2,3,4].map(x=>x*k)),ask:()=>'표를 보고 □와 △의 관계를 바르게 나타낸 식을 고르세요.',o:k=>rot([`△ = □ × ${k}`,`□ = △ × ${k}`,`△ = □ + ${k-1}`],k%3),ans:k=>`△ = □ × ${k}`,
+ w:k=>({[`□ = △ × ${k}`]:`거꾸로 썼어요. □에 2, △에 ${J(k*2,'을','를')} 넣어 확인해 보세요.`,[`△ = □ + ${k-1}`]:`□가 1일 때만 맞아요. □에 2를 넣으면 △가 ${k*2}이 되나요?`.replace(/(\d+)이 되/,(m,n)=>J(n,'이','가')+' 되')}),
+ steps:k=>[`위아래로 읽어요. 1과 ${k}, 2와 ${k*2}, 3과 ${k*3}이 짝이에요.`,`△는 언제나 □의 ${k}배예요.`,`식으로 쓰면 △ = □ × ${k}`],tip:()=>'“고른 식에 표의 수를 넣어 볼까? 네 칸이 모두 맞아야 해.”'},
+{k:'나이 관계',v:[['지은이','오빠',10,14,19],['민수','누나',11,13,25],['서연이','이모',12,35,20]],u:'살',ask:(a,b,x,y,z)=>`${a}가 ${x}살일 때 ${b}는 ${y}살입니다. ${a}가 ${z}살이 되면 ${b}는 몇 살인가요?`,ans:(a,b,x,y,z)=>z+y-x,w:(a,b,x,y,z)=>({[z-(y-x)]:`${b}가 나이가 더 많아요. 빼지 말고 더해 보세요.`,[y+z]:'두 나이를 더했네요. 두 사람의 나이 차이를 먼저 구해 보세요.'}),
+ steps:(a,b,x,y,z)=>[`나이 차이는 ${y} − ${x} = ${y-x}살이에요.`,`두 사람은 해마다 똑같이 한 살씩 늘어나니 차이는 그대로예요.`,`${z} + ${y-x} = ${z+y-x}, 답은 ${z+y-x}살이에요.`],tip:()=>'“내년에는 두 사람 나이가 몇 살씩 늘어나? 차이는 어떻게 될까?”'},
+{k:'차이가 같은 관계',v:[[3],[5],[7]],fig:k=>tbl('□','△',[2,3,4,5],[2,3,4,5].map(x=>x+k)),ask:()=>'표를 보고 □와 △의 관계를 바르게 나타낸 식을 고르세요.',o:k=>rot([`△ = □ × ${k}`,`△ = □ + ${k}`,`□ = △ + ${k}`],k%3),ans:k=>`△ = □ + ${k}`,
+ w:k=>({[`□ = △ + ${k}`]:'더 큰 쪽은 △예요. 표의 수를 넣어 확인해 보세요.',[`△ = □ × ${k}`]:`□에 2를 넣으면 ${J(k*2,'이','가')} 되는데, 표에는 ${J(k+2,'이라고','라고')} 되어 있어요.`}),
+ steps:k=>[`위아래로 읽어요. 2와 ${k+2}, 3과 ${k+3}, 4와 ${J(k+4,'이','가')} 짝이에요.`,`△는 언제나 □보다 ${k}만큼 커요.`,`식으로 쓰면 △ = □ + ${k}`],tip:()=>'“위아래 두 수의 차이를 칸마다 적어 볼까?”'},
+{k:'사진과 누름못',v:[[8],[12],[25]],u:'개',ask:n=>`사진 ${n}장을 한 줄로 이어 붙입니다. 양쪽 끝과 사진이 이어지는 곳마다 누름못을 하나씩 꽂으면 누름못은 몇 개 필요한가요?`,ans:n=>n+1,w:n=>({[n*2]:'이어지는 곳의 누름못은 두 사진이 함께 써요. 두 번 세지 마세요.',[n]:'마지막 사진의 끝에도 누름못이 하나 더 필요해요.'}),
+ steps:n=>['사진이 1장이면 2개, 2장이면 3개, 3장이면 4개예요.','누름못은 언제나 사진보다 하나 더 많아요.',`${n} + 1 = ${n+1}, 답은 ${n+1}개예요.`],tip:()=>'“사진을 3장만 그려서 누름못을 세어 볼까?”'},
+{k:'누름못에서 사진으로',v:[[10],[16],[31]],u:'장',ask:n=>`사진을 한 줄로 이어 붙이고, 양쪽 끝과 이어지는 곳마다 누름못을 하나씩 꽂았습니다. 누름못을 ${n}개 썼다면 사진은 몇 장인가요?`,ans:n=>n-1,w:n=>({[n+1]:'누름못이 사진보다 하나 더 많아요. 거꾸로 구해야 해요.',[n]:'사진과 누름못의 수는 같지 않아요. 3장을 그려서 세어 보세요.'}),
+ steps:n=>['누름못의 수는 사진의 수보다 1 커요.','거꾸로 사진의 수는 누름못의 수보다 1 작아요.',`${n} − 1 = ${n-1}, 답은 ${n-1}장이에요.`],tip:()=>'“구한 사진 수로 누름못을 다시 세어 볼까? 문제의 수와 같아야 해.”'},
+{k:'식에 수 넣기',v:[['△ = □ × 7','□','△',8,'8 × 7',56,{15:'더하는 식이 아니라 곱하는 식이에요.'}],['☆ = ○ − 4','○','☆',15,'15 − 4',11,{19:'식의 기호를 다시 보세요. 4를 빼야 해요.'}],['◇ = ○ + 9','○','◇',16,'16 + 9',25,{7:'식의 기호를 다시 보세요. 9를 더해야 해요.'}]],ask:(e,x,y,n)=>`두 양 사이의 관계가 ${e}입니다. ${x}의 값이 ${n}일 때 ${y}의 값은 얼마인가요?`,ans:(e,x,y,n,c,r)=>r,w:(e,x,y,n,c,r,W)=>W,
+ steps:(e,x,y,n,c,r)=>[`식의 ${x} 자리에 ${J(n,'을','를')} 넣어요.`,`${y} = ${c}`,`${c} = ${r}, 답은 ${r}`],tip:(e,x,y,n)=>`“${x}는 빈 상자야. 그 안에 ${J(n,'을','를')} 넣어 보자.”`},
+{k:'물 받기',v:[[12,96],[15,90],[9,108]],u:'분',ask:(k,m)=>`1분에 물이 ${k} L씩 나오는 수도가 있습니다. 이 수도로 물 ${m} L를 받으려면 몇 분이 걸리나요?`,ans:(k,m)=>m/k,w:(k,m)=>({[m*k]:'받을 물의 양은 이미 정해져 있어요. 곱하지 말고 나누어 보세요.',[m-k]:`1분마다 ${k} L씩 나와요. ${J(m,'은','는')} ${k}의 몇 배일까요?`}),
+ steps:(k,m)=>[`시간을 □, 물의 양을 △라고 하면 △ = □ × ${k}`,`거꾸로 쓰면 □ = △ ÷ ${k}`,`${m} ÷ ${k} = ${m/k}, 답은 ${m/k}분이에요.`],tip:(k)=>`“1분이면 ${k} L, 2분이면 몇 L야? 거꾸로 생각하면?”`},
+{k:'통나무 자르기',v:[[8,3],[10,4],[7,5]],u:'분',ask:(n,k)=>`통나무 하나를 ${n}도막으로 자르려고 합니다. 한 번 자르는 데 ${k}분이 걸린다면, 쉬지 않고 모두 자르는 데 몇 분이 걸리나요?`,ans:(n,k)=>(n-1)*k,w:(n,k)=>({[n*k]:'자르는 횟수를 다시 세어 보세요. 2도막으로 만들려면 몇 번 자를까요?',[n-1]:`자르는 횟수를 잘 구했어요. 한 번에 ${k}분씩 걸려요.`,[(n+1)*k]:'자르는 횟수는 도막의 수보다 하나 적어요.'}),
+ steps:(n,k)=>['1번 자르면 2도막, 2번 자르면 3도막이 돼요.',`자르는 횟수는 도막의 수보다 1 작아요. ${n} − 1 = ${n-1}번`,`${n-1} × ${k} = ${(n-1)*k}, 답은 ${(n-1)*k}분이에요.`],tip:()=>'“종이띠를 직접 잘라 볼까? 2도막을 만들려면 가위질을 몇 번 해?”'}
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='daeeung-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="numeric" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>
