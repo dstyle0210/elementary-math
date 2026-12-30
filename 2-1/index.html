@@ -55,11 +55,12 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 .bt{width:44px;height:44px;flex:none}.grp{display:grid;gap:10px}.grp>div{border:2.5px solid var(--line);border-radius:18px;padding:10px 14px;display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;align-items:center}.grp .rk{gap:6px}.grp b{font-size:18px;line-height:1.3}.lab .rk{justify-content:center}.lab .grp .rk{justify-content:flex-start}
 .gbs{display:flex;flex-wrap:wrap;gap:10px}.gb{display:inline-grid;grid-template-columns:repeat(var(--c),auto);gap:4px;border:2.5px dashed var(--leaf);border-radius:18px;padding:8px}.gb .kd{width:36px;height:36px}.gb.no{border-color:transparent;padding:0}
 .pic .o{background:none}.pic .blk{width:auto!important;max-width:100%;height:120px}.pic .hb{height:auto;width:290px!important}.pic .sv{width:min(30%,110px)!important;height:auto}.pic .sv[viewBox^="0 0 340"]{width:min(100%,360px)!important}.pic .bt{width:min(17%,50px);height:auto}.pic .ary{display:grid;gap:5px;width:max-content}.pic .ary>span{display:grid;grid-template-columns:repeat(var(--n),24px);gap:5px;border:2px dashed var(--ink);border-radius:16px;padding:4px 6px}.pic .ary i{width:24px;aspect-ratio:1;border-radius:50%;border:2px solid var(--ink);background:light-dark(#ffc05c,#a86200)}.pic text{font:700 15px "Noto Sans KR",sans-serif;fill:var(--ink)}
+.done:empty{display:none}
 </style>
 </head>
 <body>
 <header class="band ko b">
-<div class="mv"><a class="home" href="../">첫 화면으로</a><a href="../2-2/">2학년 2학기 보기</a></div>
+<div class="mv"><a class="home" href="../">첫 화면으로</a></div>
 <h1>2학년 1학기 수학</h1>
 <p>단원을 고르면 그림 설명과 문제 10개가 나와요.</p>
 </header>
@@ -80,7 +81,7 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 const show=()=>document.querySelectorAll('.done').forEach(e=>{
   let n=0;
   try{const s=JSON.parse(localStorage.getItem(e.dataset.key));n=s.v.filter((v,i)=>s.q[i+'-'+v]?.ok).length}catch{}
-  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'문제 10개가 기다리고 있어요';
+  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'';
 });
 show();addEventListener('pageshow',show);
 }

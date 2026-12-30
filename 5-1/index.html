@@ -46,6 +46,7 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 .dan{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.dan li{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-top:2px solid var(--line)}.dan li:nth-child(-n+2){border-top:0}.dan>li>b{font:400 34px/1.1 Jua,sans-serif}.dan h2{font-size:26px;margin-bottom:6px}.dan .ex{display:block;font-weight:700;margin-top:6px}
 .mv{display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:700;margin-bottom:12px}.mv a{color:inherit;padding:8px 0}.mv{align-items:center}a.home{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 18px;font-weight:700;line-height:1.5;text-decoration:none}a.home:hover{text-decoration:underline}a.home:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 @media(max-width:700px){.hak,.dan{grid-template-columns:1fr}.dan li:nth-child(2){border-top:2px solid var(--line)}}
+.done:empty{display:none}
 </style>
 </head>
 <body>
@@ -57,7 +58,7 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 <symbol id="fl" viewBox="0 0 60 60"><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(0 30 30)"/><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(72 30 30)"/><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(144 30 30)"/><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(216 30 30)"/><ellipse cx="30" cy="15" rx="9.5" ry="13" fill="#ff7fa5" stroke="#d94c7a" stroke-width="1.5" transform="rotate(288 30 30)"/><circle cx="30" cy="30" r="7.5" fill="#ffd33d" stroke="#d9a400" stroke-width="1.5"/></symbol>
 </defs></svg>
 <header class="band ko e">
-<div class="mv"><a class="home" href="../">첫 화면으로</a><a href="../5-2/">5학년 2학기 보기</a></div>
+<div class="mv"><a class="home" href="../">첫 화면으로</a></div>
 <h1>5학년 1학기 수학</h1>
 <p>단원을 고르면 그림 설명과 문제 10개가 나와요.</p>
 </header>
@@ -87,7 +88,7 @@ document.getElementById('p6').innerHTML='<svg class="sh" viewBox="0 0 250 126"><
 const show=()=>document.querySelectorAll('.done').forEach(e=>{
   let n=0;
   try{const s=JSON.parse(localStorage.getItem(e.dataset.key));n=s.v.filter((v,i)=>s.q[i+'-'+v]?.ok).length}catch{}
-  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'문제 10개가 기다리고 있어요';
+  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'';
 });
 show();addEventListener('pageshow',show);
 }

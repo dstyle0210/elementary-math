@@ -56,11 +56,12 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 .duo,.clk,.fo,.cmpz{display:block;max-width:100%;height:auto}.duo{width:230px}.fo{width:84px}.lab .clk{width:min(100%,260px);margin:auto}.clk{width:150px}.clk text{font:700 17px "Noto Sans KR",sans-serif;fill:var(--ink)}.hs{stroke:light-dark(#d8415c,#ff9db0);stroke-width:9;stroke-linecap:round}.hm{stroke:light-dark(#1d5fa8,#8cc6ff);stroke-width:5;stroke-linecap:round}.fc{fill:var(--bg);stroke:var(--ink);stroke-width:4}.dc{fill:light-dark(#d8415c,#ff9db0)}
 .tk{width:36px;height:36px;flex:none}.tks{display:flex;flex-wrap:wrap;gap:8px 6px;align-items:center}.tks .cr{display:inline-flex;gap:6px;border:2.5px dashed var(--leaf);border-radius:14px;padding:5px 6px}.tks .q9,.pg .q9{display:inline-grid;place-items:center;width:36px;height:36px;border:2.5px dashed var(--ink);border-radius:10px;font-weight:700}.lab .tks{justify-content:center;min-height:120px;align-content:center}
 .pic .o{background:none}.pic .blk{width:auto!important;height:130px}.pic .clk{width:min(38%,130px)}.pic .fo{width:min(26%,80px)}.pic .tks{justify-content:center}
+.done:empty{display:none}
 </style>
 </head>
 <body>
 <header class="band ko a">
-<div class="mv"><a class="home" href="../">첫 화면으로</a><a href="../1-1/">1학년 1학기 보기</a></div>
+<div class="mv"><a class="home" href="../">첫 화면으로</a></div>
 <h1>1학년 2학기 수학</h1>
 <p>단원을 고르면 그림 설명과 문제 10개가 나와요.</p>
 </header>
@@ -81,7 +82,7 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 const show=()=>document.querySelectorAll('.done').forEach(e=>{
   let n=0;
   try{const s=JSON.parse(localStorage.getItem(e.dataset.key));n=s.v.filter((v,i)=>s.q[i+'-'+v]?.ok).length}catch{}
-  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'문제 10개가 기다리고 있어요';
+  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'';
 });
 show();addEventListener('pageshow',show);
 }

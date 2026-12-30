@@ -59,11 +59,12 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 .hn{paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}.tb2 th{white-space:nowrap}
 .pic .o{background:none}.pic .sv{width:min(100%,300px)!important;height:auto}.pic .sv[viewBox^="0 0 102"]{width:min(46%,150px)!important}.pic .clk{width:min(40%,130px)}.pic .ary{display:grid;gap:4px;width:min(100%,230px)}.pic .ary>span{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:4px;border:2px dashed var(--line);border-radius:14px;padding:4px 6px}.pic .sv text{stroke:none}.pic .ary i{background:light-dark(#ffc25c,#a86400);width:auto;height:auto;aspect-ratio:1;border-radius:50%;border:2px solid var(--ink)}
 .sv,.clk text{--leaf:var(--ink)}
+.done:empty{display:none}
 </style>
 </head>
 <body>
 <header class="band ko b">
-<div class="mv"><a class="home" href="../">첫 화면으로</a><a href="../2-1/">2학년 1학기 보기</a></div>
+<div class="mv"><a class="home" href="../">첫 화면으로</a></div>
 <h1>2학년 2학기 수학</h1>
 <p>단원을 고르면 그림 설명과 문제 10개가 나와요.</p>
 </header>
@@ -84,7 +85,7 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 const show=()=>document.querySelectorAll('.done').forEach(e=>{
   let n=0;
   try{const s=JSON.parse(localStorage.getItem(e.dataset.key));n=s.v.filter((v,i)=>s.q[i+'-'+v]?.ok).length}catch{}
-  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'문제 10개가 기다리고 있어요';
+  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'';
 });
 show();addEventListener('pageshow',show);
 }

@@ -49,11 +49,12 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 .m{background:light-dark(#8ec9ff,#1f5688)}.n{background:light-dark(#f3c96b,#74530a)}.o{background:light-dark(#c7a6ff,#58339a)}.p{background:light-dark(#ff9d8f,#8d3226)}.q{background:light-dark(#86dcb8,#1a6347)}.r{background:light-dark(#f2a9d4,#822d63)}
 .pic .wd{width:clamp(80px,10vw,120px)}.pic .wb{width:min(100%,200px)}.pic .wt{width:clamp(66px,8vw,104px)}.cb,.so,.pic path{stroke:var(--ink);stroke-width:2;stroke-linejoin:round}.c1{fill:light-dark(#f3c96b,#74530a)}.c2{fill:light-dark(#ffe08a,#9a7410)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.wt .c1{fill:light-dark(#f2a9d4,#822d63)}.nf,.da{fill:none}.da{stroke-dasharray:6 6}.q0{fill:light-dark(#86dcb8,#1a6347)}.q1{fill:light-dark(#ffe08a,#7a5c0a)}.g1{background:light-dark(#8ec9ff,#1f5688)}.g2{background:light-dark(#ffb9cf,#8a2f52)}.g3{background:light-dark(#c7a6ff,#58339a)}
 .mb{display:grid;gap:6px;padding:10px;border-radius:16px;border:2px solid var(--line)}.mb i{width:24px;height:24px;border-radius:50%;border:2px solid var(--ink)}.m1 i{background:light-dark(#ff9d8f,#b5402f)}.m2 i{background:light-dark(#7cc4ee,#1f6a96)}
+.done:empty{display:none}
 </style>
 </head>
 <body>
 <header class="band ko f">
-<div class="mv"><a class="home" href="../">첫 화면으로</a><a href="../6-1/">6학년 1학기 보기</a></div>
+<div class="mv"><a class="home" href="../">첫 화면으로</a></div>
 <h1>6학년 2학기 수학</h1>
 <p>단원을 고르면 그림 설명과 문제 10개가 나와요.</p>
 </header>
@@ -74,7 +75,7 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 const show=()=>document.querySelectorAll('.done').forEach(e=>{
   let n=0;
   try{const s=JSON.parse(localStorage.getItem(e.dataset.key));n=s.v.filter((v,i)=>s.q[i+'-'+v]?.ok).length}catch{}
-  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'문제 10개가 기다리고 있어요';
+  e.textContent=n?`10문제 중 ${n}문제를 맞혔어요`:'';
 });
 show();addEventListener('pageshow',show);
 }
