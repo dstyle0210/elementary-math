@@ -28,6 +28,7 @@ button.go{background:var(--key);border-color:var(--key);color:var(--onkey);font-
 .fr{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;line-height:1.15;font-size:.86em;font-weight:700;margin:-2px 3px}.fr i{font-style:normal;padding:1px 5px}.fr i:first-child{border-bottom:2px solid currentColor}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 .top{background:var(--field)!important;color:var(--on)}.top nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}.top nav a{color:inherit;font-weight:700;padding:8px 0}
+.hb0{margin:0 auto 14px!important}a.home{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 18px;font-weight:700;line-height:1.5;text-decoration:none}a.home:hover{text-decoration:underline}a.home:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .lab{background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,30px);margin-top:20px}
 .lab>b{font-size:19px}
 .rows{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:22px}
@@ -45,9 +46,10 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 #read{font-size:clamp(19px,2.6vw,25px);font-weight:700;margin-top:14px;max-width:none;min-height:2.6em}#comma{font-weight:500}
 </style>
 <header class="band top">
+<p class="hb0"><a class="home" href="../">첫 화면으로</a></p>
 <h1>수학 이해하기</h1>
 <p>문제를 풀기 전에, 수학에 나오는 말의 뜻부터 알고 가요. 궁금한 말을 골라 읽어 보세요.</p>
-<nav aria-label="주제"><a href="#su">수</a><a href="#sik">계산과 식</a><a href="#bunsu">분수와 소수</a><a href="#munja">문자와 식</a><a href="#dohyeong">도형과 자료</a><a href="#danwi">단위</a></nav>
+<nav aria-label="주제"><a href="#su">수</a><a href="#sik">계산과 식</a><a href="#bunsu">분수와 소수</a><a href="#munja">문자와 식</a><a href="#danwi">단위</a><a href="#dohyeong">도형과 자료</a></nav>
 <div class="lab"><b>큰 수를 넣으면 읽어 줘요</b>
 <div id="num"><input id="n" inputmode="numeric" aria-label="읽어 볼 수" maxlength="31" value="74203046804200"><button type="button" data-n="10000">1만</button><button type="button" data-n="100000000">1억</button><button type="button" data-n="74203046804200">74조쯤</button></div>
 <div id="chunks"></div><p id="read" aria-live="polite"></p><p id="comma"></p></div>
@@ -149,6 +151,22 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <details><summary>엄마가 물어볼 말: “□ + 3 = 8에서 □를 x로 바꾸면 무엇이 달라질까?”</summary><p>이름만 달라지고 뜻은 같아요. 둘 다 5를 넣으면 맞습니다.</p></details>
 </section>
 
+<style>
+.steps{display:flex;flex-wrap:wrap;gap:8px 0;align-items:center;margin:14px 0 8px}.steps span{background:var(--field);color:var(--on);border-radius:12px;padding:8px 16px;font:400 24px Jua,sans-serif}.steps i{font-style:normal;font-weight:700;padding:0 10px}
+</style>
+<section class="band" id="danwi">
+<h2>단위</h2>
+<div class="lab"><b>길이</b><div class="steps"><span>1 mm</span><i>× 10 →</i><span>1 cm</span><i>× 100 →</i><span>1 m</span><i>× 1000 →</i><span>1 km</span></div><p>밀리미터, 센티미터, 미터, 킬로미터라고 읽어요. 1 cm = 10 mm, 1 m = 100 cm, 1 km = 1000 m예요.</p></div>
+<div class="lab"><b>무게</b><div class="steps"><span>1 g</span><i>× 1000 →</i><span>1 kg</span><i>× 1000 →</i><span>1 t</span></div><p>그램, 킬로그램, 톤이라고 읽어요. 1 kg = 1000 g, 1 t = 1000 kg이에요. 물 1 L의 무게가 약 1 kg이에요.</p></div>
+<div class="lab"><b>들이</b><div class="steps"><span>1 mL</span><i>× 1000 →</i><span>1 L</span></div><p>밀리리터, 리터라고 읽어요. 들이는 그릇 안에 담을 수 있는 양이에요. 1 L = 1000 mL예요.</p></div>
+<div class="lab"><b>시간</b><div class="steps"><span>1초</span><i>× 60 →</i><span>1분</span><i>× 60 →</i><span>1시간</span><i>× 24 →</i><span>1일</span><i>× 7 →</i><span>1주</span></div><p>1개월은 28일에서 31일까지 있어서 약 30일, 약 4주로 어림해요. 1년은 12개월이고 365일, 약 52주예요. 윤년은 366일이고, 보통 4년마다 돌아와요.</p></div>
+<details><summary>엄마가 물어볼 말: “1시간은 몇 초일까?”</summary><p>1시간은 60분, 1분은 60초이니 60 × 60 = 3600초예요.</p></details>
+<div class="lab"><b>넓이</b><div class="steps"><span>1 cm²</span><i>× 10000 →</i><span>1 m²</span><i>× 1000000 →</i><span>1 km²</span></div><p>제곱센티미터, 제곱미터, 제곱킬로미터라고 읽어요. 1 m²는 한 변이 1 m인 정사각형의 넓이예요. 한 변이 100 cm이니 100 × 100 = 10000 cm²가 됩니다.</p></div>
+<details><summary>엄마가 물어볼 말: “1 m는 100 cm인데, 1 m²는 왜 100 cm²가 아닐까?”</summary><p>넓이는 가로와 세로를 모두 생각해야 해요. 한 변이 1 cm인 타일이 한 줄에 100장씩 100줄 들어가니 10000장, 곧 10000 cm²예요.</p></details>
+<div class="lab"><b>부피</b> <small style="font-weight:700;color:var(--key)">6학년에서 배워요</small><div class="steps"><span>1 cm³</span><i>× 1000000 →</i><span>1 m³</span></div><p>세제곱센티미터, 세제곱미터라고 읽어요. 부피는 물건이 차지하는 공간의 크기예요. 1 m³는 한 모서리가 1 m인 정육면체의 부피이고, 100 × 100 × 100 = 1000000 cm³예요. 1 cm³는 1 mL와 같은 크기예요.</p></div>
+<details><summary>엄마가 물어볼 말: “부피와 들이는 어떻게 다를까?”</summary><p>컵으로 생각해 보세요. 컵이 차지하는 공간이 부피이고, 컵 안에 담을 수 있는 물의 양이 들이예요. 컵이 두꺼울수록 둘의 차이가 커져요.</p></details>
+</section>
+
 <section class="band" id="dohyeong">
 <h2>도형과 자료</h2>
 <div class="rows">
@@ -170,22 +188,6 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <div><h3>원기둥, 원뿔, 구<b class="t">6학년에서 배워요</b></h3><p>원기둥은 위와 아래가 똑같은 원, 원뿔은 원 하나와 꼭짓점 하나, 구는 어디서 봐도 원이에요.</p><span class="ex">통조림 캔, 고깔모자, 공</span></div>
 </div>
 <details><summary>엄마가 물어볼 말: “평균이 가장 큰 수보다 클 수 있을까?”</summary><p>그럴 수 없어요. 많은 쪽에서 덜어 적은 쪽에 나눠 주는 것이라, 평균은 가장 작은 수와 가장 큰 수 사이에 있어요.</p></details>
-</section>
-
-<style>
-.steps{display:flex;flex-wrap:wrap;gap:8px 0;align-items:center;margin:14px 0 8px}.steps span{background:var(--field);color:var(--on);border-radius:12px;padding:8px 16px;font:400 24px Jua,sans-serif}.steps i{font-style:normal;font-weight:700;padding:0 10px}
-</style>
-<section class="band" id="danwi">
-<h2>단위</h2>
-<div class="lab"><b>길이</b><div class="steps"><span>1 mm</span><i>× 10 →</i><span>1 cm</span><i>× 100 →</i><span>1 m</span><i>× 1000 →</i><span>1 km</span></div><p>밀리미터, 센티미터, 미터, 킬로미터라고 읽어요. 1 cm = 10 mm, 1 m = 100 cm, 1 km = 1000 m예요.</p></div>
-<div class="lab"><b>무게</b><div class="steps"><span>1 g</span><i>× 1000 →</i><span>1 kg</span><i>× 1000 →</i><span>1 t</span></div><p>그램, 킬로그램, 톤이라고 읽어요. 1 kg = 1000 g, 1 t = 1000 kg이에요. 물 1 L의 무게가 약 1 kg이에요.</p></div>
-<div class="lab"><b>들이</b><div class="steps"><span>1 mL</span><i>× 1000 →</i><span>1 L</span></div><p>밀리리터, 리터라고 읽어요. 들이는 그릇 안에 담을 수 있는 양이에요. 1 L = 1000 mL예요.</p></div>
-<div class="lab"><b>시간</b><div class="steps"><span>1초</span><i>× 60 →</i><span>1분</span><i>× 60 →</i><span>1시간</span><i>× 24 →</i><span>1일</span><i>× 7 →</i><span>1주</span></div><p>1개월은 28일에서 31일까지 있어서 약 30일, 약 4주로 어림해요. 1년은 12개월이고 365일, 약 52주예요. 윤년은 366일이고, 보통 4년마다 돌아와요.</p></div>
-<details><summary>엄마가 물어볼 말: “1시간은 몇 초일까?”</summary><p>1시간은 60분, 1분은 60초이니 60 × 60 = 3600초예요.</p></details>
-<div class="lab"><b>넓이</b><div class="steps"><span>1 cm²</span><i>× 10000 →</i><span>1 m²</span><i>× 1000000 →</i><span>1 km²</span></div><p>제곱센티미터, 제곱미터, 제곱킬로미터라고 읽어요. 1 m²는 한 변이 1 m인 정사각형의 넓이예요. 한 변이 100 cm이니 100 × 100 = 10000 cm²가 됩니다.</p></div>
-<details><summary>엄마가 물어볼 말: “1 m는 100 cm인데, 1 m²는 왜 100 cm²가 아닐까?”</summary><p>넓이는 가로와 세로를 모두 생각해야 해요. 한 변이 1 cm인 타일이 한 줄에 100장씩 100줄 들어가니 10000장, 곧 10000 cm²예요.</p></details>
-<div class="lab"><b>부피</b> <small style="font-weight:700;color:var(--key)">6학년에서 배워요</small><div class="steps"><span>1 cm³</span><i>× 1000000 →</i><span>1 m³</span></div><p>세제곱센티미터, 세제곱미터라고 읽어요. 부피는 물건이 차지하는 공간의 크기예요. 1 m³는 한 모서리가 1 m인 정육면체의 부피이고, 100 × 100 × 100 = 1000000 cm³예요. 1 cm³는 1 mL와 같은 크기예요.</p></div>
-<details><summary>엄마가 물어볼 말: “부피와 들이는 어떻게 다를까?”</summary><p>컵으로 생각해 보세요. 컵이 차지하는 공간이 부피이고, 컵 안에 담을 수 있는 물의 양이 들이예요. 컵이 두꺼울수록 둘의 차이가 커져요.</p></details>
 </section>
 <footer class="band"><p style="font-size:17px;font-weight:700"><a href="../" style="color:inherit">첫 화면으로</a></p><p style="font-size:14px;margin-top:12px">아이에게 수학을 가르치며 적어 둔 메모를 다시 정리했습니다.</p></footer>
 <script>
