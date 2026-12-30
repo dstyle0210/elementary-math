@@ -35,8 +35,6 @@ button.go{background:var(--key);border-color:var(--key);color:var(--onkey);font-
 .rows b.t{display:inline-block;font-size:14px;color:var(--key);margin-left:8px;font-family:"Noto Sans KR",sans-serif}
 .ex{display:block;font-weight:700;margin-top:6px}
 details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
-.more{margin-top:14px!important;font-weight:700}.more a{color:inherit}
-.next{margin-top:14px!important}.next a{display:inline-block;background:var(--key);color:var(--onkey);font-weight:700;border-radius:12px;padding:10px 20px;text-decoration:none}.next a:hover{text-decoration:underline}
 @media(max-width:700px){.rows{grid-template-columns:1fr}}
 </style>
 </head>
@@ -58,13 +56,13 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <section class="band" id="su">
 <h2>수</h2>
 <div class="rows">
+<div><h3>숫자와 수</h3><p>숫자는 0부터 9까지 열 개의 기호예요. 이 기호로 개수나 크기를 나타낸 것이 수입니다.</p><span class="ex">숫자 1과 2로 수 12, 21을 만들 수 있어요.</span></div>
+<div><h3>수의 단위</h3><p>일, 십, 백, 천이 되풀이되고, 네 자리마다 새 이름이 붙어요.</p><span class="ex">만 → 억 → 조 → 경 → 해</span></div>
+<div><h3>큰 수 읽기</h3><p>오른쪽부터 네 자리씩 끊고, 끊은 자리에 만, 억, 조를 붙여 읽어요.</p><span class="ex">74|2030|4680|4200<br>칠십사조 이천삼십억 사천육백팔십만 사천이백</span></div>
 <div><h3>몇과 몇째<b class="t">1학년에서 배워요</b></h3><p>몇은 모두 합한 개수이고, 몇째는 순서예요.</p><span class="ex">셋은 3개, 셋째는 3번째에 있는 하나</span></div>
 <div><h3>묶음과 낱개<b class="t">1학년에서 배워요</b></h3><p>10개씩 묶은 수를 앞에, 남은 낱개의 수를 뒤에 써요.</p><span class="ex">10개씩 묶음 3개와 낱개 4개는 34</span></div>
 <div><h3>짝수와 홀수<b class="t">1학년에서 배워요</b></h3><p>둘씩 짝지을 때 남는 것이 없으면 짝수, 하나가 남으면 홀수예요.</p><span class="ex">8은 짝수, 7은 홀수</span></div>
 <div><h3>자리의 값<b class="t">2학년에서 배워요</b></h3><p>같은 숫자라도 어느 자리에 있는지에 따라 나타내는 값이 달라요.</p><span class="ex">345에서 3은 300, 4는 40, 5는 5</span></div>
-<div><h3>숫자와 수</h3><p>숫자는 0부터 9까지 열 개의 기호예요. 이 기호로 개수나 크기를 나타낸 것이 수입니다.</p><span class="ex">숫자 1과 2로 수 12, 21을 만들 수 있어요.</span></div>
-<div><h3>수의 단위</h3><p>일, 십, 백, 천이 되풀이되고, 네 자리마다 새 이름이 붙어요.</p><span class="ex">만 → 억 → 조 → 경 → 해</span></div>
-<div><h3>큰 수 읽기</h3><p>오른쪽부터 네 자리씩 끊고, 끊은 자리에 만, 억, 조를 붙여 읽어요.</p><span class="ex">74|2030|4680|4200<br>칠십사조 이천삼십억 사천육백팔십만 사천이백</span></div>
 <div><h3>큰 수 쓰기</h3><p>쓸 때는 세 자리마다 쉼표를 찍기도 해요. 읽을 때는 넷, 쉼표는 셋이라고 기억하세요.</p><span class="ex">74,203,046,804,200</span></div>
 <div><h3>자연수</h3><p>1, 2, 3처럼 개수를 셀 때 쓰는 수예요. 양의 정수라고도 해요.</p><span class="ex">+5와 5는 같은 수라서 +는 보통 쓰지 않아요.</span></div>
 <div><h3>정수<b class="t">중학교에서 배워요</b></h3><p>양의 정수, 0, 음의 정수를 모두 모은 이름이에요. 0은 양수도 음수도 아니에요.</p><span class="ex">… −3, −2, −1, 0, 1, 2, 3 …</span></div>
@@ -72,10 +70,6 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <div><h3>올림, 버림, 반올림</h3><p>구하려는 자리 아래 수를 올리거나 버려서 간단한 수로 나타내는 방법이에요. 반올림은 바로 아래 숫자가 5보다 작으면 버리고, 5이거나 5보다 크면 올려요.</p><span class="ex">347을 십의 자리까지: 올림 350, 버림 340, 반올림 350</span></div>
 </div>
 <details><summary>엄마가 물어볼 말: “10000은 왜 천이 열 개일까?”</summary><p>자리가 하나 왼쪽으로 갈 때마다 10배가 되기 때문이에요. 1000이 10개 모이면 10000, 만이 됩니다.</p></details>
-<p class="more"><a href="../su9/">1학년 1학기 1단원 9까지의 수</a>, <a href="../su50/">5단원 50까지의 수로 이어서 공부하기</a></p>
-<p class="more"><a href="../su100/">1학년 2학기 1단원 100까지의 수로 이어서 공부하기</a></p>
-<p class="more"><a href="../su1000/">2학년 1학기 1단원 세 자리 수로 이어서 공부하기</a></p>
-<p class="more"><a href="../beomwi/">5학년 2학기 1단원 수의 범위와 올림·버림·반올림으로 이어서 공부하기</a></p>
 </section>
 
 <style>
@@ -107,10 +101,6 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <div><h3>세로로 곱하고 나누기</h3><p>곱셈은 자리마다 곱한 수를 마지막에 더해요. 나눗셈은 나누는 수를 몇 번 뺄 수 있는지 큰 자리부터 찾아요.</p><span class="ex">23 × 12 = 23 × 2 + 23 × 10 = 46 + 230 = 276</span></div>
 </div>
 <details><summary>엄마가 물어볼 말: “양쪽에서 똑같이 빼면 저울은 어떻게 될까?”</summary><p>그대로 평평해요. 등식은 양쪽에 같은 수를 더하거나 빼거나 곱해도, 0이 아닌 같은 수로 나누어도 등식 그대로예요.</p></details>
-<p class="more"><a href="../deohagi/">1학년 1학기 3단원 덧셈과 뺄셈으로 이어서 공부하기</a></p>
-<p class="more"><a href="../deohagi1/">1학년 2학기 2단원 덧셈과 뺄셈(1)</a>, <a href="../deohagi2/">4단원 덧셈과 뺄셈(2)</a>, <a href="../deohagi3/">6단원 덧셈과 뺄셈(3)으로 이어서 공부하기</a></p>
-<p class="more"><a href="../deohagi4/">2학년 1학기 3단원 덧셈과 뺄셈</a>, <a href="../gopsem/">6단원 곱셈으로 이어서 공부하기</a></p>
-<p class="more"><a href="../honhap/">5학년 1단원 자연수의 혼합 계산으로 이어서 공부하기</a></p>
 </section>
 
 <style>
@@ -144,10 +134,6 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <div><h3>비례식과 비례배분<b class="t">6학년에서 배워요</b></h3><p>비율이 같은 두 비를 등호로 이은 식이 비례식이에요. 전체를 주어진 비로 나누는 것은 비례배분이에요.</p><span class="ex">2 : 3 = 4 : 6</span></div>
 </div>
 <details><summary>엄마가 물어볼 말: “반을 분수, 소수, 퍼센트로 말해 볼까?”</summary><p>1/2, 0.5, 50%예요. 이름은 달라도 같은 크기입니다. 위의 100칸에서 50칸을 색칠해 확인해 보세요.</p></details>
-<p class="more"><a href="../yakbun/">5학년 4단원 약분과 통분</a>, <a href="../bunsu/">5단원 분수의 덧셈과 뺄셈으로 이어서 공부하기</a></p>
-<p class="more"><a href="../bunsugop/">5학년 2학기 2단원 분수의 곱셈</a>, <a href="../sosugop/">4단원 소수의 곱셈으로 이어서 공부하기</a></p>
-<p class="more"><a href="../bunsunanum1/">6학년 1학기 1단원 분수의 나눗셈</a>, <a href="../sosunanum1/">3단원 소수의 나눗셈</a>, <a href="../biyul/">4단원 비와 비율로 이어서 공부하기</a></p>
-<p class="more"><a href="../bunsunanum2/">6학년 2학기 1단원 분수의 나눗셈</a>, <a href="../sosunanum2/">3단원 소수의 나눗셈</a>, <a href="../birye/">4단원 비례식과 비례배분으로 이어서 공부하기</a></p>
 </section>
 
 <section class="band" id="munja">
@@ -162,7 +148,6 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <div><h3>다항식</h3><p>항 하나, 또는 여러 개를 더한 식이에요. 단항식도 다항식에 들어가요.</p><span class="ex">2 × x + 3은 항이 두 개</span></div>
 </div>
 <details><summary>엄마가 물어볼 말: “□ + 3 = 8에서 □를 x로 바꾸면 무엇이 달라질까?”</summary><p>이름만 달라지고 뜻은 같아요. 둘 다 5를 넣으면 맞습니다.</p></details>
-<p class="more"><a href="../daeeung/">5학년 3단원 대응 관계로 이어서 공부하기</a></p>
 </section>
 
 <section class="band" id="dohyeong">
@@ -186,12 +171,6 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <div><h3>원기둥, 원뿔, 구<b class="t">6학년에서 배워요</b></h3><p>원기둥은 위와 아래가 똑같은 원, 원뿔은 원 하나와 꼭짓점 하나, 구는 어디서 봐도 원이에요.</p><span class="ex">통조림 캔, 고깔모자, 공</span></div>
 </div>
 <details><summary>엄마가 물어볼 말: “평균이 가장 큰 수보다 클 수 있을까?”</summary><p>그럴 수 없어요. 많은 쪽에서 덜어 적은 쪽에 나눠 주는 것이라, 평균은 가장 작은 수와 가장 큰 수 사이에 있어요.</p></details>
-<p class="more"><a href="../moyang/">1학년 1학기 2단원 여러 가지 모양으로 이어서 공부하기</a></p>
-<p class="more"><a href="../sigak/">1학년 2학기 3단원 모양과 시각</a>, <a href="../gyuchik/">5단원 규칙 찾기로 이어서 공부하기</a></p>
-<p class="more"><a href="../dohyeong2/">2학년 1학기 2단원 여러 가지 도형</a>, <a href="../giri/">4단원 길이 재기</a>, <a href="../bunryu/">5단원 분류하기로 이어서 공부하기</a></p>
-<p class="more"><a href="../hapdong/">5학년 2학기 3단원 합동과 대칭</a>, <a href="../pyeonggyun/">6단원 평균과 가능성으로 이어서 공부하기</a></p>
-<p class="more"><a href="../gakgidung/">6학년 1학기 2단원 각기둥과 각뿔</a>, <a href="../graph/">5단원 여러 가지 그래프로 이어서 공부하기</a></p>
-<p class="more"><a href="../ipche/">6학년 2학기 2단원 공간과 입체</a>, <a href="../won/">5단원 원의 둘레와 넓이</a>, <a href="../wongidung/">6단원 원기둥, 원뿔, 구로 이어서 공부하기</a></p>
 </section>
 
 <style>
@@ -206,11 +185,8 @@ details{margin-top:22px!important;border-top:2px solid var(--line);padding-top:8
 <details><summary>엄마가 물어볼 말: “1시간은 몇 초일까?”</summary><p>1시간은 60분, 1분은 60초이니 60 × 60 = 3600초예요.</p></details>
 <div class="lab"><b>넓이</b><div class="steps"><span>1 cm²</span><i>× 10000 →</i><span>1 m²</span><i>× 1000000 →</i><span>1 km²</span></div><p>제곱센티미터, 제곱미터, 제곱킬로미터라고 읽어요. 1 m²는 한 변이 1 m인 정사각형의 넓이예요. 한 변이 100 cm이니 100 × 100 = 10000 cm²가 됩니다.</p></div>
 <details><summary>엄마가 물어볼 말: “1 m는 100 cm인데, 1 m²는 왜 100 cm²가 아닐까?”</summary><p>넓이는 가로와 세로를 모두 생각해야 해요. 한 변이 1 cm인 타일이 한 줄에 100장씩 100줄 들어가니 10000장, 곧 10000 cm²예요.</p></details>
-<p class="next"><a href="../dagak/">5학년 6단원 다각형의 둘레와 넓이로 이어서 공부하기</a></p>
 <div class="lab"><b>부피</b> <small style="font-weight:700;color:var(--key)">6학년에서 배워요</small><div class="steps"><span>1 cm³</span><i>× 1000000 →</i><span>1 m³</span></div><p>세제곱센티미터, 세제곱미터라고 읽어요. 부피는 물건이 차지하는 공간의 크기예요. 1 m³는 한 모서리가 1 m인 정육면체의 부피이고, 100 × 100 × 100 = 1000000 cm³예요. 1 cm³는 1 mL와 같은 크기예요.</p></div>
 <details><summary>엄마가 물어볼 말: “부피와 들이는 어떻게 다를까?”</summary><p>컵으로 생각해 보세요. 컵이 차지하는 공간이 부피이고, 컵 안에 담을 수 있는 물의 양이 들이예요. 컵이 두꺼울수록 둘의 차이가 커져요.</p></details>
-<p class="next"><a href="../yukmyeonche/">5학년 2학기 5단원 직육면체와 정육면체로 이어서 공부하기</a></p>
-<p class="next"><a href="../bupi/">6학년 1학기 6단원 직육면체의 겉넓이와 부피로 이어서 공부하기</a></p>
 </section>
 <footer class="band"><p style="font-size:17px;font-weight:700"><a href="../" style="color:inherit">첫 화면으로</a></p><p style="font-size:14px;margin-top:12px">아이에게 수학을 가르치며 적어 둔 메모를 다시 정리했습니다.</p></footer>
 <script>
