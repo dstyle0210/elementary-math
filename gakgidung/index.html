@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>각기둥과 각뿔 함께 공부</title>
+<meta name="description" content="초등 6학년 1학기 2단원 각기둥과 각뿔. 각기둥과 각뿔의 이름과 구성 요소를 그림으로 비교하고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/gakgidung/">
+<meta property="og:title" content="각기둥과 각뿔: 도형을 바꿔 가며 면과 모서리를 세고 문제 10개 풀기">
+<meta property="og:description" content="각기둥과 각뿔의 이름과 구성 요소를 그림으로 비교하고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/gakgidung/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1303);--ink:light-dark(#2c1e04,#fff3da);--field:light-dark(#ffc65c,#7d5200);--onfield:light-dark(#2c1e04,#fff3da);--pale:light-dark(#fff0cf,#352407);--leaf:light-dark(#1d3f8f,#a9c2ff);--onleaf:light-dark(#fff,#0a1836);--line:light-dark(#e0c283,#6b5018);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:460px;width:100%}.tb div{display:grid;grid-template-columns:1fr 1fr}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:9px 12px;text-align:center}.tb b{background:var(--pale);display:grid;place-items:center}.tb span{font-weight:700;font-size:22px}
+.lab .tb{margin-inline:auto}.nl{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:700 16px "Noto Sans KR",sans-serif}#fig{margin-bottom:14px}
+.tray{display:grid;grid-template-columns:repeat(5,auto);gap:4px;background:var(--pale);border:2px solid var(--line);border-radius:16px;padding:10px}.tray.w{border-style:dashed;border-color:var(--bad)}.tray i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc04d,#ef7a08)}
+.ar{display:grid;width:100%;max-width:420px;border:2.5px solid var(--ink);margin:0 auto}.vis .ar{margin:0;max-width:340px}.ar i{border:1px solid var(--ink)}.ar .on,.part>.on{background:color-mix(in srgb,var(--field) 45%,var(--bg))}.ar .on2,.part>.on2{background:light-dark(#ffe9a8,#5a4a12)}.ar .ov,.part>.ov{background:light-dark(#ff8f5a,#b5501e)}
+.part{display:grid;grid-template-columns:44px 6fr 1.6fr;grid-template-rows:auto 110px 62px;max-width:380px;text-align:center}.part>*{display:grid;place-items:center;font-weight:700}.part>span{border:2px solid var(--ink);margin:-1px;font-size:20px}
+.ax{stroke:var(--leaf);stroke-width:4;stroke-dasharray:12 6}
+.mid{display:flex;justify-content:center}.bx3{max-width:100%;height:auto}.c0{fill:var(--pale)}.c1{fill:var(--field)}.c2{fill:light-dark(#ffe08a,#7a5c0a)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.so{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.da{stroke:var(--ink);stroke-width:2.2;stroke-dasharray:6 6}.bx3 text{font-size:17px}
+.key{display:grid;gap:8px}.key b{padding:5px 12px;border-radius:10px;border:2px solid var(--ink)}.c1b{background:var(--field)}.c2b{background:light-dark(#ffe08a,#7a5c0a)}.c3b{background:light-dark(#8fd3e8,#1d6078)}
+.st{display:flex;gap:14px;align-items:end;justify-content:center;width:max-content;max-width:100%;margin:0 auto}.vis .st{margin:0}.st>div{text-align:center}.st span{display:flex;flex-direction:column-reverse;gap:3px;height:calc(var(--h)*27px);width:46px}.st i{height:24px;border:2px solid var(--ink);border-radius:6px}.st .on{background:var(--field)}.st .on2{background:light-dark(#ffb65c,#a85208)}.st .mv{background:light-dark(#ffb65c,#a85208);border-style:dashed}.st b{font-size:20px}
+.arr{font-size:28px;font-weight:700}.bag{width:100px;height:auto;display:block;margin:0 auto}.nl text{font-size:21px}.gd text{font-size:20px}.lab .bag{width:200px}.bg{text-align:center}.bg b{font-size:22px}.wd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.wd span{padding:12px 4px;text-align:center;font-weight:700;border-radius:10px;font-size:15px;background:var(--pale)}.wd span:nth-child(3){background:color-mix(in srgb,var(--field) 55%,var(--bg))}.wd span:nth-child(n+4){background:var(--field)}
+.pz{width:110px}.pon{fill:var(--field);stroke:var(--ink);stroke-width:2.5}.pof{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}.big0{font-size:30px}.whole .on4{background:light-dark(#ffb9cf,#8a2f52)}.whole .on3{background:light-dark(#ffd970,#7a5c0a)}
+.sd,.pn,.pi,.ld{display:block;height:auto;max-width:100%}.sd{width:150px}.sds{display:grid;grid-template-columns:repeat(3,minmax(0,150px));gap:8px 20px}.sds>div{text-align:center}.sds .sd{width:100%}.big1 .sd{width:230px}.one .sd{width:150px}.pn{width:300px}.pn .so{stroke-width:2.5}
+.t3{border-collapse:collapse;margin:12px 0;width:100%;max-width:520px}.lab .t3{margin-inline:auto}.t3 th,.t3 td{border:2px solid var(--line);padding:7px 8px;text-align:center}.t3 th{background:var(--pale)}.t3 td{font-weight:700}
+.ld{width:200px}.ld text{font-size:26px}.ld .qq{fill:var(--leaf)}.ld .kd{fill:var(--leaf)}.ld .id{fill:var(--ink)}.lnn{fill:none;stroke:var(--ink);stroke-width:2.5}
+.ar .on9{background:var(--field)}.cup{width:52px}.hoop{display:grid;grid-template-columns:repeat(5,44px);gap:8px}.hoop i{aspect-ratio:1;border-radius:50%;border:3px solid var(--ink)}.hoop .in{background:light-dark(#ff8f3d,#c25d10)}.lb{display:flex;gap:6px;font-weight:700;text-align:center;margin-top:4px}
+.bd{display:flex;border:2.5px solid var(--ink);border-radius:8px;overflow:hidden;min-height:78px}.bd span{display:grid;align-content:center;text-align:center;font-size:15px;line-height:1.35;overflow:hidden;white-space:nowrap}.bd span+span{border-left:2px solid var(--ink)}.bd b{display:block}.bd .p3{font-size:13px;letter-spacing:-.6px}.sc{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-top:4px}
+.p0{background:var(--field)}.p1{background:light-dark(#ffe08a,#7a5c0a)}.p2{background:light-dark(#8fd3e8,#1d6078)}.p3{background:light-dark(#ffb9cf,#8a2f52)}.pi{width:260px}.pi path{stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.q0{fill:var(--field)}.q1{fill:light-dark(#ffe08a,#7a5c0a)}.q2{fill:light-dark(#8fd3e8,#1d6078)}.q3{fill:light-dark(#ffb9cf,#8a2f52)}
+.th{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>6학년 1학기 수학 2단원</p><h1>각기둥과 각뿔</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<div class="pick" id="kd"></div><b>밑면의 모양</b><div class="pick" id="ns"></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">외우기 전에 위, 아래, 옆으로 나누어 세게 해 주세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>각기둥: 위와 아래가 똑같은 기둥</h3><p class="speech">“이 상자의 윗면과 아랫면을 봐. 모양이 어때? 옆면은 무슨 모양이야?”</p></div>
+<div><div class="vis" id="v0"></div><p>윗면과 아랫면이 <b>서로 평행하고 합동인 다각형</b>이면 각기둥입니다. 이 두 면이 밑면이고, 밑면과 만나는 면은 옆면이에요. 각기둥의 옆면은 모두 직사각형입니다.</p><dl><dt>자주 하는 실수</dt><dd>바닥에 닿은 면만 밑면이라고 생각합니다. 상자를 눕혀도 평행하고 합동인 두 면이 밑면이라고 알려 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“통조림 캔은 각기둥일까?” 밑면이 다각형이 아니라 원이어서 아니라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>이름은 밑면이 정한다</h3><p class="speech">“밑면이 삼각형이면 삼각기둥이야. 그럼 밑면이 육각형이면?”</p></div>
+<div><div class="vis" id="v1"></div><p>육각기둥입니다. <b>밑면의 모양만 보면 이름을 알 수 있어요.</b> 옆면의 수는 밑면의 변의 수와 같아서, 옆면이 5개이면 오각기둥입니다.</p><dl><dt>자주 하는 실수</dt><dd>옆면이 사각형인 것을 보고 모두 사각기둥이라고 합니다. 이름은 옆면이 아니라 밑면에서 온다고 말해 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“옆면이 7개인 각기둥의 이름은?” 칠각기둥이라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>각뿔: 한 점으로 모이는 모양</h3><p class="speech">“피라미드는 위로 갈수록 어떻게 돼? 밑면은 몇 개야?”</p></div>
+<div><div class="vis" id="v2"></div><p>밑면이 하나이고 옆면이 모두 한 점에서 만나면 각뿔입니다. 그 점이 <b>각뿔의 꼭짓점</b>이에요. 각뿔의 옆면은 모두 삼각형이고, 이름은 각기둥처럼 밑면의 모양으로 정합니다.</p><dl><dt>자주 하는 실수</dt><dd>옆면이 삼각형이라 모두 삼각뿔이라고 합니다. 밑면을 뒤집어 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“밑면이 사각형이고 옆면이 삼각형 4개이면?” 사각뿔이라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>면, 모서리, 꼭짓점 세는 규칙</h3><p class="speech">“오각기둥을 셀 때 위에 5개, 아래에 5개, 기둥에 5개. 모서리는 모두 몇 개야?”</p></div>
+<div><div class="vis" id="v3"></div><p>15개입니다. 각기둥은 밑면의 변의 수가 ■일 때 <b>면은 ■ + 2, 모서리는 ■ × 3, 꼭짓점은 ■ × 2</b>예요. 각뿔은 <b>면과 꼭짓점이 ■ + 1, 모서리가 ■ × 2</b>입니다.</p><dl><dt>자주 하는 실수</dt><dd>규칙을 외우다가 각기둥과 각뿔을 섞습니다. 외우지 말고 위, 아래, 옆으로 나누어 세게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“육각뿔의 모서리는?” 밑면에 6개, 옆에 6개로 12개라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>각기둥의 전개도</h3><p class="speech">“이 전개도를 접으면 밑면 두 개는 어디로 갈까?”</p></div>
+<div><div class="vis" id="v4"></div><p><b>밑면 2개와, 밑면의 변의 수만큼의 직사각형</b>이 있으면 됩니다. 밑면은 옆면 띠의 위와 아래에 하나씩 붙어요. 접었을 때 만나는 변끼리는 길이가 같습니다.</p><dl><dt>자주 하는 실수</dt><dd>밑면 두 개를 같은 쪽에 붙입니다. 접으면 두 밑면이 겹치고 반대쪽이 뚫린다는 것을 종이로 보여 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“삼각기둥의 전개도에는 어떤 모양이 몇 개 있어?” 삼각형 2개와 직사각형 3개라고 답하면 됩니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../6-1/">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../bunsunanum1/">이전 단원: 분수의 나눗셈</a><a style="color:inherit;padding:8px 0" href="../sosunanum1/">다음 단원: 소수의 나눗셈</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 각기둥과 각뿔 그림: 뒤쪽 모서리는 점선 ----------
+const NM={3:'삼',4:'사',5:'오',6:'육',7:'칠',8:'팔',9:'구'},nm=(n,py)=>`${NM[n]}각${py?'뿔':'기둥'}`;
+const pts=a=>a.map(p=>p.map(x=>x.toFixed(1)).join(',')).join(' ');
+const solid=(n,py)=>{
+  const t0={3:.5,4:.45,5:.32,6:.25,7:.2,8:.18}[n],B=Array.from({length:n},(_,i)=>{const a=t0+2*Math.PI*i/n;return[90+70*Math.cos(a),146+24*Math.sin(a)]}),T=B.map(([x,y])=>py?[90,16]:[x,y-112]),nx=i=>(i+1)%n,c=(a,b,p)=>(b[0]-a[0])*(p[1]-a[1])-(b[1]-a[1])*(p[0]-a[0])>0;
+  const vis=B.map((_,i)=>c(B[i],B[nx(i)],T[i])),L=(a,b,k)=>`<path d="M${pts([a])}L${pts([b])}" class="${k}"/>`;
+  let s='',h='',v='';
+  B.forEach((b,i)=>{if(vis[i])s+=`<polygon points="${pts(py?[b,B[nx(i)],T[i]]:[b,B[nx(i)],T[nx(i)],T[i]])}" class="c1"/>`;
+    vis[i]?v+=L(b,B[nx(i)],'so'):h+=L(b,B[nx(i)],'da');
+    vis[i]||vis[(i+n-1)%n]?v+=L(b,T[i],'so'):h+=L(b,T[i],'da');if(!py)v+=L(T[i],T[nx(i)],'so')});
+  if(!py)s+=`<polygon points="${pts(T)}" class="c2"/>`;
+  return`<svg class="sd" viewBox="8 0 164 178" aria-hidden="true">${s+h+v}</svg>`};
+const names=a=>`<div class="sds">${a.map(([n,py,t])=>`<div>${solid(n,py)}<b>${t??nm(n,py)}</b></div>`).join('')}</div>`;
+// 전개도: 옆면이 한 줄, 밑면은 둘째 옆면의 위와 아래
+const pnet=n=>{const w=n>4?34:50,h=74,R=w/2/Math.sin(Math.PI/n),ap=w/2/Math.tan(Math.PI/n),top=R+ap+4,cx=w*1.5+4;
+  const pg=dn=>{const cy=dn?top+h+ap:top-ap;return Array.from({length:n},(_,i)=>{const a=(dn?-Math.PI/2:Math.PI/2)+Math.PI/n+2*Math.PI*i/n;return[cx+R*Math.cos(a),cy+R*Math.sin(a)]})};
+  return`<svg class="pn" viewBox="0 0 ${n*w+8} ${2*top+h}" aria-hidden="true"><polygon points="${pts(pg(0))}" class="c2 so"/><polygon points="${pts(pg(1))}" class="c2 so"/><rect x="4" y="${top}" width="${n*w}" height="${h}" class="c1 so"/>${Array.from({length:n-1},(_,i)=>`<path d="M${4+w*(i+1)} ${top}v${h}" class="da"/>`).join('')}</svg>`};
+const cnt=(n,py)=>py?[n+1,2*n,n+1]:[n+2,3*n,2*n];
+const t3=r=>`<table class="t3">${r.map((x,i)=>`<tr>${x.map((c,j)=>i&&j?`<td>${c}</td>`:`<th>${c}</th>`).join('')}</tr>`).join('')}</table>`;
+// ---------- 도형 바꿔 보기 ----------
+const NS=[3,4,5,6,8];let ni=2,py=0;
+function lab(){const n=NS[ni],[f,e,v]=cnt(n,py);
+  $('plates').innerHTML=`<div class="mid big1">${solid(n,py)}</div>`+t3([['면','모서리','꼭짓점'],['','','']]).replace(/<tr><th><\/th>.*$/,`<tr><td>${f}개</td><td>${e}개</td><td>${v}개</td></tr></table>`);
+  $('say').textContent=`${nm(n,py)}이에요. 밑면은 ${NM[n]}각형 ${py?1:2}개, 옆면은 ${py?'삼각형':'직사각형'} ${n}개예요.`;
+  picks('kd',['각기둥','각뿔'],py);picks('ns',NS,ni,x=>NM[x]+'각형');
+}
+onPick('kd',i=>{py=i;lab()});onPick('ns',i=>{ni=i;lab()});lab();
+// ---------- 설명 그림 ----------
+const VIS=[
+ ()=>names([[3,0,''],[4,0,''],[6,0,'']])+'<p class="big">위와 아래가 평행하고 합동이에요</p>',
+ ()=>names([[3,0],[5,0],[6,0]])+'<p class="big">밑면이 오각형이면 오각기둥</p>',
+ ()=>names([[3,1],[4,1],[5,1]])+'<p class="big">옆면은 모두 삼각형</p>',
+ ()=>names([[5,0],[5,1]])+t3([['','면','모서리','꼭짓점'],['오각기둥','5 + 2 = 7','5 × 3 = 15','5 × 2 = 10'],['오각뿔','5 + 1 = 6','5 × 2 = 10','5 + 1 = 6']]),
+ ()=>`${pnet(3)}<p class="big">삼각형 2개와 직사각형 3개</p>`];
+// ---------- 문제: n은 밑면의 변의 수 ----------
+const say3=(k,v,tip)=>({k,v,ask:()=>'바르게 설명한 것을 고르세요.',o:(a,b,c)=>[a,b,c],ans:(a,b,c,x,y,z,i)=>[a,b,c][i],w:(a,b,c,x,y,z,i)=>{const r=[a,b,c].filter((_,j)=>j!==i);return{[r[0]]:x,[r[1]]:y}},steps:(a,b,c,x,y,z,i)=>[x,y,`${z} 답은 ${['첫','두','세'][i]} 번째 설명`],tip:()=>tip});
+const num=(k,v,py,what,f,w,st,tip)=>({k,v,u:'개',fig:n=>n<7?`<div class="one">${solid(n,py)}</div>`:'',ask:n=>`${nm(n,py)}의 ${pp1(what)} 모두 몇 개인가요?`,ans:f,w,steps:st,tip:()=>tip}),pp1=x=>x+(x==='모서리'?'는':'은');
+const Q=[
+{k:'이름 알기',v:[[5,0],[4,1],[6,0]],fig:(n,p)=>`<div class="one">${solid(n,p)}</div>`,ask:()=>'입체도형의 이름을 고르세요.',o:(n,p)=>[nm(n,1),nm(n+1,p),nm(n,0)],ans:(n,p)=>nm(n,p),w:(n,p)=>({[nm(n,1-p)]:p?'옆면이 한 점에서 만나고 있어요.':'위와 아래에 똑같은 밑면이 있어요.',[nm(n+1,p)]:'밑면의 변을 다시 세어 보세요.'}),steps:(n,p)=>[p?'밑면이 하나이고 옆면이 한 점에서 만나니 각뿔이에요.':'위와 아래의 면이 평행하고 합동이니 각기둥이에요.',`밑면은 변이 ${n}개인 ${NM[n]}각형이에요.`,`답은 ${nm(n,p)}`],tip:()=>'“위가 평평해, 뾰족해? 밑면은 무슨 모양이야?”'},
+say3('바른 설명 찾기',[['각기둥의 옆면은 모두 직사각형입니다.','각기둥의 밑면은 1개입니다.','각기둥의 두 밑면은 서로 수직입니다.','각기둥의 밑면은 위와 아래에 2개예요.','두 밑면은 서로 평행해요.','각기둥의 옆면은 모두 직사각형이에요.',0],['각뿔의 밑면은 2개입니다.','각뿔의 옆면은 모두 삼각형입니다.','각뿔의 꼭짓점은 모두 1개입니다.','각뿔의 밑면은 1개예요.','옆면이 모두 만나는 점은 1개지만, 밑면에도 꼭짓점이 있어요.','각뿔의 옆면은 모두 삼각형이에요.',1],['원기둥은 각기둥입니다.','각뿔의 이름은 옆면의 모양으로 정합니다.','오각기둥의 옆면은 5개입니다.','원은 다각형이 아니니 원기둥은 각기둥이 아니에요.','이름은 밑면의 모양으로 정해요.','옆면의 수는 밑면의 변의 수와 같아요.',2]],'“집에 있는 상자를 보면서 하나씩 확인해 볼까?”'),
+{k:'옆면의 수로 이름 찾기',v:[[7,0],[8,0],[6,1]],ask:(n,p)=>`옆면이 ${n}개인 ${p?'각뿔':'각기둥'}의 이름을 고르세요.`,o:(n,p)=>[nm(n-1,p),nm(n,p),nm(n+1,p)],ans:nm,w:(n,p)=>({[nm(n-1,p)]:`옆면이 ${n-1}개인 도형이에요.`,[nm(n+1,p)]:`옆면이 ${n+1}개인 도형이에요.`}),steps:(n,p)=>['옆면의 수는 밑면의 변의 수와 같아요.',`밑면은 변이 ${n}개인 ${NM[n]}각형이에요.`,`답은 ${nm(n,p)}`],tip:()=>'“밑면의 변 하나마다 옆면이 몇 개 붙을까?”'},
+num('각기둥의 면',[[5],[8],[6]],0,'면',n=>n+2,n=>({[n]:'옆면만 세었네요. 밑면도 세어 보세요.',[n+1]:'각기둥의 밑면은 2개예요.'}),n=>[`옆면은 ${n}개예요.`,'밑면은 위와 아래에 2개예요.',`${n} + 2 = ${n+2}, 답은 ${n+2}개`],'“옆면은 몇 개고, 밑면은 몇 개야?”'),
+num('각기둥의 모서리',[[6],[5],[7]],0,'모서리',n=>n*3,n=>({[n*2]:'위와 아래를 잇는 모서리를 빠뜨렸네요.',[n]:'한 밑면의 변만 세었네요.'}),n=>[`윗면에 ${n}개, 아랫면에 ${n}개, 옆에 ${n}개가 있어요.`,`${n} × 3 = ${n*3}, 답은 ${n*3}개`],'“위에 몇 개, 아래에 몇 개, 기둥에 몇 개야?”'),
+num('각뿔의 꼭짓점',[[5],[8],[6]],1,'꼭짓점',n=>n+1,n=>({[n]:'맨 위의 뾰족한 꼭짓점도 세어 보세요.',[n*2]:'각기둥의 꼭짓점 수예요. 각뿔은 위가 한 점이에요.',1:'밑면에 있는 꼭짓점도 세어 보세요.'}),n=>[`밑면에 ${n}개가 있어요.`,'맨 위에 각뿔의 꼭짓점이 1개 있어요.',`${n} + 1 = ${n+1}, 답은 ${n+1}개`],'“아래에 몇 개, 꼭대기에 몇 개야?”'),
+num('각뿔의 모서리',[[4],[7],[5]],1,'모서리',n=>n*2,n=>({[n*3]:'각기둥의 모서리 수예요. 각뿔은 위에 밑면이 없어요.',[n]:'밑면의 변만 세었네요. 꼭대기로 모이는 모서리도 세어 보세요.'}),n=>[`밑면에 ${n}개, 꼭대기로 모이는 모서리가 ${n}개예요.`,`${n} × 2 = ${n*2}, 답은 ${n*2}개`],'“꼭대기로 모이는 모서리는 몇 개야?”'),
+{k:'꼭짓점의 수로 이름 찾기',v:[[5],[6],[8]],ask:n=>`꼭짓점이 모두 ${n*2}개인 각기둥의 이름을 고르세요.`,o:n=>[nm(n+1),nm(n-1),nm(n)],ans:n=>nm(n),w:n=>({[nm(n+1)]:`${nm(n+1)}의 꼭짓점은 ${2*n+2}개예요.`,[nm(n-1)]:`${nm(n-1)}의 꼭짓점은 ${2*n-2}개예요.`}),steps:n=>['각기둥의 꼭짓점은 위와 아래에 똑같이 있어요.',`한 밑면에는 ${n*2} ÷ 2 = ${n}개`,`밑면이 ${NM[n]}각형이니 답은 ${nm(n)}`],tip:()=>'“위와 아래에 똑같이 나누면 한 면에 몇 개야?”'},
+{k:'전개도의 길이',v:[[3,4],[5,3],[6,2]],u:'cm',fig:n=>pnet(n),ask:(n,a)=>`밑면이 한 변의 길이가 ${a} cm인 정${NM[n]}각형인 각기둥의 전개도입니다. 옆면이 이어진 큰 직사각형의 가로 길이는 몇 cm인가요?`,ans:(n,a)=>n*a,w:(n,a)=>({[a]:'옆면 하나의 가로 길이예요.',[2*n*a]:'두 밑면의 둘레를 모두 더했네요. 옆면의 가로는 한 밑면의 둘레와 같아요.'}),steps:(n,a)=>['옆면의 가로는 밑면의 변과 맞닿아요.',`옆면이 ${n}개이니 ${a} × ${n} = ${n*a}, 답은 ${n*a} cm`],tip:()=>'“옆면을 말아서 밑면을 한 바퀴 두른다고 생각해 볼까?”'},
+{k:'모서리 길이의 합',v:[[3,4,7],[5,3,8],[4,5,6]],u:'cm',fig:n=>`<div class="one">${solid(n,0)}</div>`,ask:(n,a,h)=>`밑면이 한 변의 길이가 ${a} cm인 정${NM[n]}각형이고 높이가 ${h} cm인 각기둥이 있습니다. 모든 모서리 길이의 합은 몇 cm인가요?`,ans:(n,a,h)=>2*n*a+n*h,w:(n,a,h)=>({[n*a+n*h]:'밑면은 위와 아래에 2개 있어요.',[2*n*a]:'높이 방향의 모서리도 더해 주세요.',[2*n*a+h]:`높이 방향의 모서리는 ${n}개예요.`}),steps:(n,a,h)=>[`두 밑면의 모서리는 ${a} × ${n*2} = ${2*n*a}`,`높이 방향의 모서리는 ${h} × ${n} = ${n*h}`,`${2*n*a} + ${n*h} = ${2*n*a+n*h}, 답은 ${2*n*a+n*h} cm`],tip:()=>'“길이가 같은 모서리끼리 묶어 볼까?”'}
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='gakgidung-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>
