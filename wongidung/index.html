@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>원기둥, 원뿔, 구 함께 공부</title>
+<meta name="description" content="초등 6학년 2학기 6단원 원기둥, 원뿔, 구. 세 입체도형을 여러 방향에서 보고 돌리기 전의 모양과 비교하며, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/wongidung/">
+<meta property="og:title" content="원기둥, 원뿔, 구: 원기둥, 원뿔, 구를 비교하고 문제 10개 풀기">
+<meta property="og:description" content="세 입체도형을 여러 방향에서 보고 돌리기 전의 모양과 비교하며, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/wongidung/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1f0a17);--ink:light-dark(#340f27,#ffecf7);--field:light-dark(#f2a9d4,#822d63);--onfield:light-dark(#340f27,#ffecf7);--pale:light-dark(#fce6f3,#3a152c);--leaf:light-dark(#1d3f8f,#a9c2ff);--onleaf:light-dark(#fff,#0a1836);--line:light-dark(#dfb0cd,#74406a);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:460px;width:100%}.tb div{display:grid;grid-template-columns:1fr 1fr}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:9px 12px;text-align:center}.tb b{background:var(--pale);display:grid;place-items:center}.tb span{font-weight:700;font-size:22px}
+.lab .tb{margin-inline:auto}.nl{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:700 16px "Noto Sans KR",sans-serif}#fig{margin-bottom:14px}
+.tray{display:grid;grid-template-columns:repeat(5,auto);gap:4px;background:var(--pale);border:2px solid var(--line);border-radius:16px;padding:10px}.tray.w{border-style:dashed;border-color:var(--bad)}.tray i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc04d,#ef7a08)}
+.ar{display:grid;width:100%;max-width:420px;border:2.5px solid var(--ink);margin:0 auto}.vis .ar{margin:0;max-width:340px}.ar i{border:1px solid var(--ink)}.ar .on,.part>.on{background:color-mix(in srgb,var(--field) 45%,var(--bg))}.ar .on2,.part>.on2{background:light-dark(#ffe9a8,#5a4a12)}.ar .ov,.part>.ov{background:light-dark(#ff8f5a,#b5501e)}
+.part{display:grid;grid-template-columns:44px 6fr 1.6fr;grid-template-rows:auto 110px 62px;max-width:380px;text-align:center}.part>*{display:grid;place-items:center;font-weight:700}.part>span{border:2px solid var(--ink);margin:-1px;font-size:20px}
+.ax{stroke:var(--leaf);stroke-width:4;stroke-dasharray:12 6}
+.mid{display:flex;justify-content:center}.bx3{max-width:100%;height:auto}.c0{fill:var(--pale)}.c1{fill:var(--field)}.c2{fill:light-dark(#ffe08a,#7a5c0a)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.so{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.da{stroke:var(--ink);stroke-width:2.2;stroke-dasharray:6 6}.bx3 text{font-size:17px}
+.key{display:grid;gap:8px}.key b{padding:5px 12px;border-radius:10px;border:2px solid var(--ink)}.c1b{background:var(--field)}.c2b{background:light-dark(#ffe08a,#7a5c0a)}.c3b{background:light-dark(#8fd3e8,#1d6078)}
+.st{display:flex;gap:14px;align-items:end;justify-content:center;width:max-content;max-width:100%;margin:0 auto}.vis .st{margin:0}.st>div{text-align:center}.st span{display:flex;flex-direction:column-reverse;gap:3px;height:calc(var(--h)*27px);width:46px}.st i{height:24px;border:2px solid var(--ink);border-radius:6px}.st .on{background:var(--field)}.st .on2{background:light-dark(#ffb65c,#a85208)}.st .mv{background:light-dark(#ffb65c,#a85208);border-style:dashed}.st b{font-size:20px}
+.arr{font-size:28px;font-weight:700}.bag{width:100px;height:auto;display:block;margin:0 auto}.nl text{font-size:21px}.gd text{font-size:20px}.lab .bag{width:200px}.bg{text-align:center}.bg b{font-size:22px}.wd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.wd span{padding:12px 4px;text-align:center;font-weight:700;border-radius:10px;font-size:15px;background:var(--pale)}.wd span:nth-child(3){background:color-mix(in srgb,var(--field) 55%,var(--bg))}.wd span:nth-child(n+4){background:var(--field)}
+.pz{width:110px}.pon{fill:var(--field);stroke:var(--ink);stroke-width:2.5}.pof{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}.big0{font-size:30px}.whole .on4{background:light-dark(#ffb9cf,#8a2f52)}.whole .on3{background:light-dark(#ffd970,#7a5c0a)}
+.sd,.pn,.pi,.ld{display:block;height:auto;max-width:100%}.sd{width:150px}.sds{display:grid;grid-template-columns:repeat(3,minmax(0,150px));gap:8px 20px}.sds>div{text-align:center}.sds .sd{width:100%}.big1 .sd{width:230px}.one .sd{width:150px}.pn{width:300px}.pn .so{stroke-width:2.5}
+.t3{border-collapse:collapse;margin:12px 0;width:100%;max-width:520px}.lab .t3{margin-inline:auto}.t3 th,.t3 td{border:2px solid var(--line);padding:7px 8px;text-align:center}.t3 th{background:var(--pale)}.t3 td{font-weight:700}
+.ld{width:200px}.ld text{font-size:26px}.ld .qq{fill:var(--leaf)}.ld .kd{fill:var(--leaf)}.ld .id{fill:var(--ink)}.lnn{fill:none;stroke:var(--ink);stroke-width:2.5}
+.ar .on9{background:var(--field)}.cup{width:52px}.hoop{display:grid;grid-template-columns:repeat(5,44px);gap:8px}.hoop i{aspect-ratio:1;border-radius:50%;border:3px solid var(--ink)}.hoop .in{background:light-dark(#ff8f3d,#c25d10)}.lb{display:flex;gap:6px;font-weight:700;text-align:center;margin-top:4px}
+.bd{display:flex;border:2.5px solid var(--ink);border-radius:8px;overflow:hidden;min-height:78px}.bd span{display:grid;align-content:center;text-align:center;font-size:15px;line-height:1.35;overflow:hidden;white-space:nowrap}.bd span+span{border-left:2px solid var(--ink)}.bd b{display:block}.bd .p3{font-size:13px;letter-spacing:-.6px}.sc{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-top:4px}
+.p0{background:var(--field)}.p1{background:light-dark(#ffe08a,#7a5c0a)}.p2{background:light-dark(#8fd3e8,#1d6078)}.p3{background:light-dark(#ffb9cf,#8a2f52)}.pi{width:260px}.pi path{stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.q0{fill:var(--field)}.q1{fill:light-dark(#ffe08a,#7a5c0a)}.q2{fill:light-dark(#8fd3e8,#1d6078)}.q3{fill:light-dark(#ffb9cf,#8a2f52)}
+.th{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.pl{height:auto;max-width:100%}.cb{stroke:var(--ink);stroke-width:2;stroke-linejoin:round}.en{align-items:flex-end}.gap{gap:28px;margin-top:14px;align-items:flex-end;flex-wrap:wrap}
+.gvw{display:inline-grid;gap:6px;justify-items:center;text-align:center}.gv{display:grid;max-width:100%}.gv i{aspect-ratio:1;display:grid;place-items:center;font-weight:700;font-size:19px}.gv .f1{background:var(--field);outline:2px solid var(--ink);outline-offset:-1px}.gv .f0{outline:2px dashed var(--line);outline-offset:-1px}
+#hm{display:grid;grid-template-columns:repeat(3,54px);gap:6px}.ln+.ln{margin-top:14px}
+.ten{display:grid;grid-template-columns:auto auto;justify-content:start;gap:8px 40px;font-size:20px}.ten b{grid-column:1/-1;font-size:28px}.ten span{font-weight:700;color:var(--leaf)}.ten span::before{content:"↓ "}
+.mb{display:grid;gap:6px;justify-content:center;align-content:center;padding:12px;border-radius:18px;background:var(--pale);border:2px solid var(--line)}.mb i{width:25px;height:25px;border-radius:50%;border:2px solid var(--ink)}.m1 i{background:light-dark(#ff9d8f,#b5402f)}.m2 i{background:light-dark(#7cc4ee,#1f6a96)}
+.pr{width:min(100%,330px);height:auto;display:block}.pr text{font-size:30px}.pr .s{font-size:17px}.o1,.o2{fill:none;stroke-width:3;stroke:var(--leaf)}.o2{stroke:var(--ink);stroke-dasharray:7 5}
+.cr{width:150px;height:auto}.pa{width:100%;height:auto;display:block;margin-top:12px}.cr path,.pa path,.cr circle,.c0 circle,.c0 rect,.c0 path,.ro circle{stroke:var(--ink);stroke-width:2;stroke-linejoin:round}.pa path{stroke-width:1.5}svg.c0{width:200px;height:auto}.s4{fill:var(--pale)}.s6{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-dasharray:6 4}.wh{fill:var(--bg)}.ro{width:min(100%,360px);height:auto}.ro .da2{fill:none;stroke-dasharray:6 5}
+.sd .nf{fill:none}.mk{fill:none;stroke:var(--leaf);stroke-width:4;stroke-linecap:round}.pt{fill:var(--leaf)}.nt{width:250px;max-width:100%;height:auto;display:block}.wide .sd{width:220px}.sds .sd{width:100%}.lab .sds{margin:14px auto 0;max-width:330px}.sd text,.nt text{font-size:15px}.so.c1{fill:var(--field)}.so.c2{fill:light-dark(#ffe08a,#7a5c0a)}
+.sd .da{fill:none}.gv i{font-style:normal}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>6학년 2학기 수학 6단원</p><h1>원기둥, 원뿔, 구</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<b>도형</b><div class="pick" id="kd"></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">캔, 고깔모자, 공을 앞에 놓고 시작하세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>원기둥: 위와 아래가 똑같은 원</h3><p class="speech">“이 캔의 윗면과 아랫면은 무슨 모양이야? 옆면을 손으로 만지면 어때?”</p></div>
+<div><div class="vis" id="v0"></div><p><b>서로 평행하고 합동인 두 원이 밑면이고, 옆면은 굽은 면</b>입니다. 두 밑면에 수직인 선분의 길이가 높이예요. 각기둥과 달리 꼭짓점과 모서리가 없습니다.</p><dl><dt>자주 하는 실수</dt><dd>기둥 모양이라 각기둥이라고 합니다. 밑면이 다각형인지 원인지 먼저 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“종이컵은 원기둥일까?” 위와 아래의 크기가 달라서 아니라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>원기둥의 전개도</h3><p class="speech">“캔에 붙은 종이를 가위로 잘라 펼치면 무슨 모양이 될까?”</p></div>
+<div><div class="vis" id="v1"></div><p>직사각형이 됩니다. <b>옆면의 가로는 밑면의 둘레와 같고, 세로는 원기둥의 높이와 같아요.</b> 전개도에는 이 직사각형 하나와 원 두 개가 있습니다.</p><dl><dt>자주 하는 실수</dt><dd>옆면의 가로를 밑면의 지름만큼만 그립니다. 종이를 말아서 원을 한 바퀴 감싸는지 확인하게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“밑면의 지름이 10 cm이면 옆면의 가로는?” 원주율을 3.14로 하여 31.4 cm라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>원뿔: 뾰족한 점 하나</h3><p class="speech">“고깔모자는 밑면이 몇 개야? 꼭대기에서 바닥 둘레까지 선을 그으면 길이가 모두 같을까?”</p></div>
+<div><div class="vis" id="v2"></div><p>밑면은 원 하나이고, 옆면은 굽은 면입니다. 뾰족한 점이 원뿔의 꼭짓점이에요. <b>꼭짓점과 밑면의 둘레를 이은 선분이 모선, 꼭짓점에서 밑면에 수직으로 내린 선분의 길이가 높이</b>입니다.</p><dl><dt>자주 하는 실수</dt><dd>모선과 높이를 같다고 생각합니다. 비스듬한 미끄럼틀과 똑바로 선 사다리의 길이를 비교해 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“모선과 높이 중 어느 것이 더 길어?” 모선이라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>구: 어디서 봐도 원</h3><p class="speech">“공을 위에서 봐도, 옆에서 봐도 어떤 모양이야?”</p></div>
+<div><div class="vis" id="v3"></div><p>언제나 원입니다. <b>가장 안쪽의 점이 구의 중심이고, 중심에서 겉면까지의 선분이 반지름</b>이에요. 반지름은 셀 수 없이 많고 길이가 모두 같습니다.</p><dl><dt>자주 하는 실수</dt><dd>구에도 높이나 꼭짓점이 있다고 생각합니다. 공을 굴려 보며 뾰족한 곳을 찾아보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“지름이 14 cm인 공의 반지름은?” 7 cm라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>돌려서 만들기</h3><p class="speech">“나무젓가락에 종이를 붙이고 빙글빙글 돌리면 어떤 모양이 보일까?”</p></div>
+<div><div class="vis" id="v4"></div><p><b>직사각형을 돌리면 원기둥, 직각삼각형을 돌리면 원뿔, 반원을 돌리면 구</b>가 됩니다. 축에서 종이 끝까지의 길이가 밑면의 반지름이 돼요.</p><dl><dt>자주 하는 실수</dt><dd>종이의 가로를 밑면의 지름이라고 생각합니다. 한 바퀴 돌면 양쪽으로 펼쳐진다고 보여 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>종이를 직접 오려 붙이고 돌려 보세요. 한 번 보면 잊지 않습니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../6-2/">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../won/">이전 단원: 원의 둘레와 넓이</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+const f=x=>String(+(+x).toFixed(6)),r6=x=>+(+x).toFixed(6),PI=3.14,big=x=>`<p class="big">${x}</p>`;
+// ---------- 원기둥, 원뿔, 구 그림: 보이지 않는 곳은 점선 ----------
+const sv=(g,w=150,h=160)=>`<svg class="sd" viewBox="0 0 ${w} ${h}" aria-hidden="true">${g}</svg>`;
+const cyl=(e='')=>sv(`<path d="M20 34V126A55 18 0 0 0 130 126V34Z" class="c1 so"/><ellipse cx="75" cy="34" rx="55" ry="18" class="c2 so"/><path d="M20 126A55 18 0 0 1 130 126" class="da"/>${e}`),
+ cone=(e='')=>sv(`<path d="M75 14L20 128A55 18 0 0 0 130 128Z" class="c1 so"/><path d="M20 128A55 18 0 0 1 130 128" class="da"/>${e}`),
+ sph=(e='')=>sv(`<circle cx="75" cy="82" r="62" class="c1 so"/><path d="M13 82A62 18 0 0 0 137 82" class="so nf"/><path d="M13 82A62 18 0 0 1 137 82" class="da"/>${e}`);
+const T=(x,y,t,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}">${t}</text>`,LN=(d,c='mk')=>`<path d="${d}" class="${c}"/>`,DT=(x,y)=>`<circle cx="${x}" cy="${y}" r="4.5" class="pt"/>`;
+const net=(w,h)=>`<svg class="nt" viewBox="0 0 176 176" aria-hidden="true"><circle cx="88" cy="28" r="25" class="c2 so"/><circle cx="88" cy="148" r="25" class="c2 so"/><rect x="9.5" y="53" width="157" height="70" class="c1 so"/>${w?T(88,116,w):''}${h?T(16,92,h,'start'):''}</svg>`;
+// 평면도형: 점선은 돌리는 축
+const fl={r:`<rect x="60" y="34" width="50" height="92" class="c2 so"/>`,t:'<path d="M60 20V128H112Z" class="c2 so"/>',h:'<path d="M60 20A62 62 0 0 1 60 144Z" class="c2 so"/>'},flat=k=>sv(LN('M60 4V156','ax')+fl[k]);
+const sq='<rect x="20" y="36" width="110" height="92" class="c2 so"/>',tr='<path d="M75 26L20 128H130Z" class="c2 so"/>',ci='<circle cx="75" cy="82" r="55" class="c2 so"/>';
+const names=a=>`<div class="sds">${a.map(([g,t])=>`<div>${g}<b>${t}</b></div>`).join('')}</div>`;
+const S3=[['원기둥',cyl,ci,sq,'r','직사각형','밑면은 원 2개, 옆면은 굽은 면이에요. 꼭짓점이 없어요.'],['원뿔',cone,ci.replace('/>','/>')+DT(75,82),tr,'t','직각삼각형','밑면은 원 1개, 옆면은 굽은 면이에요. 꼭짓점이 1개 있어요.'],['구',sph,ci,ci,'h','반원','어느 방향에서 보아도 원이에요. 꼭짓점과 밑면이 없어요.']];
+let ki=0;
+function lab(){const[n,g,a,b,k,t,s]=S3[ki];
+  $('plates').innerHTML=`<div class="mid big1">${g()}</div>`+names([[sv(a),'위에서'],[sv(b),'앞에서'],[flat(k),'돌리기 전']]);
+  $('say').textContent=`${n}: ${s} ${t}을 한 바퀴 돌리면 만들 수 있어요.`;
+  picks('kd',S3,ki,x=>x[0])}
+onPick('kd',i=>{ki=i;lab()});lab();
+// ---------- 설명 그림 ----------
+const VIS=[
+ ()=>`<div class="wide">${sv(`<path d="M20 34V126A55 18 0 0 0 130 126V34Z" class="c1 so"/><ellipse cx="75" cy="34" rx="55" ry="18" class="c2 so"/><path d="M20 126A55 18 0 0 1 130 126" class="da"/>`+LN('M146 34V126M140 34h12M140 126h12')+T(158,86,'높이','start')+T(75,40,'밑면')+T(75,96,'옆면')+T(75,131,'밑면'),200)}</div>`,
+ ()=>net('밑면의 둘레','높이')+big('가로는 밑면의 둘레와 같아요'),
+ ()=>`<div class="wide">${sv(`<path d="M75 14L20 128A55 18 0 0 0 130 128Z" class="c1 so"/><path d="M20 128A55 18 0 0 1 130 128" class="da"/>`+LN('M75 14V128M75 14L130 128')+T(70,104,'높이','end')+T(112,70,'모선','start')+T(84,16,'꼭짓점','start'),200)}</div>`+big('모선은 높이보다 길어요'),
+ ()=>`<div class="wide">${sph(LN('M75 82L119 38')+DT(75,82)+T(66,88,'중심','end')+T(84,54,'반지름','end'))}</div>`,
+ ()=>`<div class="sds">${S3.map(x=>`<div>${flat(x[4])}<b>${x[5]}</b></div>`).join('')}${S3.map(x=>`<div>${x[1]()}<b>${x[0]}</b></div>`).join('')}</div>`];
+// ---------- 문제: 원주율은 3.14 ----------
+const nq=(k,v,u,ask,ans,w,steps,tip,fig,pi)=>({k,v,u,dec:1,ask:(...a)=>ask(...a)+(pi?' (원주율: 3.14)':''),ans:(...a)=>r6(ans(...a)),w:(...a)=>Object.fromEntries(Object.entries(w(...a)).map(([x,t])=>[r6(x),t]).filter(([x])=>x!==r6(ans(...a)))),steps,tip:()=>tip,fig});
+const pk=(k,v,ask,opt,tip)=>({k,v,ask,o:()=>opt,ans:(t,a)=>a,w:(t,a,s,y)=>Object.fromEntries(opt.filter(x=>x!==a).map(x=>[x,y])),steps:(t,a,s)=>[s,`답은 ${a}`],tip:()=>tip});
+const Q=[
+{k:'바른 설명 찾기',v:[['원기둥의 두 밑면은 서로 평행합니다.','원기둥에는 꼭짓점이 2개 있습니다.','원기둥의 옆면은 평평한 면입니다.','원기둥에는 꼭짓점이 없어요.','원기둥의 옆면은 굽은 면이에요.','원기둥의 두 밑면은 평행하고 합동이에요.',0],['원뿔의 밑면은 2개입니다.','원뿔의 꼭짓점은 1개입니다.','원뿔의 높이는 모선보다 깁니다.','원뿔의 밑면은 1개예요.','비스듬한 모선이 높이보다 길어요.','원뿔의 뾰족한 점이 꼭짓점이고 1개뿐이에요.',1],['구에는 밑면이 1개 있습니다.','구의 반지름은 잴 때마다 길이가 다릅니다.','구는 어느 방향에서 보아도 원입니다.','구에는 밑면이 없어요.','구의 반지름은 모두 길이가 같아요.','구는 위, 앞, 옆 어디에서 보아도 원이에요.',2]],ask:()=>'바르게 설명한 것을 고르세요.',o:(a,b,c)=>[a,b,c],ans:(a,b,c,x,y,z,i)=>[a,b,c][i],w:(a,b,c,x,y,z,i)=>{const r=[a,b,c].filter((_,j)=>j!==i);return{[r[0]]:x,[r[1]]:y}},steps:(a,b,c,x,y,z,i)=>[x,y,`${z} 답은 ${['첫','두','세'][i]} 번째 설명`],tip:()=>'“캔, 고깔, 공을 만져 보면서 하나씩 확인해 볼까?”'},
+pk('위와 앞에서 본 모양',[['원뿔을 앞에서 본 모양','삼각형','꼭대기가 뾰족하고 아래가 곧으니 삼각형으로 보여요.','고깔모자를 눈높이에 놓고 앞에서 보세요.'],['원기둥을 위에서 본 모양','원','윗면이 원이니 원으로 보여요.','캔을 바로 위에서 내려다보세요.'],['원기둥을 앞에서 본 모양','직사각형','위와 아래가 곧고 양옆도 곧으니 직사각형으로 보여요.','캔을 눈높이에 놓고 앞에서 보세요.']],t=>`${t}을 고르세요.`,['원','직사각형','삼각형'],'“한쪽 눈을 감고 눈높이를 맞춰서 볼까?”'),
+pk('돌려서 만든 도형',[['직사각형','원기둥','위와 아래가 똑같은 원이 되니 원기둥이에요.','축에서 종이 끝까지의 길이가 위와 아래에서 어떤지 보세요.'],['직각삼각형','원뿔','위는 한 점, 아래는 원이 되니 원뿔이에요.','축에서 종이 끝까지의 길이가 위로 갈수록 어떻게 되는지 보세요.'],['반원','구','어느 쪽에서 보아도 둥글게 되니 구예요.','둥근 부분이 한 바퀴 돌면 어떤 모양이 될까요?']],t=>`${t} 모양의 종이를 ${{직사각형:'한 변을',직각삼각형:'직각을 낀 한 변을',반원:'지름을'}[t]} 기준으로 한 바퀴 돌려 만든 입체도형을 고르세요.`,['원기둥','원뿔','구'],'“나무젓가락에 붙여서 돌려 볼까?”'),
+nq('전개도의 가로',[[3,7],[5,8],[4,6]],'cm',(r,h)=>`밑면의 반지름이 ${r} cm, 높이가 ${h} cm인 원기둥의 전개도에서 옆면의 가로는 몇 cm인가요?`,r=>2*r*PI,(r,h)=>({[r*PI]:'반지름에 바로 원주율을 곱했네요. 지름부터 구해 보세요.',[2*r]:'밑면의 지름이에요. 옆면은 밑면을 한 바퀴 둘러싸요.',[h]:'원기둥의 높이는 옆면의 세로예요.'}),r=>['옆면의 가로는 밑면의 둘레와 같아요.',`${r} × 2 × 3.14 = ${f(2*r*PI)}`,`답은 ${f(2*r*PI)} cm`],'“옆면은 밑면을 몇 바퀴 감쌀까?”',(r,h)=>net('?',h+' cm'),1),
+nq('옆면의 둘레',[[5,8],[10,6],[3,7]],'cm',(r,h)=>`밑면의 반지름이 ${r} cm, 높이가 ${h} cm인 원기둥의 전개도에서 옆면의 둘레는 몇 cm인가요?`,(r,h)=>(2*r*PI+h)*2,(r,h)=>({[2*r*PI+h]:'가로와 세로를 한 번씩만 더했네요. 직사각형의 둘레는 두 번씩 더해요.',[2*r*PI]:'옆면의 가로만 구했네요. 직사각형의 둘레를 구해 보세요.',[2*r*PI*h]:'옆면의 넓이를 구했네요.'}),(r,h)=>[`가로는 밑면의 둘레, ${r} × 2 × 3.14 = ${f(2*r*PI)}`,`세로는 높이 ${h} cm예요.`,`(${f(2*r*PI)} + ${h}) × 2 = ${f((2*r*PI+h)*2)}, 답은 ${f((2*r*PI+h)*2)} cm`],'“옆면을 펼치면 어떤 모양이야? 그 도형의 둘레는?”',null,1),
+nq('밑면의 반지름 구하기',[[7],[4],[10]],'cm',r=>`원기둥의 전개도에서 옆면의 가로가 ${f(2*r*PI)} cm입니다. 이 원기둥의 밑면의 반지름은 몇 cm인가요?`,r=>r,r=>({[2*r]:'밑면의 지름을 구했네요. 반지름은 그 반이에요.'}),r=>[`옆면의 가로는 밑면의 둘레이니, 지름은 ${f(2*r*PI)} ÷ 3.14 = ${2*r}`,`반지름은 ${2*r} ÷ 2 = ${r}`,`답은 ${r} cm`],'“옆면의 가로는 밑면의 무엇과 같을까?”',null,1),
+nq('원뿔의 각 부분',[[3,4,5,'모선의 길이'],[6,8,10,'높이'],[5,12,13,'밑면의 지름']],'cm',(r,h,l,q)=>`원뿔의 ${q}는 몇 cm인가요?`.replace('지름는','지름은'),(r,h,l,q)=>q==='높이'?h:q[0]==='모'?l:2*r,(r,h,l,q)=>({[h]:'꼭짓점에서 밑면에 수직으로 내린 선분의 길이, 높이예요.',[l]:'꼭짓점과 밑면의 둘레를 이은 비스듬한 선분, 모선이에요.',[r]:'밑면의 반지름이에요.'}),(r,h,l,q)=>q==='높이'?['높이는 꼭짓점에서 밑면에 수직으로 내린 선분의 길이예요.',`답은 ${h} cm`]:q[0]==='모'?['모선은 꼭짓점과 밑면의 둘레를 이은 선분이에요.',`답은 ${l} cm`]:[`그림에 나온 밑면의 길이 ${r} cm는 반지름이에요.`,`${r} × 2 = ${2*r}, 답은 ${2*r} cm`],'“비스듬한 선일까, 똑바로 선 선일까?”',(r,h,l)=>`<div class="wide">${sv(`<path d="M75 14L20 128A55 18 0 0 0 130 128Z" class="c1 so"/><path d="M20 128A55 18 0 0 1 130 128" class="da"/>`+LN('M75 14V128H130')+T(70,104,h+' cm','end')+T(110,66,l+' cm','start')+T(102,142,r+' cm'),200)}</div>`),
+nq('돌려 만든 원기둥',[[4,7],[6,5],[3,9]],'cm',(a,b)=>`가로가 ${a} cm, 세로가 ${b} cm인 직사각형 모양의 종이를 세로를 기준으로 한 바퀴 돌렸습니다. 만들어진 원기둥의 밑면의 지름은 몇 cm인가요?`,a=>2*a,(a,b)=>({[a]:'밑면의 반지름이에요. 한 바퀴 돌면 양쪽으로 펼쳐져요.',[b]:'원기둥의 높이예요.',[2*b]:'기준이 되는 변은 높이가 돼요.'}),a=>[`축에서 종이 끝까지의 길이 ${a} cm가 밑면의 반지름이에요.`,`${a} × 2 = ${2*a}`,`답은 ${2*a} cm`],'“한 바퀴 돌면 종이가 반대쪽까지 갈까?”',(a,b)=>`<div class="wide">${sv(LN('M60 4V156','ax')+fl.r+T(85,148,a+' cm')+T(118,86,b+' cm','start'),190)}</div>`),
+nq('구의 반지름',[[12],[18],[26]],'cm',d=>`지름이 ${d} cm인 반원 모양의 종이를 지름을 기준으로 한 바퀴 돌렸습니다. 만들어진 구의 반지름은 몇 cm인가요?`,d=>d/2,d=>({[d]:'구의 지름이에요. 반지름은 그 반이에요.',[d*2]:'2배를 하지 말고 반으로 나눠 보세요.'}),d=>['반원의 반지름이 그대로 구의 반지름이 돼요.',`${d} ÷ 2 = ${d/2}`,`답은 ${d/2} cm`],'“반원의 중심은 구의 어디가 될까?”',()=>`<div class="one">${flat('h')}</div>`),
+nq('앞에서 본 모양의 넓이',[[3,8],[5,6],[4,9]],'cm²',(r,h)=>`밑면의 반지름이 ${r} cm, 높이가 ${h} cm인 원기둥을 앞에서 본 모양의 넓이는 몇 cm²인가요?`,(r,h)=>2*r*h,(r,h)=>({[r*h]:'가로를 반지름으로 계산했네요. 앞에서 보면 지름만큼 보여요.',[2*r*PI*h]:'전개도의 옆면 넓이예요. 앞에서 보이는 모양을 생각해 보세요.',[r*r*PI]:'밑면의 넓이예요. 앞에서 보면 어떤 모양일까요?'}),(r,h)=>['앞에서 보면 직사각형이에요.',`가로는 밑면의 지름 ${2*r} cm, 세로는 높이 ${h} cm예요.`,`${2*r} × ${h} = ${2*r*h}, 답은 ${2*r*h} cm²`],'“앞에서 보면 가로는 반지름일까, 지름일까?”')
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='wongidung-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공간과 입체 함께 공부</title>
+<meta name="description" content="초등 6학년 2학기 2단원 공간과 입체. 쌓기나무를 직접 쌓으며 위, 앞, 옆에서 본 모양을 비교하고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/ipche/">
+<meta property="og:title" content="공간과 입체: 쌓기나무를 쌓아 보고 문제 10개 풀기">
+<meta property="og:description" content="쌓기나무를 직접 쌓으며 위, 앞, 옆에서 본 모양을 비교하고, 단계별 풀이가 있는 문제를 풀어 보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/ipche/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1303);--ink:light-dark(#2a1f05,#fff4da);--field:light-dark(#f3c96b,#74530a);--onfield:light-dark(#2a1f05,#fff4da);--pale:light-dark(#fdf0cd,#33270a);--leaf:light-dark(#1d3f8f,#a9c2ff);--onleaf:light-dark(#fff,#0a1836);--line:light-dark(#dcc288,#6a5320);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:460px;width:100%}.tb div{display:grid;grid-template-columns:1fr 1fr}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:9px 12px;text-align:center}.tb b{background:var(--pale);display:grid;place-items:center}.tb span{font-weight:700;font-size:22px}
+.lab .tb{margin-inline:auto}.nl{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:700 16px "Noto Sans KR",sans-serif}#fig{margin-bottom:14px}
+.tray{display:grid;grid-template-columns:repeat(5,auto);gap:4px;background:var(--pale);border:2px solid var(--line);border-radius:16px;padding:10px}.tray.w{border-style:dashed;border-color:var(--bad)}.tray i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc04d,#ef7a08)}
+.ar{display:grid;width:100%;max-width:420px;border:2.5px solid var(--ink);margin:0 auto}.vis .ar{margin:0;max-width:340px}.ar i{border:1px solid var(--ink)}.ar .on,.part>.on{background:color-mix(in srgb,var(--field) 45%,var(--bg))}.ar .on2,.part>.on2{background:light-dark(#ffe9a8,#5a4a12)}.ar .ov,.part>.ov{background:light-dark(#ff8f5a,#b5501e)}
+.part{display:grid;grid-template-columns:44px 6fr 1.6fr;grid-template-rows:auto 110px 62px;max-width:380px;text-align:center}.part>*{display:grid;place-items:center;font-weight:700}.part>span{border:2px solid var(--ink);margin:-1px;font-size:20px}
+.ax{stroke:var(--leaf);stroke-width:4;stroke-dasharray:12 6}
+.mid{display:flex;justify-content:center}.bx3{max-width:100%;height:auto}.c0{fill:var(--pale)}.c1{fill:var(--field)}.c2{fill:light-dark(#ffe08a,#7a5c0a)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.so{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.da{stroke:var(--ink);stroke-width:2.2;stroke-dasharray:6 6}.bx3 text{font-size:17px}
+.key{display:grid;gap:8px}.key b{padding:5px 12px;border-radius:10px;border:2px solid var(--ink)}.c1b{background:var(--field)}.c2b{background:light-dark(#ffe08a,#7a5c0a)}.c3b{background:light-dark(#8fd3e8,#1d6078)}
+.st{display:flex;gap:14px;align-items:end;justify-content:center;width:max-content;max-width:100%;margin:0 auto}.vis .st{margin:0}.st>div{text-align:center}.st span{display:flex;flex-direction:column-reverse;gap:3px;height:calc(var(--h)*27px);width:46px}.st i{height:24px;border:2px solid var(--ink);border-radius:6px}.st .on{background:var(--field)}.st .on2{background:light-dark(#ffb65c,#a85208)}.st .mv{background:light-dark(#ffb65c,#a85208);border-style:dashed}.st b{font-size:20px}
+.arr{font-size:28px;font-weight:700}.bag{width:100px;height:auto;display:block;margin:0 auto}.nl text{font-size:21px}.gd text{font-size:20px}.lab .bag{width:200px}.bg{text-align:center}.bg b{font-size:22px}.wd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.wd span{padding:12px 4px;text-align:center;font-weight:700;border-radius:10px;font-size:15px;background:var(--pale)}.wd span:nth-child(3){background:color-mix(in srgb,var(--field) 55%,var(--bg))}.wd span:nth-child(n+4){background:var(--field)}
+.pz{width:110px}.pon{fill:var(--field);stroke:var(--ink);stroke-width:2.5}.pof{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}.big0{font-size:30px}.whole .on4{background:light-dark(#ffb9cf,#8a2f52)}.whole .on3{background:light-dark(#ffd970,#7a5c0a)}
+.sd,.pn,.pi,.ld{display:block;height:auto;max-width:100%}.sd{width:150px}.sds{display:grid;grid-template-columns:repeat(3,minmax(0,150px));gap:8px 20px}.sds>div{text-align:center}.sds .sd{width:100%}.big1 .sd{width:230px}.one .sd{width:150px}.pn{width:300px}.pn .so{stroke-width:2.5}
+.t3{border-collapse:collapse;margin:12px 0;width:100%;max-width:520px}.lab .t3{margin-inline:auto}.t3 th,.t3 td{border:2px solid var(--line);padding:7px 8px;text-align:center}.t3 th{background:var(--pale)}.t3 td{font-weight:700}
+.ld{width:200px}.ld text{font-size:26px}.ld .qq{fill:var(--leaf)}.ld .kd{fill:var(--leaf)}.ld .id{fill:var(--ink)}.lnn{fill:none;stroke:var(--ink);stroke-width:2.5}
+.ar .on9{background:var(--field)}.cup{width:52px}.hoop{display:grid;grid-template-columns:repeat(5,44px);gap:8px}.hoop i{aspect-ratio:1;border-radius:50%;border:3px solid var(--ink)}.hoop .in{background:light-dark(#ff8f3d,#c25d10)}.lb{display:flex;gap:6px;font-weight:700;text-align:center;margin-top:4px}
+.bd{display:flex;border:2.5px solid var(--ink);border-radius:8px;overflow:hidden;min-height:78px}.bd span{display:grid;align-content:center;text-align:center;font-size:15px;line-height:1.35;overflow:hidden;white-space:nowrap}.bd span+span{border-left:2px solid var(--ink)}.bd b{display:block}.bd .p3{font-size:13px;letter-spacing:-.6px}.sc{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-top:4px}
+.p0{background:var(--field)}.p1{background:light-dark(#ffe08a,#7a5c0a)}.p2{background:light-dark(#8fd3e8,#1d6078)}.p3{background:light-dark(#ffb9cf,#8a2f52)}.pi{width:260px}.pi path{stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.q0{fill:var(--field)}.q1{fill:light-dark(#ffe08a,#7a5c0a)}.q2{fill:light-dark(#8fd3e8,#1d6078)}.q3{fill:light-dark(#ffb9cf,#8a2f52)}
+.th{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.pl{height:auto;max-width:100%}.cb{stroke:var(--ink);stroke-width:2;stroke-linejoin:round}.en{align-items:flex-end}.gap{gap:28px;margin-top:14px;align-items:flex-end;flex-wrap:wrap}
+.gvw{display:inline-grid;gap:6px;justify-items:center;text-align:center}.gv{display:grid;max-width:100%}.gv i{aspect-ratio:1;display:grid;place-items:center;font-weight:700;font-size:19px}.gv .f1{background:var(--field);outline:2px solid var(--ink);outline-offset:-1px}.gv .f0{outline:2px dashed var(--line);outline-offset:-1px}
+#hm{display:grid;grid-template-columns:repeat(3,54px);gap:6px}.ln+.ln{margin-top:14px}
+.ten{display:grid;grid-template-columns:auto auto;justify-content:start;gap:8px 40px;font-size:20px}.ten b{grid-column:1/-1;font-size:28px}.ten span{font-weight:700;color:var(--leaf)}.ten span::before{content:"↓ "}
+.mb{display:grid;gap:6px;justify-content:center;align-content:center;padding:12px;border-radius:18px;background:var(--pale);border:2px solid var(--line)}.mb i{width:25px;height:25px;border-radius:50%;border:2px solid var(--ink)}.m1 i{background:light-dark(#ff9d8f,#b5402f)}.m2 i{background:light-dark(#7cc4ee,#1f6a96)}
+.pr{width:min(100%,330px);height:auto;display:block}.pr text{font-size:30px}.pr .s{font-size:17px}.o1,.o2{fill:none;stroke-width:3;stroke:var(--leaf)}.o2{stroke:var(--ink);stroke-dasharray:7 5}
+.cr{width:150px;height:auto}.pa{width:100%;height:auto;display:block;margin-top:12px}.cr path,.pa path,.cr circle,.c0 circle,.c0 rect,.c0 path,.ro circle{stroke:var(--ink);stroke-width:2;stroke-linejoin:round}.pa path{stroke-width:1.5}svg.c0{width:200px;height:auto}.s4{fill:var(--pale)}.s6{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-dasharray:6 4}.wh{fill:var(--bg)}.ro{width:min(100%,360px);height:auto}.ro .da2{fill:none;stroke-dasharray:6 5}
+.sd .nf{fill:none}.mk{fill:none;stroke:var(--leaf);stroke-width:4;stroke-linecap:round}.pt{fill:var(--leaf)}.nt{width:250px;max-width:100%;height:auto;display:block}.wide .sd{width:220px}.sds .sd{width:100%}.lab .sds{margin:14px auto 0;max-width:330px}.sd text,.nt text{font-size:15px}.so.c1{fill:var(--field)}.so.c2{fill:light-dark(#ffe08a,#7a5c0a)}
+.sd .da{fill:none}.gv i{font-style:normal}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+</style>
+<section class="band top" id="play">
+<header><div><p>6학년 2학기 수학 2단원</p><h1>공간과 입체</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<b>칸을 누르면 한 층씩 높아져요</b><div class="pick" id="hm"></div><p style="font-weight:700">위에서 본 모양이고, 아래쪽이 앞이에요.</p><div class="pick" id="zz"></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">블록이나 각설탕을 꺼내서 그림과 똑같이 쌓아 보세요. 다섯 가지를 하루에 하나씩 하면 됩니다.</p>
+
+<article class="idea"><div><h3>그림만으로는 다 알 수 없다</h3><p class="speech">“앞에서 보니 이렇게 보여. 뒤에 숨은 블록이 하나도 없다고 할 수 있을까?”</p></div>
+<div><div class="vis" id="v0"></div><p>할 수 없습니다. 앞의 블록에 가려진 것이 있을 수 있어요. <b>그림과 함께 위에서 본 모양을 알면 숨은 자리가 있는지 알 수 있습니다.</b></p><dl><dt>자주 하는 실수</dt><dd>보이는 블록만 셉니다. 블록을 똑같이 쌓고 뒤로 가서 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“2층에 블록이 있으면 그 아래 1층은 비어 있을 수 있을까?” 그럴 수 없다고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>위, 앞, 옆에서 본 모양</h3><p class="speech">“위에서 사진을 찍으면 어떤 모양일까? 앞에서 찍으면? 오른쪽 옆에서 찍으면?”</p></div>
+<div><div class="vis" id="v1"></div><p>위에서 보면 바닥에 놓인 자리가 보입니다. 앞과 옆에서 보면 <b>각 줄에서 가장 높은 층만큼</b> 보여요. 앞뒤로 여러 개가 서 있어도 가장 높은 것만 보입니다.</p><dl><dt>자주 하는 실수</dt><dd>앞에서 볼 때 한 줄의 블록 수를 모두 더합니다. 눈높이를 블록에 맞추고 한쪽 눈을 감고 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“앞줄이 1층, 뒷줄이 3층이면 앞에서는 몇 층으로 보여?” 3층이라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>위에서 본 모양에 수 쓰기</h3><p class="speech">“바닥 그림의 칸마다 몇 층까지 쌓았는지 써 보자.”</p></div>
+<div><div class="vis" id="v2"></div><p>칸에 쓴 수를 모두 더하면 전체 개수입니다. <b>숨은 블록도 빠짐없이 나타낼 수 있어서 가장 정확한 방법</b>이에요. 2, 1, 3이라고 썼으면 모두 6개입니다.</p><dl><dt>자주 하는 실수</dt><dd>수가 있는 칸의 개수만 셉니다. 칸의 수는 층수라고 말해 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>수를 보고 블록을 직접 쌓게 해 보세요. 맞게 쌓으면 이해한 거예요.</dd></dl></div></article>
+<article class="idea"><div><h3>층별로 나누어 보기</h3><p class="speech">“1층만 남기면 어떤 모양이야? 2층만 보면?”</p></div>
+<div><div class="vis" id="v3"></div><p>층마다 놓인 자리를 따로 그리면 됩니다. <b>층별 개수를 더하면 전체 개수</b>가 되고, 위층은 아래층에 블록이 있는 자리에만 놓일 수 있어요.</p><dl><dt>자주 하는 실수</dt><dd>2층의 블록을 1층에 없는 자리에 그립니다. 아래가 비어 있으면 떨어진다고 말해 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“1층에 5개, 2층에 3개, 3층에 1개면 모두 몇 개야?” 9개라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>세 방향의 모양으로 거꾸로 찾기</h3><p class="speech">“위, 앞, 옆에서 찍은 사진 세 장만 보고 똑같이 쌓을 수 있을까?”</p></div>
+<div><div class="vis" id="v4"></div><p>위에서 본 모양에 칸을 그리고, 앞과 옆에서 본 층수를 줄마다 적습니다. <b>한 줄이 1층이면 그 줄의 칸은 모두 1</b>이에요. 확실한 칸부터 채우면 나머지가 정해집니다.</p><dl><dt>자주 하는 실수</dt><dd>처음부터 모든 칸을 한꺼번에 정하려고 합니다. 1층인 줄부터 찾게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>아이가 몰래 쌓고 세 방향을 그려 주면, 엄마가 맞혀 보세요. 문제를 내면서 더 잘 이해합니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../6-2/">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../bunsunanum2/">이전 단원: 분수의 나눗셈</a><a style="color:inherit;padding:8px 0" href="../sosunanum2/">다음 단원: 소수의 나눗셈</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>String(s).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 쌓기나무: H[줄][칸] = 층수, 첫 줄이 뒤쪽, 마지막 줄이 앞쪽 ----------
+const sum=a=>a.flat().reduce((p,q)=>p+q,0),front=H=>H[0].map((_,c)=>Math.max(...H.map(r=>r[c]))),side=H=>H.map(r=>Math.max(...r)).reverse();
+const pile=(H,z=1)=>{const R=H.length,C=H[0].length,m=Math.max(1,...H.flat()),s=.45,K=34,X=(c,r)=>c+(R-1-r)*s,Y=(r,h)=>m+R*s-h-(R-1-r)*s;let g='';
+  const P=(a,c)=>`<polygon points="${a.map(p=>p.map(v=>(v*K).toFixed(1)).join(',')).join(' ')}" class="${c} cb"/>`;
+  H.forEach((row,r)=>row.forEach((n,c)=>{for(let h=0;h<n;h++){const x=X(c,r),y=Y(r,h);g+=P([[x,y],[x+1,y],[x+1,y-1],[x,y-1]],'c1')+P([[x+1,y],[x+1+s,y-s],[x+1+s,y-1-s],[x+1,y-1]],'c3')+P([[x,y-1],[x+1,y-1],[x+1+s,y-1-s],[x+s,y-1-s]],'c2')}}));
+  return`<svg class="pl" viewBox="-3 -3 ${(C+R*s)*K+6} ${(m+R*s)*K+6}" style="width:${((C+R*s)*K+6)*z}px" aria-hidden="true">${g}</svg>`};
+// 위에서 본 모양: t가 있으면 칸에 쓸 글자
+const gv=(rows,cap='')=>`<span class="gvw"><span class="gv" style="grid-template-columns:repeat(${rows[0].length},1fr);width:${rows[0].length*36}px">${rows.flat().map(x=>x===null?'<i class="no"></i>':`<i class="f1">${x}</i>`).join('')}</span>${cap?`<b>${cap}</b>`:''}</span>`;
+const topv=(H,num,cap='위')=>gv(H.map(r=>r.map(n=>n?(num?n:''):null)),cap),elev=(hs,cap,m=Math.max(...hs))=>gv(Array.from({length:m},(_,i)=>hs.map(h=>h>=m-i?'':null)),cap);
+const layer=(H,k)=>gv(H.map(r=>r.map(n=>n>=k?'':n?'·':null)).map(r=>r.map(x=>x)),k+'층').replace(/<i class="f1">·<\/i>/g,'<i class="f0"></i>');
+const ln=(...a)=>`<div class="ln en">${a.join('')}</div>`,big=x=>`<p class="big">${x}</p>`;
+// ---------- 쌓아 보기 ----------
+let H=[[3,2,1],[1,1,0],[1,0,0]];
+function lab(){const e=sum(H);
+  $('plates').innerHTML=e?`<div class="mid">${pile(H,1.25)}</div><div class="mid gap">${elev(front(H),'앞에서')}${elev(side(H),'오른쪽 옆에서')}</div>`:'<p class="cap">칸을 눌러 쌓기나무를 올려 보세요.</p>';
+  $('say').textContent=`쌓기나무는 모두 ${e}개예요.${e?` ${H.flat().filter(x=>x).join(' + ')} = ${e}`:''}`;
+  picks('hm',H.flat(),-1)}
+onPick('hm',i=>{const r=Math.floor(i/3),c=i%3;H[r][c]=(H[r][c]+1)%4;lab()});onPick('zz',()=>{H=H.map(r=>r.map(()=>0));lab()});picks('zz',['모두 치우기'],-1);lab();
+// ---------- 설명 그림 ----------
+const V1=[[1,1,1],[2,0,0]],V2=[[2,3,1],[1,0,0]],V3=[[2,1],[3,0]],V4=[[3,2],[2,1],[1,0]],V5=[[1,3],[1,0]];
+const VIS=[
+ ()=>ln(pile(V1),topv(V1,0,'위에서 본 모양'))+big('보이는 것은 4개, 실제로는 5개'),
+ ()=>ln(pile(V2))+ln(topv(V2,0,'위'),elev(front(V2),'앞'),elev(side(V2),'옆')),
+ ()=>ln(pile(V3),topv(V3,1,'위'))+big('2 + 1 + 3 = 6개'),
+ ()=>ln(pile(V4))+ln(layer(V4,1),layer(V4,2),layer(V4,3))+big('5 + 3 + 1 = 9개'),
+ ()=>ln(topv(V5,0,'위'),elev(front(V5),'앞'),elev(side(V5),'옆'))+ln('<b class="big0">→</b>',topv(V5,1,'위'),pile(V5))+big('1 + 3 + 1 = 5개')];
+// ---------- 문제 ----------
+const NAME=['가','나','다'],fg=(...a)=>`<div class="ln en">${a.join('')}</div>`,cells=H=>H.flat().filter(x=>x).length;
+const nq=(k,v,ask,ans,w,steps,tip,fig)=>({k,v,u:'개',ask,ans,w,steps,tip:()=>tip,fig});
+const eye=(k,v,dir,f,tip)=>({k,v,fig:(H,o)=>fg(topv(H,1,'위'))+fg(...o.map((x,i)=>elev(x,NAME[i]))),ask:()=>`위에서 본 모양에 쌓은 층수를 썼습니다. 아래쪽이 앞일 때, ${dir}에서 본 모양을 고르세요.`,o:()=>NAME,ans:(H,o,i)=>NAME[i],w:(H,o,i,y)=>Object.fromEntries(NAME.filter((_,j)=>j!==i).map((x,j)=>[x,y[j]])),steps:(H,o,i)=>[dir==='앞'?'세로줄마다 가장 큰 수를 찾아요.':'오른쪽에서 보면 앞줄이 왼쪽에 보여요. 가로줄마다 가장 큰 수를 앞줄부터 찾아요.',`왼쪽부터 ${f(H).join(', ')}층으로 보여요.`,`답은 ${NAME[i]}`],tip:()=>tip});
+const Q=[
+nq('수를 보고 세기',[[[[2,1,3],[1,0,2]]],[[[3,2],[2,2],[1,0]]],[[[1,2,2],[3,0,3]]]],()=>'위에서 본 모양에 쌓은 층수를 썼습니다. 쌓기나무는 모두 몇 개인가요?',sum,H=>({[cells(H)]:'칸의 수를 세었네요. 칸에 쓴 수를 모두 더해 보세요.'}),H=>['칸에 쓴 수는 그 자리에 쌓은 층수예요.',`${H.flat().filter(x=>x).join(' + ')} = ${sum(H)}`,`답은 ${sum(H)}개`],'“이 칸에는 몇 개가 쌓여 있어?”',H=>fg(topv(H,1,'위'))),
+nq('그림을 보고 세기',[[[[3,2,1],[2,1,0],[1,0,0]]],[[[2,2,1],[1,1,0]]],[[[3,3,2],[2,1,1]]]],()=>'쌓기나무로 쌓은 모양과 위에서 본 모양입니다. 쌓기나무는 모두 몇 개인가요?',sum,H=>({[cells(H)]:'1층의 수만 세었네요. 위층도 더해 주세요.'}),H=>['위에서 본 모양의 칸마다 몇 층인지 써요.',`${H.flat().filter(x=>x).join(' + ')} = ${sum(H)}`,`답은 ${sum(H)}개`],'“뒤쪽 줄부터 하나씩, 몇 층인지 말해 볼까?”',H=>fg(pile(H),topv(H,0,'위'))),
+eye('앞에서 본 모양',[[[[1,3,2],[2,0,1]],[[3,3,3],[2,3,2],[2,3]],1,['한 줄의 수를 모두 더했네요. 가장 높은 층만 보여요.','오른쪽 옆에서 본 모양이에요.']],[[[2,1,1],[1,3,0]],[[2,3,1],[1,3,2],[3,2]],0,['왼쪽과 오른쪽이 바뀌었어요.','오른쪽 옆에서 본 모양이에요.']],[[[3,1],[1,2],[2,1]],[[2,3],[2,2,3],[3,2]],2,['왼쪽과 오른쪽이 바뀌었어요.','오른쪽 옆에서 본 모양이에요.']]],'앞',front,'“눈높이를 맞추고 앞에서 보면 줄마다 몇 층까지 보일까?”'),
+eye('옆에서 본 모양',[[[[1,3,2],[2,0,1]],[[3,2],[2,3],[2,3,2]],1,['왼쪽 옆에서 본 모양이에요. 오른쪽에서 보면 앞줄이 왼쪽에 와요.','앞에서 본 모양이에요.']],[[[2,1,1],[1,1,0],[3,0,0]],[[2,1,3],[3,1,1],[3,1,2]],2,['왼쪽 옆에서 본 모양이에요. 오른쪽에서 보면 앞줄이 왼쪽에 와요.','앞에서 본 모양이에요.']],[[[3,2],[1,1]],[[1,3],[3,1],[3,2]],0,['왼쪽 옆에서 본 모양이에요. 오른쪽에서 보면 앞줄이 왼쪽에 와요.','앞에서 본 모양이에요.']]],'오른쪽 옆',side,'“종이를 돌려서 오른쪽이 내 앞에 오게 해 볼까?”'),
+nq('한 층에 놓인 수',[[[[3,1,2],[2,1,0]],2],[[[3,2,3],[1,3,3]],3],[[[2,3,2],[2,0,1]],2]],(H,k)=>`위에서 본 모양에 쌓은 층수를 썼습니다. ${k}층에 놓인 쌓기나무는 몇 개인가요?`,(H,k)=>H.flat().filter(x=>x>=k).length,(H,k)=>{const e=H.flat().filter(x=>x===k).length,a=H.flat().filter(x=>x>=k).length,W={[sum(H)]:'전체 개수예요. 한 층만 세어 보세요.',[cells(H)]:'1층에 놓인 수예요.'};if(e!==a)W[e]=`${k+1}층까지 쌓은 자리에도 ${k}층이 있어요.`;return W},(H,k)=>[`${k}층에 쌓기나무가 있으려면 칸의 수가 ${k}이거나 ${k}보다 커야 해요.`.replace(/([24])이거나/,'$1거나'),`그런 칸은 ${H.flat().filter(x=>x>=k).join(', ')}`,`답은 ${H.flat().filter(x=>x>=k).length}개`],'“3층까지 쌓은 자리에는 2층도 있을까?”',H=>fg(topv(H,1,'위'))),
+nq('층별 모양으로 세기',[[[[3,1,1],[2,0,1]]],[[[3,3,1],[2,2,0]]],[[[2,1,3],[1,1,0]]]],()=>'쌓기나무를 층별로 나타낸 모양입니다. 색칠한 칸이 쌓기나무가 놓인 자리일 때, 모두 몇 개인가요?',sum,H=>({[cells(H)]:'1층만 세었네요. 2층과 3층도 더해 주세요.'}),H=>{const n=[1,2,3].map(k=>H.flat().filter(x=>x>=k).length);return[`1층 ${n[0]}개, 2층 ${n[1]}개, 3층 ${n[2]}개예요.`,`${n.join(' + ')} = ${sum(H)}`,`답은 ${sum(H)}개`]},'“층마다 색칠한 칸을 세어 볼까?”',H=>fg(...[1,2,3].map(k=>layer(H,k)))),
+{...nq('빈칸에 알맞은 수',[[[[2,1,3],[1,0,2]],0,2],[[[3,2],[2,1],[1,0]],0,1],[[[1,2,3],[2,0,1]],1,0]],(H)=>`쌓기나무 ${sum(H)}개로 쌓은 모양을 위에서 보고 층수를 썼습니다. □에 알맞은 수는 얼마인가요?`,(H,r,c)=>H[r][c],(H,r,c)=>({[sum(H)-H[r][c]]:'알고 있는 수의 합이에요. 전체에서 빼 보세요.'}),(H,r,c)=>[`알고 있는 칸의 합은 ${sum(H)-H[r][c]}`,`${sum(H)} − ${sum(H)-H[r][c]} = ${H[r][c]}`,`답은 ${H[r][c]}`],'“나머지 칸에는 모두 몇 개가 있어?”',(H,r,c)=>fg(gv(H.map((x,i)=>x.map((n,j)=>n?(i===r&&j===c?'□':n):null)),'위'))),u:''},
+nq('앞에서 보이는 칸의 수',[[[[3,1,2],[1,2,1]]],[[[2,3],[1,1],[1,2]]],[[[1,2,3],[2,1,1]]]],()=>'위에서 본 모양에 쌓은 층수를 썼습니다. 아래쪽이 앞일 때, 앞에서 본 모양은 작은 정사각형 몇 개로 이루어지나요?',H=>sum(front(H)),H=>({[sum(H)]:'쌓기나무 전체의 수예요. 앞에서는 가장 높은 층만 보여요.',[sum(side(H))]:sum(side(H))===sum(front(H))?'':'옆에서 본 모양의 칸을 세었네요.'}),H=>['세로줄마다 가장 큰 수만큼 보여요.',`${front(H).join(' + ')} = ${sum(front(H))}`,`답은 ${sum(front(H))}개`],'“뒤에 가려진 것도 앞에서 보일까?”',H=>fg(topv(H,1,'위'))),
+nq('정육면체로 만들기',[[[[3,2,1],[2,1,0],[1,0,0]]],[[[2,2,1],[1,1,1],[1,0,0]]],[[[3,3,1],[2,1,1],[1,1,0]]]],()=>'쌓기나무를 더 쌓아서 가로, 세로, 높이가 3개씩인 정육면체를 만들려고 합니다. 더 필요한 쌓기나무는 몇 개인가요?',H=>27-sum(H),H=>({[sum(H)]:'이미 쌓은 쌓기나무의 수예요.',27:'정육면체 전체에 필요한 수예요. 이미 쌓은 수를 빼 주세요.',[9-cells(H)]:'1층의 빈자리만 세었네요. 3층까지 생각해 보세요.'}),H=>['정육면체에는 3 × 3 × 3 = 27개가 필요해요.',`이미 쌓은 것은 ${sum(H)}개예요.`,`27 − ${sum(H)} = ${27-sum(H)}, 답은 ${27-sum(H)}개`],'“다 만들면 모두 몇 개일까? 지금은 몇 개야?”',H=>fg(pile(H),topv(H,1,'위'))),
+nq('세 방향의 모양으로 찾기',[[[[1,3,1],[1,0,0]]],[[[2,0],[1,1],[0,3]]],[[[3,1,1],[1,1,0],[1,0,0]]]],()=>'쌓기나무로 쌓은 모양을 위, 앞, 오른쪽 옆에서 본 모양입니다. 쌓기나무는 모두 몇 개인가요?',sum,H=>({[cells(H)]:'1층의 수예요. 앞과 옆에서 본 모양으로 층수를 찾아보세요.',[sum(front(H))]:'앞에서 보이는 칸의 수예요. 가려진 것도 있어요.'}),H=>['앞과 옆에서 1층으로 보이는 줄의 칸에 먼저 1을 써요.',`나머지 칸을 채우면 ${H.map(r=>r.filter(x=>x).join(', ')).join(' / ')}`,`${H.flat().filter(x=>x).join(' + ')} = ${sum(H)}, 답은 ${sum(H)}개`],'“1층으로만 보이는 줄은 어디야? 그 줄부터 채워 볼까?”',H=>fg(topv(H,0,'위'),elev(front(H),'앞'),elev(side(H),'옆')))
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='ipche-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>';
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>
