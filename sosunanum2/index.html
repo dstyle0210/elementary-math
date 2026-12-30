@@ -178,7 +178,7 @@ const rw=(l,b)=>`<div class="rw"><span>${l}</span>${b}</div>`,grp=(a,b)=>Array.f
 const NS=['1.2','2.4','3.6'],KS=['0.2','0.3','0.4','0.6'];let ni=0,ki=2;
 function lab(){const a=NS[ni],k=KS[ki],A=Math.round(a*10),B=Math.round(k*10),W=Math.ceil(a);
   $('plates').innerHTML=rw(a,strip(grp(A,B),10,W))+rw(k,strip(on(B),10,W));
-  $('say').textContent=`0.1이 ${A}개인 수에서 ${B}개씩 덜어 내면 ${A/B}번이에요. ${a} ÷ ${k} = ${A/B}`;
+  $('say').innerHTML=`0.1이 ${A}개인 수에서 ${B}개씩 덜어 내면 ${A/B}번이에요.<br>${a} ÷ ${k} = ${A/B}`;
   picks('ns',NS,ni);picks('ks',KS,ki)}
 onPick('ns',i=>{ni=i;lab()});onPick('ks',i=>{ki=i;lab()});lab();
 // ---------- 설명 그림 ----------
