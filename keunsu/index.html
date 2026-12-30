@@ -150,7 +150,7 @@ form .go{align-self:center}
 <section class="band top" id="play">
 <p class="hb0"><a class="home" href="../">첫 화면으로</a></p>
 <header><div><p>4학년 1학기 수학 1단원</p><h1>큰 수</h1></div>
-<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<nav aria-label="페이지 안내"><a href="#self">혼자서 읽고 배워요</a><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
 <div class="lab">
 <div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
 <div>
@@ -158,6 +158,52 @@ form .go{align-self:center}
 </div>
 </div>
 </section>
+
+<!--self--><style>
+#self .in0{max-width:62ch;margin:12px 0 0}
+.rule{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rule li{background:var(--pale);border-radius:20px;padding:18px 20px}.rule b{display:block;font:400 25px/1.3 Jua,"Noto Sans KR",sans-serif}.rule .s{display:block;font:400 36px/1.2 Jua,sans-serif;margin:4px 0 6px}
+.les{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.les:first-of-type{margin-top:34px}.les h3{display:flex;gap:12px;align-items:center;margin-bottom:14px}.les h3 .no1{flex:none;width:40px;height:40px;border-radius:50%;background:var(--leaf);color:var(--onleaf);display:grid;place-items:center}
+.les>div:first-child p{margin-bottom:12px;font-size:18px}
+#self .nw{white-space:nowrap}#self mark{background:var(--field);color:var(--onfield);border-radius:8px;padding:2px 6px}#self mark:has(.fr){display:inline-block;padding:3px 6px}
+.wk{list-style:none;padding:0;margin:0 0 14px}.wk li{padding:8px 0}.wk b{display:block;font-size:21px;line-height:1.7}.wk .y{display:block}
+.care{border-left:5px solid var(--bad);padding:4px 0 4px 14px;margin:0 0 14px}
+.try{background:var(--pale);border-radius:20px;padding:16px 20px;margin-top:16px}.try>p:first-child>b:first-child{color:var(--leaf);display:block}.try .pick{margin:12px 0 0}.try .pick button{min-width:76px;font-weight:700;font-size:19px;padding:6px 14px}.try .tm{font-weight:700}.try .tm:not(:empty){margin-top:14px}
+.nr{margin-bottom:10px}.nr .nums{margin:4px 0 0}.nr .nums span{background:var(--bg)}.nr .nums .c{background:var(--field)}
+.st{border-collapse:collapse;margin:0 0 14px;font-weight:700;text-align:center;max-width:100%}.st th,.st td{border:2px solid var(--line);padding:7px 12px;min-width:44px}.st th{background:var(--pale);white-space:nowrap}.st .c{background:var(--field);color:var(--onfield)}
+.sb{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:center;margin-bottom:8px;text-align:center}.sw{display:flex;gap:8px}.sw>span{flex:1;display:flex;height:34px;border:2px solid var(--ink);border-radius:8px;overflow:hidden}.sw i{flex:1}.sw i+i{border-left:1.5px solid var(--ink)}.sw .a{background:var(--field)}.sw .b{background:light-dark(#7ccfdc,#2c7583)}.sw .c{background:light-dark(#ffb3d1,#8a2a58)}.sw .x{background:repeating-linear-gradient(45deg,var(--field) 0 4px,var(--bg) 4px 9px)}
+.bg{font-size:21px;font-weight:700;margin:12px 0 14px}
+.pc{display:block;max-width:100%;height:auto;margin:0 0 14px}.pc text{font:700 15px "Noto Sans KR",sans-serif;fill:var(--ink);text-anchor:middle}.pc .f1{fill:var(--field);stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.pc .f2{fill:light-dark(#ffd76e,#8b6716);stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.pc .f0{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:6 5}.pc .gd{stroke:var(--line);stroke-width:1}.pc .ln{stroke:var(--ink);stroke-width:2;fill:none}
+.fw{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:14px;align-items:center;font-weight:700}.fw svg{width:38px;height:38px;display:block}.fw>span{display:flex;align-items:center;gap:2px}
+.dish{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.nextgo{border-top:2px solid var(--line);padding-top:20px;font-weight:700;max-width:none}.nextgo a{color:inherit;padding:8px 0}
+@media(max-width:760px){.rule,.les{grid-template-columns:minmax(0,1fr)}.rule li{display:grid;grid-template-columns:70px minmax(0,1fr);align-items:center;column-gap:12px;padding:12px 18px}.rule .s{grid-row:1/3;margin:0;font-size:28px}}
+@media(max-width:400px){.st th,.st td{padding:6px 7px;min-width:34px}.st{font-size:15px}.dish .plate{padding:7px 8px}.dish .g{width:20px;height:22px}}
+</style>
+<section class="band" id="self" style="padding-bottom:0">
+<h2>혼자서 읽고 배워요</h2>
+<p class="in0">아무리 큰 수도 네 자리씩 끊으면 쉽게 읽을 수 있어요. 네 자리마다 만, 억, 조라는 새 이름이 붙어요.</p>
+<ol class="rule" id="rule"><li><span class="s">4칸</span><b>네 자리씩 끊기</b><span>오른쪽 끝, 일의 자리부터 끊어요.</span></li><li><span class="s">만</span><b>이름 붙이기</b><span>만, 억, 조의 순서로 커져요.</span></li><li><span class="s">0</span><b>빈자리에는 0</b><span>없는 자리에도 0을 꼭 써요.</span></li></ol>
+<article class="les"><div><h3><span class="no1">1</span><span>1000이 10개이면 만</span></h3><p>1000원짜리 10장을 모으면 10000원이에요. <b>1000이 10개인 수</b>를 10000이라 쓰고 <b>만</b>이라고 읽어요.</p><p>10000은 여러 가지로 만들 수 있어요. 9999보다 1만큼 더 큰 수이고, 9900보다 100만큼 더 큰 수예요. 0이 네 개라는 것을 기억하세요.</p></div><div><div class="nr"><b>1000씩 뛰어 세기</b><div class="nums"><span>6000</span><span>7000</span><span>8000</span><span>9000</span><span class=c>10000</span></div></div><ol class="wk"><li><b>9999 + 1 = 10000</b><span class="y">1만큼 더 가면 만이에요.</span></li><li><b>9900 + 100 = 10000</b><span class="y">100만큼 더 가면 만이에요.</span></li><li><b>9000 + 1000 = 10000</b><span class="y">1000만큼 더 가면 만이에요.</span></li></ol><div class="try"><p><b>스스로 해 보기</b> 9700보다 얼마만큼 더 큰 수가 10000일까요?</p><div class="pick"><button type="button" aria-pressed="false" data-k="1" data-m="맞아요! 9700에서 100씩 세 번 가면 10000이에요.">300</button><button type="button" aria-pressed="false" data-k="0" data-m="9700에 3000을 더하면 10000을 훌쩍 넘어요.">3000</button></div><p class="tm" role="status"></p></div></div></article>
+<article class="les"><div><h3><span class="no1">2</span><span>자리마다 숫자를 써요</span></h3><p>10000이 3개, 1000이 6개, 10이 5개, 1이 2개인 수를 써 볼게요. 먼저 <b>만, 천, 백, 십, 일</b> 다섯 칸을 그려요.</p><p>100은 없지요? 그래도 백의 자리를 비워 두면 안 돼요. <b>0을 써서</b> 자리를 지켜 주어야 해요.</p><p>36052라고 쓰고 삼만 육천오십이라고 읽어요. 0인 자리는 읽지 않아요.</p></div><div><table class="st"><tr><th scope="row">자리</th><td>만</td><td>천</td><td class=c>백</td><td>십</td><td>일</td></tr><tr><th scope="row">숫자</th><td>3</td><td>6</td><td class=c>0</td><td>5</td><td>2</td></tr></table><ol class="wk"><li><b>30000 + 6000 + 50 + 2 = <mark>36052</mark></b><span class="y">자리마다 나타내는 수를 더했어요.</span></li></ol><p class="care"><b>조심해요!</b> 0을 빼고 3652라고 쓰면 삼천육백오십이, 전혀 다른 수가 돼요.</p><div class="try"><p><b>스스로 해 보기</b> 10000이 4개, 100이 7개, 1이 3개인 수는 무엇일까요?</p><div class="pick"><button type="button" aria-pressed="false" data-k="0" data-m="없는 자리에 0을 쓰지 않았네요. 다섯 칸을 그려 보세요.">473</button><button type="button" aria-pressed="false" data-k="1" data-m="맞아요! 천의 자리와 십의 자리에 0을 썼어요.">40703</button></div><p class="tm" role="status"></p></div></div></article>
+<article class="les"><div><h3><span class="no1">3</span><span>같은 숫자도 자리에 따라 달라요</span></h3><p>52857에는 5가 두 번 나와요. 그런데 두 5는 크기가 달라요.</p><p>맨 앞의 5는 만의 자리에 있으니 <b>50000</b>을 나타내요. 뒤의 5는 십의 자리에 있으니 <b>50</b>을 나타내요.</p><p>숫자가 얼마를 나타내는지 알고 싶으면 <b>그 뒤에 자리가 몇 개 있는지</b> 세어 보세요. 뒤의 자리 수만큼 0을 붙이면 돼요.</p></div><div><table class="st"><tr><th scope="row">자리</th><td class=c>만</td><td>천</td><td>백</td><td>십</td><td>일</td></tr><tr><th scope="row">숫자</th><td class=c>5</td><td>2</td><td>8</td><td>5</td><td>7</td></tr></table><ol class="wk"><li><b>앞의 5 → <mark>50000</mark></b><span class="y">뒤에 자리가 네 개이니 0을 네 개 붙여요.</span></li><li><b>뒤의 5 → <mark>50</mark></b><span class="y">뒤에 자리가 한 개이니 0을 한 개 붙여요.</span></li></ol><div class="try"><p><b>스스로 해 보기</b> 47310에서 숫자 7은 얼마를 나타낼까요?</p><div class="pick"><button type="button" aria-pressed="false" data-k="1" data-m="맞아요! 천의 자리이니 7000이에요.">7000</button><button type="button" aria-pressed="false" data-k="0" data-m="7 뒤에 자리가 몇 개 있는지 다시 세어 보세요.">700</button><button type="button" aria-pressed="false" data-k="0" data-m="7은 숫자이고, 나타내는 수는 자리에 따라 달라요.">7</button></div><p class="tm" role="status"></p></div></div></article>
+<article class="les"><div><h3><span class="no1">4</span><span>네 자리씩 끊어 읽어요</span></h3><p>5284000을 읽어 볼까요? 앞에서부터 읽으려면 어려워요. <b>오른쪽 끝에서 네 자리</b>를 세어 선을 그어요.</p><p>528 | 4000이 되었어요. 선 앞의 528은 만이 528개라는 뜻이니 <b>오백이십팔만</b>이고, 뒤는 <b>사천</b>이에요.</p><p>수를 쓸 때는 거꾸로 해요. ‘만’ 뒤에는 <b>언제나 네 자리</b>를 채워 써요.</p></div><div><p class="bg">528 | 4000</p><ol class="wk"><li><b>5284000 → 오백이십팔만 사천</b><span class="y">선을 긋고 앞과 뒤를 따로 읽었어요.</span></li><li><b>사십칠만 오천 → 47 | 5000</b><span class="y">만 앞은 47, 뒤는 5000이에요.</span></li><li><b>= <mark>475000</mark></b><span class="y">선을 지우고 붙여 써요.</span></li></ol><p class="care"><b>조심해요!</b> ‘이십만 삼백’의 뒤쪽은 300이 아니라 네 자리를 채운 0300이에요.</p><div class="try"><p><b>스스로 해 보기</b> 이십만 삼백을 수로 쓰면 무엇일까요?</p><div class="pick"><button type="button" aria-pressed="false" data-k="0" data-m="만 뒤가 세 자리뿐이에요. 네 자리가 되도록 0을 채워 보세요.">20300</button><button type="button" aria-pressed="false" data-k="1" data-m="맞아요! 20 | 0300을 붙여 썼어요.">200300</button></div><p class="tm" role="status"></p></div></div></article>
+<article class="les"><div><h3><span class="no1">5</span><span>만이 몇 개, 억이 몇 개?</span></h3><p>4650000은 10000이 몇 개일까요? 네 자리를 끊으면 <span class="nw">465 | 0000이에요</span>. <b>선 앞의 수가 바로 만의 개수</b>예요. 465개이지요.</p><p>만이 10000개 모이면 <b>1억</b>, 억이 10000개 모이면 <b>1조</b>예요. 네 자리마다 이름이 바뀐다고 생각하세요.</p></div><div><table class="st"><tr><th scope="row">이름</th><td>만</td><td>억</td><td>조</td></tr><tr><th scope="row">0의 개수</th><td>4개</td><td>8개</td><td>12개</td></tr></table><ol class="wk"><li><b>4650000 → 465 | 0000</b><span class="y">만이 465개예요.</span></li><li><b>3조 → 1억이 30000개</b><span class="y">1조는 1억이 10000개예요.</span></li><li><b>3조 200억 → 30000 + 200 = <mark>30200</mark></b><span class="y">1억이 30200개예요.</span></li></ol><div class="try"><p><b>스스로 해 보기</b> 5조 70억은 1억이 몇 개인 수일까요?</p><div class="pick"><button type="button" aria-pressed="false" data-k="0" data-m="5조만 해도 1억이 50000개예요. 여기에 70을 더해 보세요.">570개</button><button type="button" aria-pressed="false" data-k="1" data-m="맞아요! 50000 + 70 = 50070이에요.">50070개</button></div><p class="tm" role="status"></p></div></div></article>
+<article class="les"><div><h3><span class="no1">6</span><span>얼마씩 뛰어 세었을까요?</span></h3><p>뛰어 세기는 징검다리를 건너는 것과 같아요. 먼저 <b>어느 자리 숫자가 바뀌는지</b> 보세요.</p><p>32만, 42만, 52만은 십만의 자리가 1씩 커져요. 그러니 10만씩 뛰어 센 거예요. 만을 떼고 32, 42, 52로 보면 더 쉬워요.</p></div><div><div class="nr"><b>10만씩</b><div class="nums"><span>32만</span><span>42만</span><span>52만</span><span class=c>62만</span></div></div><ol class="wk"><li><b>42 − 32 = 10</b><span class="y">10만씩 커져요.</span></li><li><b>52 + 10 = <mark>62</mark></b><span class="y">다음 수는 62만이에요.</span></li></ol><div class="try"><p><b>스스로 해 보기</b> 2400만, 2500만, □, 2700만에서 □는 무엇일까요?</p><div class="pick"><button type="button" aria-pressed="false" data-k="1" data-m="맞아요! 100만씩 커져요.">2600만</button><button type="button" aria-pressed="false" data-k="0" data-m="10만만 더했네요. 앞의 두 수가 얼마만큼 차이 나는지 보세요.">2510만</button></div><p class="tm" role="status"></p></div></div></article>
+<article class="les"><div><h3><span class="no1">7</span><span>어느 수가 더 클까요?</span></h3><p>먼저 <b>자리 수</b>를 세요. 자리 수가 많은 수가 무조건 더 커요. 앞에 9가 있어도 소용없어요.</p><p>자리 수가 같으면 <b>맨 앞 숫자부터</b> 하나씩 견주어요. 처음으로 다른 숫자가 나오면 거기에서 결정돼요. 뒤는 볼 필요가 없어요.</p></div><div><ol class="wk"><li><b>98765와 123456</b><span class="y">다섯 자리와 여섯 자리예요. 123456이 더 커요.</span></li><li><b>352800과 354100</b><span class="y">자리 수가 같아요. 3, 5까지 똑같아요.</span></li><li><b>2와 4를 견주어요</b><span class="y">천의 자리에서 4가 더 크니 354100이 더 커요.</span></li></ol><p class="care"><b>조심해요!</b> 앞의 숫자만 보고 고르지 마세요. 끝에서 네 자리씩 끊으면 자리 수를 잘못 셀 일이 없어요.</p><div class="try"><p><b>스스로 해 보기</b> 더 큰 수는 무엇일까요?</p><div class="pick"><button type="button" aria-pressed="false" data-k="0" data-m="9가 많아서 커 보이지만 여섯 자리예요. 다른 수는 몇 자리일까요?">999999</button><button type="button" aria-pressed="false" data-k="1" data-m="맞아요! 일곱 자리라서 더 커요.">1000200</button></div><p class="tm" role="status"></p></div></div></article>
+<article class="les"><div><h3><span class="no1">8</span><span>돈으로 생각하면 쉬워요</span></h3><p>10000원짜리 34장과 1000원짜리 8장이 있어요. 10000원짜리 34장은 <b>34에 0을 네 개</b> 붙이면 돼요. 1000원짜리 8장은 8에 0을 세 개 붙여요.</p><p>1000원짜리가 10장보다 많을 때는 조심하세요. 12장이면 12000원, 만 원짜리 한 장과 천 원짜리 두 장이 돼요.</p></div><div><ol class="wk"><li><b>340000 + 8000 = <mark>348000</mark></b><span class="y">모두 348000원이에요.</span></li></ol><p style="font-weight:700;margin:14px 0 8px">1000원짜리가 12장이라면</p><ol class="wk"><li><b>340000 + 12000 = <mark>352000</mark></b><span class="y">모두 352000원이에요.</span></li></ol><div class="try"><p><b>스스로 해 보기</b> 10000원짜리 15장과 1000원짜리 6장은 모두 얼마일까요?</p><div class="pick"><button type="button" aria-pressed="false" data-k="1" data-m="맞아요! 150000 + 6000 = 156000이에요.">156000원</button><button type="button" aria-pressed="false" data-k="0" data-m="15장과 6장을 더했네요. 지폐마다 얼마인지 따로 구해 보세요.">21000원</button></div><p class="tm" role="status"></p></div></div></article>
+<p class="nextgo"><a href="#quiz">문제 10개 풀러 가기</a></p>
+</section>
+<script>
+document.getElementById('self').onclick=e=>{
+  const b=e.target.closest('.try button');if(!b)return;
+  const t=b.closest('.try'),m=t.querySelector('.tm');
+  t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  m.innerHTML=b.dataset.m;m.className='tm '+(+b.dataset.k?'good':'no');
+};
+</script>
+<!--/self-->
 
 <style>
 .idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
@@ -205,7 +251,7 @@ footer{font-size:14px}
 </style>
 <section class="band" id="quiz">
 <h2>문제 10개</h2>
-<p style="margin-top:10px">문제는 소리 내어 읽어 주세요. 막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<p style="margin-top:10px">문제는 소리 내어 읽어 주세요. 막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다. <a href="#rule" style="color:inherit;font-weight:700">약속 세 가지 다시 보기</a></p>
 <div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
 <div class="card">
 <div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
