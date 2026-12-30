@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>나눗셈 함께 공부</title>
+<meta name="description" content="초등 3학년 2학기 2단원 나눗셈. 두 자리 수와 세 자리 수를 한 자리 수로 나누고, 나머지와 확인하는 방법을 알아보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dstyle0210.github.io/elementary-math/nanum2/">
+<meta property="og:title" content="나눗셈: 구슬을 묶어 보고 문제 10개 풀기">
+<meta property="og:description" content="두 자리 수와 세 자리 수를 한 자리 수로 나누고, 나머지와 확인하는 방법을 알아보세요.">
+<meta property="og:image" content="https://dstyle0210.github.io/elementary-math/nanum2/preview.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06181d);--ink:light-dark(#08282f,#e6f8fc);--field:light-dark(#8bd6ea,#175f74);--onfield:light-dark(#08282f,#e6f8fc);--pale:light-dark(#def4f9,#0d2e37);--leaf:light-dark(#6d2b86,#e6b8f7);--onleaf:light-dark(#fff,#280a34);--line:light-dark(#a0d0dd,#2f6877);--bad:light-dark(#b3261e,#ffb4a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:24px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);padding:4px 16px;cursor:pointer}
+button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.fr{display:inline-flex;align-items:center;gap:3px;vertical-align:middle;margin:0 2px;font-weight:700}.f{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;font-size:.86em}.f>i{font-style:normal;padding:1px 5px}.f>i:first-child{border-bottom:2px solid currentColor}
+.speech .fr,.idea dd .fr,.idea p .fr{margin-block:-2px}
+.fin{display:flex;align-items:center;gap:10px}.bx.bx{flex:none;width:72px;text-align:center;padding:4px}.f.in{gap:6px;font-size:1em}.f.in input:first-child{margin-bottom:0}.f.in input+input{position:relative}.f.in{background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;gap:13px}
+.lab .plates{display:block;min-height:0;align-self:center;width:100%}.lab>div:first-child{display:flex;flex-direction:column;justify-content:center}
+#eq{font-weight:700}.pick .f{font-size:.95em}
+.vis{margin:4px 0 14px;max-width:620px}.vis .big,.shot .big{font-weight:700;font-size:20px;margin:12px 0 0;max-width:none}
+.ln{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:8px 0}.pill{background:var(--field);color:var(--onfield);border-radius:12px;padding:6px 14px}
+form .go{align-self:center}
+.tb{border:2px solid var(--line);border-radius:12px;overflow:hidden;margin:10px 0;max-width:460px;width:100%}.tb div{display:grid;grid-template-columns:1fr 1fr}.tb div+div{border-top:2px solid var(--line)}.tb b,.tb span{padding:9px 12px;text-align:center}.tb b{background:var(--pale);display:grid;place-items:center}.tb span{font-weight:700;font-size:22px}
+.lab .tb{margin-inline:auto}.nl{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:700 16px "Noto Sans KR",sans-serif}#fig{margin-bottom:14px}
+.tray{display:grid;grid-template-columns:repeat(5,auto);gap:4px;background:var(--pale);border:2px solid var(--line);border-radius:16px;padding:10px}.tray.w{border-style:dashed;border-color:var(--bad)}.tray i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc04d,#ef7a08)}
+.ar{display:grid;width:100%;max-width:420px;border:2.5px solid var(--ink);margin:0 auto}.vis .ar{margin:0;max-width:340px}.ar i{border:1px solid var(--ink)}.ar .on,.part>.on{background:color-mix(in srgb,var(--field) 45%,var(--bg))}.ar .on2,.part>.on2{background:light-dark(#ffe9a8,#5a4a12)}.ar .ov,.part>.ov{background:light-dark(#ff8f5a,#b5501e)}
+.part{display:grid;grid-template-columns:44px 6fr 1.6fr;grid-template-rows:auto 110px 62px;max-width:380px;text-align:center}.part>*{display:grid;place-items:center;font-weight:700}.part>span{border:2px solid var(--ink);margin:-1px;font-size:20px}
+.ax{stroke:var(--leaf);stroke-width:4;stroke-dasharray:12 6}
+.mid{display:flex;justify-content:center}.bx3{max-width:100%;height:auto}.c0{fill:var(--pale)}.c1{fill:var(--field)}.c2{fill:light-dark(#ffe08a,#7a5c0a)}.c3{fill:light-dark(#8fd3e8,#1d6078)}.so{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.da{stroke:var(--ink);stroke-width:2.2;stroke-dasharray:6 6}.bx3 text{font-size:17px}
+.key{display:grid;gap:8px}.key b{padding:5px 12px;border-radius:10px;border:2px solid var(--ink)}.c1b{background:var(--field)}.c2b{background:light-dark(#ffe08a,#7a5c0a)}.c3b{background:light-dark(#8fd3e8,#1d6078)}
+.st{display:flex;gap:14px;align-items:end;justify-content:center;width:max-content;max-width:100%;margin:0 auto}.vis .st{margin:0}.st>div{text-align:center}.st span{display:flex;flex-direction:column-reverse;gap:3px;height:calc(var(--h)*27px);width:46px}.st i{height:24px;border:2px solid var(--ink);border-radius:6px}.st .on{background:var(--field)}.st .on2{background:light-dark(#ffb65c,#a85208)}.st .mv{background:light-dark(#ffb65c,#a85208);border-style:dashed}.st b{font-size:20px}
+.arr{font-size:28px;font-weight:700}.bag{width:100px;height:auto;display:block;margin:0 auto}.nl text{font-size:21px}.gd text{font-size:20px}.lab .bag{width:200px}.bg{text-align:center}.bg b{font-size:22px}.wd{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.wd span{padding:12px 4px;text-align:center;font-weight:700;border-radius:10px;font-size:15px;background:var(--pale)}.wd span:nth-child(3){background:color-mix(in srgb,var(--field) 55%,var(--bg))}.wd span:nth-child(n+4){background:var(--field)}
+.pz{width:110px}.pon{fill:var(--field);stroke:var(--ink);stroke-width:2.5}.pof{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}.big0{font-size:30px}.whole .on4{background:light-dark(#ffb9cf,#8a2f52)}.whole .on3{background:light-dark(#ffd970,#7a5c0a)}
+.sd,.pn,.pi,.ld{display:block;height:auto;max-width:100%}.sd{width:150px}.sds{display:grid;grid-template-columns:repeat(3,minmax(0,150px));gap:8px 20px}.sds>div{text-align:center}.sds .sd{width:100%}.big1 .sd{width:230px}.one .sd{width:150px}.pn{width:300px}.pn .so{stroke-width:2.5}
+.t3{border-collapse:collapse;margin:12px 0;width:100%;max-width:520px}.lab .t3{margin-inline:auto}.t3 th,.t3 td{border:2px solid var(--line);padding:7px 8px;text-align:center}.t3 th{background:var(--pale)}.t3 td{font-weight:700}
+.ld{width:200px}.ld text{font-size:26px}.ld .qq{fill:var(--leaf)}.ld .kd{fill:var(--leaf)}.ld .id{fill:var(--ink)}.lnn{fill:none;stroke:var(--ink);stroke-width:2.5}
+.ar .on9{background:var(--field)}.cup{width:52px}.hoop{display:grid;grid-template-columns:repeat(5,44px);gap:8px}.hoop i{aspect-ratio:1;border-radius:50%;border:3px solid var(--ink)}.hoop .in{background:light-dark(#ff8f3d,#c25d10)}.lb{display:flex;gap:6px;font-weight:700;text-align:center;margin-top:4px}
+.bd{display:flex;border:2.5px solid var(--ink);border-radius:8px;overflow:hidden;min-height:78px}.bd span{display:grid;align-content:center;text-align:center;font-size:15px;line-height:1.35;overflow:hidden;white-space:nowrap}.bd span+span{border-left:2px solid var(--ink)}.bd b{display:block}.bd .p3{font-size:13px;letter-spacing:-.6px}.sc{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-top:4px}
+.p0{background:var(--field)}.p1{background:light-dark(#ffe08a,#7a5c0a)}.p2{background:light-dark(#8fd3e8,#1d6078)}.p3{background:light-dark(#ffb9cf,#8a2f52)}.pi{width:260px}.pi path{stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}.q0{fill:var(--field)}.q1{fill:light-dark(#ffe08a,#7a5c0a)}.q2{fill:light-dark(#8fd3e8,#1d6078)}.q3{fill:light-dark(#ffb9cf,#8a2f52)}
+.th{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.o{stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.n{fill:none}.r1{fill:light-dark(#ff7f6e,#b33a2c)}.g1{fill:light-dark(#8fd67a,#2f7a2a)}.y1{fill:light-dark(#ffd75e,#8f6a00)}.y2{fill:light-dark(#ffab3d,#b05e00)}.b1{fill:light-dark(#7cc8f5,#1f6a96)}.p1{fill:light-dark(#ffb0d0,#93315f)}.k1{fill:var(--ink)}.kk{fill:light-dark(#43302a,#e9d9d2)}.wh{fill:var(--bg)}.sk{fill:light-dark(#ffe2c4,#8a5f3c)}
+.kd{width:48px;height:48px;flex:none}.rk{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:20px}.gone{position:relative;display:inline-flex}.gone .kd{opacity:.35}.gone::after{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent 47%,var(--bad) 47% 53%,transparent 53%)}.dim{opacity:.22}
+.en{align-items:center}.ln+.ln{margin-top:12px}.gvw{display:inline-grid;gap:6px;justify-items:center;align-content:end;text-align:center}.gap{gap:28px}
+.tf{display:grid;grid-template-columns:repeat(5,30px);gap:4px;padding:8px;border:2.5px solid var(--ink);border-radius:14px;background:var(--bg);width:max-content}.tf i,.dt i{width:30px;height:30px;border-radius:50%;border:2px dashed var(--line)}.tf .d1,.tf .d2,.dt i{border:2px solid var(--ink)}.d1{background:light-dark(#ffc25c,#a86400)}.d2{background:light-dark(#7cc8f5,#1f6a96)}.tfs{display:flex;flex-wrap:wrap;gap:12px}.lab .tfs{justify-content:center;min-height:188px;align-content:center}.sm{grid-template-columns:repeat(5,18px)}.sm i{width:18px;height:18px}
+.dt{display:flex;flex-wrap:wrap;gap:7px;align-content:center}.pr2{display:grid;gap:10px}.pr2 .rk,.pr2 .dt{flex-wrap:nowrap;gap:8px}.pr2 .kd{flex:0 1 48px;min-width:0}.pr2 .dt i{flex:0 1 30px;min-width:0;height:auto;aspect-ratio:1}
+.pls{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pl2{border:2.5px solid var(--ink);border-radius:26px;background:var(--pale);padding:14px;display:grid;gap:8px;align-content:space-between;justify-items:center;min-width:132px}.pl2 .dt{min-height:104px;max-width:118px;justify-content:center}.pl2 b{font:400 30px/1 Jua,sans-serif}.lab .pl2 .dt{max-width:190px;min-height:120px}
+.tray9{display:grid;grid-template-columns:repeat(5,minmax(0,64px));gap:8px;justify-content:center}.tray9 span{aspect-ratio:1;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center}.tray9 .kd{width:84%;height:auto}
+.huge{display:block;font:400 64px/1.1 Jua,"Noto Sans KR",sans-serif}.two2{display:grid;grid-template-columns:minmax(0,max-content) auto;gap:12px 22px;align-items:center;justify-content:start}.two2>b{font-size:24px}.nmr .gvw b{font-size:15px}
+.nb{display:flex;flex-wrap:wrap;gap:10px}.nb b{font:400 32px/1 Jua,"Noto Sans KR",sans-serif;min-width:62px;padding:14px 10px;text-align:center;border:2.5px solid var(--ink);border-radius:16px;background:var(--pale)}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}.opt>b{font-size:22px}.opt+*{margin-top:0}.opt1{display:grid;gap:14px}.opt1>.sl{background:var(--pale);border-radius:18px}
+.ps{width:32px}.ps .o{fill:var(--pale)}.ps.me .o{fill:light-dark(#ffb0d0,#93315f)}
+.sl,.cmp,.stw{display:block;max-width:100%;height:auto}.sl.s1{width:84px!important}.sl.s2{width:130px!important}.sl.s3{width:200px!important}.hl{fill:none;stroke:light-dark(#fff,#ffffff88);stroke-width:5;stroke-linecap:round}.rb{fill:none;stroke:light-dark(#d8415c,#ff9db0);stroke-width:6;stroke-linejoin:round}.da2{fill:none;stroke:var(--line);stroke-width:3;stroke-dasharray:7 6}.mk{fill:none;stroke:var(--leaf);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.hole{width:170px}.kd3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:center}.kd3>div{display:grid;justify-items:center;gap:8px}.kd3 .s1{width:min(100%,96px)!important}.sds{align-items:end;grid-template-columns:repeat(3,minmax(0,1fr))}.sds .sl{margin:0 auto 8px;max-width:100%}.sds .bd2{max-width:92px}.h2{min-height:200px;align-items:center}.so.n{fill:none}
+.tr{width:170px;height:auto}.tr text{font-size:28px}.eqs{display:grid;grid-template-columns:max-content max-content;gap:6px 36px;margin-top:14px;font-size:22px}
+.cmp text{font-size:18px}.mk2{fill:none;stroke:var(--leaf);stroke-width:3;stroke-dasharray:7 6}.pk{stroke:var(--ink);stroke-width:7;stroke-linecap:round}.str{fill:none;stroke:light-dark(#d8415c,#ff9db0);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.gv{display:grid;max-width:100%}.gv i{aspect-ratio:1}.gv .f1{background:var(--field);outline:2px solid var(--ink);outline-offset:-1px}
+.st1{stroke:light-dark(#ff8a5c,#ffab87);stroke-width:3.600;stroke-linecap:round}.st2{stroke:var(--leaf);stroke-width:6;stroke-linecap:round}
+.ask{font-size:clamp(22px,2.8vw,27px)}.ch label{font-size:20px;min-height:54px}#fig>*{margin-bottom:4px}
+.pad{flex:1 1 100%;display:grid;grid-template-columns:repeat(6,minmax(0,64px));gap:8px}.pad button{min-height:52px;padding:0;font:400 26px/1 Jua,"Noto Sans KR",sans-serif}.pad .x{font-size:17px;grid-column:span 2}form input#a0{font:400 30px/1 Jua,sans-serif;flex:1 1 90px;max-width:220px}
+.say br{line-height:1.8}
+@media(max-width:400px){.tf{grid-template-columns:repeat(5,26px)}.tf i{width:26px;height:26px}.tf.sm{grid-template-columns:repeat(5,16px)}.tf.sm i{width:16px;height:16px}.kd{width:42px;height:42px}}
+.sds>div{text-align:center}.sds{max-width:620px}.vis .t3{font-size:19px}.h2.mid .bd2{width:auto;height:200px}
+.pr2 .rk,.pr2 .dt{display:grid;grid-template-columns:repeat(9,minmax(0,48px))}.pr2 .dt{grid-template-columns:repeat(9,minmax(0,30px))}.pr2 .kd{width:100%;height:auto}.opt1 .rk{display:grid;grid-template-columns:repeat(3,minmax(0,120px));align-items:end}.opt1 .gvw b{font-size:16px;line-height:1.3}
+
+.bo{fill:light-dark(#ffc25c,#a86400)}.bl{fill:light-dark(#7cc8f5,#1f6a96)}.ob{stroke:var(--ink);stroke-width:1.4}.off{opacity:.35}.cut{fill:none;stroke:var(--bad);stroke-width:3;stroke-linecap:round}.blk{display:block;max-width:100%;height:auto}.blk text{font:400 28px Jua,"Noto Sans KR",sans-serif;fill:var(--ink)}.lab .blk{margin:auto}
+.tf .xx{background:linear-gradient(to top right,transparent 44%,var(--bad) 44% 56%,transparent 56%),light-dark(#fff0d6,#4a3208);border-color:var(--line)}.nb+.nb,.tks+.tks,.tks+.nb{margin-top:14px}.nw{white-space:nowrap}
+.col{display:inline-grid;grid-template-columns:repeat(3,44px);text-align:center;font:400 38px/1.35 Jua,"Noto Sans KR",sans-serif}.col i{font-style:normal;min-height:1.35em}.col .u{border-top:3px solid var(--ink);margin-top:4px}
+.duo,.clk,.fo,.cmpz{display:block;max-width:100%;height:auto}.duo{width:230px}.fo{width:84px}.lab .clk{width:min(100%,260px);margin:auto}.clk{width:150px}.clk text{font:700 17px "Noto Sans KR",sans-serif;fill:var(--ink)}.hs{stroke:light-dark(#d8415c,#ff9db0);stroke-width:9;stroke-linecap:round}.hm{stroke:light-dark(#1d5fa8,#8cc6ff);stroke-width:5;stroke-linecap:round}.fc{fill:var(--bg);stroke:var(--ink);stroke-width:4}.dc{fill:light-dark(#d8415c,#ff9db0)}
+.tri3{display:grid;grid-template-columns:repeat(3,minmax(0,150px));gap:14px;text-align:center;align-items:end}.tri3>*{display:grid;justify-items:center;gap:6px}.tri3 b{font-size:16px;line-height:1.35}.tri3 .clk,.tri3 .fo,.tri3 .tf{width:100%;max-width:150px}.tri3 .fo{max-width:100px}.tri3 .tf{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;padding:6px}.tri3 .tf i{width:auto;height:auto;aspect-ratio:1}
+.tk{width:36px;height:36px;flex:none}.tks{display:flex;flex-wrap:wrap;gap:8px 6px;align-items:center}.tks .cr{display:inline-flex;gap:6px;border:2.5px dashed var(--leaf);border-radius:14px;padding:5px 6px}.tks .q9,.pg .q9{display:inline-grid;place-items:center;width:36px;height:36px;border:2.5px dashed var(--ink);border-radius:10px;font-weight:700}.lab .tks{justify-content:center;min-height:120px;align-content:center}
+.pg{display:inline-grid;gap:3px}.pg i{width:38px;height:38px;border:2px solid var(--ink);border-radius:6px;font-style:normal}.pg .q9{width:38px;height:38px}.pg .R{background:light-dark(#ff7f6e,#b33a2c)}.pg .B{background:light-dark(#7cc8f5,#1f6a96)}.pg .Y{background:light-dark(#ffd75e,#8f6a00)}
+.ht{border-collapse:collapse;text-align:center;font-weight:700}.ht td{border:2px solid var(--line);width:46px;height:42px;padding:0}.ht .h1{background:light-dark(#ffe08a,#7a5c0a)}.ht .h2{background:light-dark(#a9dcf7,#1f5a80)}.ht .h3{background:var(--field)}
+.rul{display:grid;grid-template-columns:repeat(3,max-content);gap:6px 28px;font-size:20px;font-weight:700}.rul .hi{color:var(--leaf)}
+.sgn{font:400 34px/1 Jua,sans-serif}.nb .cir{border-style:dashed;border-radius:50%;min-width:58px}
+@media(max-width:400px){.ln:has(.tf){gap:8px}.ln .tf{grid-template-columns:repeat(5,18px);gap:3px;padding:6px}.ln .tf i{width:18px;height:18px}.ln:has(.col){gap:8px 6px}.ln .col{grid-template-columns:repeat(3,34px)}.ht td{width:38px}.rul{gap:6px 14px;font-size:18px}}
+.hln{fill:none;stroke:var(--ink);stroke-width:.5;opacity:.55}.hb .ob{stroke-width:1.1}.sv{display:block;max-width:100%;height:auto}.lab .sv{margin:auto}.sv text{font:700 15px "Noto Sans KR",sans-serif;fill:var(--ink)}
+.nbw{display:grid;gap:8px}.nbw+.nbw{margin-top:12px}.nbw b{font:400 clamp(19px,5.6vw,30px)/1 Jua,"Noto Sans KR",sans-serif;padding:14px 2px;text-align:center;white-space:nowrap;border:2.5px solid var(--ink);border-radius:14px;background:var(--pale)}
+.col .cy{font-size:20px;min-height:0;color:var(--leaf)}.abv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 12px;align-items:center}.abv>b{font-size:20px}
+.vt{stroke:var(--ink);stroke-width:2.5;fill:light-dark(#d8415c,#ff9db0)}.sd{stroke:light-dark(#d8415c,#ff9db0);stroke-width:7;stroke-linecap:round;fill:none}.sv .nm{font:700 17px "Noto Sans KR",sans-serif}.da{fill:none;stroke:var(--leaf);stroke-width:2;stroke-dasharray:4 4}.tl{fill:light-dark(#fff3c9,#5b4708)}
+.bt{width:44px;height:44px;flex:none}.grp{display:grid;gap:10px}.grp>div{border:2.5px solid var(--line);border-radius:18px;padding:10px 14px;display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;align-items:center}.grp .rk{gap:6px}.grp b{font-size:18px;line-height:1.3}.lab .rk{justify-content:center}.lab .grp .rk{justify-content:flex-start}
+.gbs{display:flex;flex-wrap:wrap;gap:10px}.gb{display:inline-grid;grid-template-columns:repeat(var(--c),auto);gap:4px;border:2.5px dashed var(--leaf);border-radius:18px;padding:8px}.gb .kd{width:36px;height:36px}.gb.no{border-color:transparent;padding:0}
+.ary{display:grid;gap:5px;width:max-content;max-width:100%}.ary>span{display:grid;grid-template-columns:repeat(var(--n),minmax(0,26px));gap:5px;border:2px dashed var(--leaf);border-radius:16px;padding:4px 6px}.ary i{width:26px;max-width:100%;aspect-ratio:1;border-radius:50%;border:2px solid var(--ink)}.lab .ary{margin:auto}.ays{display:flex;flex-wrap:wrap;gap:18px 26px;align-items:end}
+.tb2{border-collapse:collapse;text-align:center;font-weight:700;font-size:18px}.tb2 td,.tb2 th{border:2px solid var(--line);padding:8px 12px;min-width:58px}.tb2 th{background:var(--pale)}
+@media(max-width:400px){.grp>div{grid-template-columns:66px minmax(0,1fr);padding:8px 10px}.grp b{font-size:16px}.bt{width:38px;height:38px}.tb2{font-size:16px}.tb2 td,.tb2 th{padding:7px 5px;min-width:46px}}
+.cp{fill:none;stroke:light-dark(#1d5fa8,#8cc6ff);stroke-width:3.5;stroke-linecap:round}
+.abc{display:grid;grid-template-columns:repeat(3,minmax(0,120px));gap:12px;align-items:end;justify-items:center;text-align:center;font-weight:700}.huge.eq{font-size:clamp(34px,10vw,60px);white-space:nowrap}
+.ary>span{min-height:34px}
+.gg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:420px}.lab .gg{margin:auto;width:100%}.gg b{font-weight:700;font-size:clamp(15px,4.4vw,19px);text-align:center;white-space:nowrap;padding:9px 2px;border:2px solid var(--line);border-radius:12px}.gg .on{background:var(--field);color:var(--onfield);border-color:var(--ink)}
+.lc{border-collapse:collapse;font:400 30px/1.4 Jua,"Noto Sans KR",sans-serif;text-align:right}.lc td{padding:2px 7px;white-space:nowrap}.lc tr:last-child td{border-top:3px solid var(--ink)}
+.ht th{background:var(--pale);border:2px solid var(--line);width:46px;height:42px;padding:0}.cal{table-layout:fixed;width:100%;max-width:350px}.cal td,.cal th{width:auto;height:38px}.full{table-layout:fixed;width:100%;max-width:420px}.full td,.full th{width:auto;height:34px;font-size:15px}.lab .ht,.lab .gr,.lab .lc{margin:auto}.ht .h2.h1{background:var(--field)}
+.gr{border-collapse:collapse;table-layout:fixed;width:100%;max-width:400px;text-align:center;font-weight:700}.gr td,.gr th{border:2px solid var(--line);height:34px;padding:0;font-size:17px}.gr td:first-child,.gr th{background:var(--pale)}.gr td:first-child,.gr th:first-child{width:46px;font-size:15px}.gr .m0{color:var(--leaf);font-size:22px;line-height:1}
+.seq{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}.seq .sv{width:46px!important}.seq .q9{display:inline-grid;place-items:center;width:46px;height:46px;border:2.5px dashed var(--ink);border-radius:10px;font-weight:700}
+.duo2{display:grid;grid-template-columns:repeat(2,minmax(0,170px));gap:16px;text-align:center}.duo2 .clk{width:100%}.duo2 .gvw{display:grid}.thn{fill:none;stroke:var(--line);stroke-width:2}
+@media(max-width:400px){.lc{font-size:25px}.lc td{padding:2px 4px}}
+.mt{font-size:13px!important;fill:var(--leaf)!important}.raw{display:grid;grid-template-columns:repeat(6,minmax(0,60px));gap:10px 6px}.raw .kd{width:38px;height:38px}.raw .gvw b{font-size:14px}.rg{fill:none;stroke:var(--leaf);stroke-width:3}.thl{stroke:var(--line);stroke-width:2}.say3 .gvw b{font-size:20px}.say3>span{background:var(--pale);border-radius:16px;padding:16px 6px;font-size:15px;align-content:start;height:100%}
+.hn{paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}.tb2 th{white-space:nowrap}
+@media(min-width:680px) and (max-width:900px){.tb2 td,.tb2 th{padding:8px 6px;min-width:44px}.tb2{font-size:16px}}
+@media(max-width:400px){.seq{gap:6px}.seq .sv,.seq .q9{width:40px!important}.seq .q9{height:40px}.tb2 td,.tb2 th{min-width:38px}}
+.tcy td{font-size:20px;line-height:1;color:var(--leaf)}.cw4{grid-template-columns:repeat(4,40px)}.cw4 .u.u2{border-top:0;margin-top:0}.lab .cw4{margin:0 auto}.lab .plates>.ln{justify-content:center}
+.gs{display:flex;flex-wrap:wrap;gap:10px}.gs span{display:grid;grid-template-columns:repeat(var(--c),22px);gap:4px;border:2.5px dashed var(--leaf);border-radius:16px;padding:8px;align-content:start}.gs i,.dts i{width:22px;height:22px;border-radius:50%;border:2px solid var(--ink)}.gs .em{min-width:60px;min-height:46px}.dts{display:grid;grid-template-columns:repeat(var(--c),22px);gap:6px;margin-bottom:14px}.lab .gs{justify-content:center}
+.wd3{display:grid;grid-template-columns:repeat(3,minmax(0,170px));gap:12px;text-align:center}.wd3 .sv,.wd2 .sv,.abc .sv{width:100%!important}.wd2{display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:14px;text-align:center}.wd3 .gvw,.wd2 .gvw{display:grid;gap:4px;align-content:end}
+.ht3{stroke:light-dark(#17603a,#8fdca6);stroke-width:3;stroke-linecap:round}.brs{display:grid;grid-template-columns:max-content minmax(0,360px);justify-content:start;gap:10px 14px;align-items:center;font-weight:700}.brs .sv{width:100%!important}.brs .fr{font-size:20px}.huge .fr{font-size:.9em;vertical-align:-.35em}.lab .brs{justify-content:center}.nb .fr{font-size:.95em}
+@media(max-width:400px){.ln .cw4{grid-template-columns:repeat(4,30px)}}
+.col .sq{font-size:.78em;align-self:center;min-height:0}.nb.x2{flex-wrap:nowrap}@media(max-width:400px){.nb.x2 b{font-size:25px;padding-inline:9px}.nb.x2 .cir{min-width:46px}}
+.ow{fill:light-dark(#ffd75e55,#8f6a0055)}.sv .lt{font:400 30px Jua,"Noto Sans KR",sans-serif}.sv .lq{fill:light-dark(#d8415c,#ff9db0)}.sv .lr{fill:var(--leaf)}.b2{display:grid;gap:4px}.pz3{gap:12px}.pz3 .sv{width:min(30%,124px)!important}.lab .ln{justify-content:center}
+.pgt{border-collapse:collapse;width:100%;max-width:440px;table-layout:fixed}.pgt th,.pgt td{border:2px solid var(--line);padding:8px;text-align:left;height:50px}.pgt th{width:76px;text-align:center;font-size:16px;line-height:1.3;background:var(--pale)}.pgt td>b{font-size:26px;padding-left:6px}.pcs{display:flex;flex-wrap:wrap;gap:3px;align-items:flex-end}.kd.bg{width:33px;height:33px}.kd.sm{width:17px;height:17px}.pcs .kd{flex:none}.pky{display:flex;align-items:flex-end;gap:6px;font-weight:700;font-size:16px;margin-top:8px}.pky .kd.sm{margin-left:12px}.lab .pgt{margin:auto}.lab .pky{justify-content:center}.abv .pcs{min-height:34px}.o.ow,.ow.o{stroke:var(--ink)}
+@media(max-width:400px){.pgt th{width:62px;font-size:15px;padding:4px}.pgt td{padding:6px}.pcs{gap:2px}.kd.bg{width:30px;height:30px}.kd.sm{width:15px;height:15px}}
+.nb .cir{align-self:center}.huge.eq .fr{vertical-align:middle;font-size:.62em}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--field);color:var(--onfield)}
+.top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
+.lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
+.plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
+.plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
+.left{border-style:dashed;border-color:var(--bad);background:none}
+.g{width:26px;height:28px;display:block}
+.say{font-size:19px;font-weight:700;min-height:3.3em;margin-top:12px;text-align:center;max-width:none}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.pick button{min-width:44px;padding:4px 8px}
+.pick button[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.pick .y{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);font-weight:700}
+.pick .n{border-color:var(--line);text-decoration:line-through;opacity:.75}
+@media(min-width:1000px){.g{width:38px;height:41px}.plate{max-width:240px}.plates{min-height:270px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
+.hb0{margin:0 auto 14px}a.home{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 18px;font-weight:700;line-height:1.5;text-decoration:none}a.home:hover{text-decoration:underline}a.home:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+</style>
+<section class="band top" id="play">
+<p class="hb0"><a class="home" href="../">첫 화면으로</a></p>
+<header><div><p>3학년 2학기 수학 2단원</p><h1>나눗셈</h1></div>
+<nav aria-label="페이지 안내"><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<div class="lab">
+<div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
+<div>
+<b>구슬: 10개씩</b><div class="pick" id="t0"></div><b>구슬: 낱개</b><div class="pick" id="o0"></div><b>몇 개씩 묶을까요</b><div class="pick" id="d0"></div>
+</div>
+</div>
+</section>
+
+<style>
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px 48px;padding-block:34px;border-top:2px solid var(--line)}
+.idea:first-of-type{margin-top:26px}.idea h3{margin-bottom:10px}
+.speech{background:var(--pale);border-radius:20px 20px 20px 4px;padding:16px 20px;font-size:18px;font-weight:500;max-width:none}
+.idea dl{margin:16px 0 0}.idea dt{font-weight:700;color:var(--leaf)}.idea dd{margin:0 0 12px}
+.nums{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}.nums span{min-width:38px;padding:4px 6px;text-align:center;border-radius:10px;border:2px solid var(--line);font-weight:700}.nums .c{background:var(--field);border-color:var(--field);color:var(--onfield)}
+.strip{display:flex;margin:4px 0 10px}.strip span{border:2px solid var(--bg);background:var(--pale);border-radius:8px;text-align:right;padding:5px 5px;font-weight:700;font-size:14px}.strip .c{background:var(--field);color:var(--onfield)}
+.lad{display:grid;grid-template-columns:44px 64px 64px;font-weight:700;font-size:20px;text-align:center;margin:12px 0;width:max-content}.lad>*{padding:5px 0}.lad .d{background:var(--field);color:var(--onfield)}.lad .b{border-left:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+@media(max-width:640px){.idea{grid-template-columns:minmax(0,1fr)}}
+.howt{margin:16px 0 8px;font:700 17px/1.5 "Noto Sans KR",system-ui,sans-serif;color:var(--leaf)}.how{margin:0;padding-left:1.5em;max-width:62ch}.how li{margin-bottom:10px;padding-left:4px}.how li::marker{font-weight:700;color:var(--leaf)}.how .nw{white-space:nowrap}.how .fr{margin-block:-2px}@media(min-width:641px){.idea>div:first-child{position:sticky;top:20px;align-self:start}}
+</style>
+<section class="band" id="talk">
+<h2>엄마가 설명하는 법</h2>
+<p style="margin-top:12px">바둑돌과 종이 동전을 준비하세요.</p>
+
+<article class="idea"><div><h3>몇십 나누기 몇</h3><p class="speech">“10원짜리 6개를 3명이 나누면 한 명이 얼마씩 가질까?”</p></div>
+<div><div class="vis" id="v0"></div><p>20원입니다. <b>10이 몇 개인지로 나눈 다음 0을 붙여요.</b> <span class="nw">6 ÷ 3 = 2이니</span> <span class="nw">60 ÷ 3 = 20이에요</span>.</p><h4 class="howt">이렇게 차근차근 알려 주세요</h4><ol class="how"><li>10원짜리 6개를 접시 3개에 똑같이 나누게 하세요. 한 접시에 2개씩이니 20원이에요.</li><li>식으로 <span class="nw">6 ÷ 3 = 2와</span> <span class="nw">60 ÷ 3 = 20을</span> 나란히 쓰게 하세요. 나누어지는 수가 10배가 되면 몫도 10배가 돼요.</li><li><span class="nw">20 × 3 = 60이</span> 되는지 곱해서 확인하게 하세요. <span class="nw">60 ÷ 2</span>, <span class="nw">80 ÷ 4처럼</span> 십의 자리가 나누어떨어지는 수로 몇 번 더 하면 금방 익숙해져요.</li></ol><dl><dt>자주 하는 실수</dt><dd><span class="nw">60 ÷ 3을</span> 2라고 씁니다. 2는 10원짜리의 수이니 얼마인지 다시 물어보세요.</dd><dt>알아들었는지 확인하기</dt><dd>“<span class="nw">80 ÷ 4는</span>?” 20이라고 답하고, 20을 4번 더해 80이 되는지 확인하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>십이 남는 나눗셈</h3><p class="speech">“10원짜리 5개를 4명이 나누니 하나가 남네. 어떻게 할까?”</p></div>
+<div><div class="vis" id="v1"></div><p>1원짜리 10개로 바꿉니다. <b>십의 자리부터 나누고, 남은 십은 일로 바꾸어 일의 자리와 함께 나누어요.</b> <span class="nw">52 ÷ 4에서</span> 남은 10과 2를 더한 12를 4로 나누면 3이니, 답은 13이에요.</p><h4 class="howt">이렇게 차근차근 알려 주세요</h4><ol class="how"><li>10원짜리 5개와 1원짜리 2개를 4명에게 나누게 하세요. 10원짜리를 하나씩 주면 하나가 남아요.</li><li>남은 10원짜리를 1원짜리 10개로 바꾸면 1원짜리가 모두 12개예요. 3개씩 주면 한 명이 13원을 가져요.</li><li>세로로 쓰며 방금 한 일을 하나씩 짚어 주세요. 몫의 1은 나누어 준 10원짜리, <span class="nw">5 − 4 = 1은</span> 남은 10원짜리, 12는 바꾼 뒤의 1원짜리예요.</li></ol><dl><dt>자주 하는 실수</dt><dd>남은 십을 잊고 2만 나누려고 합니다. 남은 1 옆에 2를 내려 써서 12라고 읽게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“<span class="nw">75 ÷ 3에서</span> 십의 자리를 나누면 얼마가 남아?” 7에서 6을 빼 1, 곧 10이 남는다고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>나머지</h3><p class="speech">“17개를 5개씩 묶어 볼까? 묶고 나서 몇 개가 남아?”</p></div>
+<div><div class="vis" id="v2"></div><p>3묶음이 되고 2개가 남습니다. <b><span class="nw">17 ÷ 5 = 3</span> … 2라 쓰고, 3을 몫, 2를 나머지라고 해요.</b> 나머지는 나누는 수보다 언제나 작아요. 나머지가 0이면 나누어떨어진다고 해요.</p><h4 class="howt">이렇게 차근차근 알려 주세요</h4><ol class="how"><li>바둑돌 17개를 5개씩 묶게 하세요. 3묶음을 만들고 2개가 남아요.</li><li><span class="nw">17 ÷ 5 = 3</span> … 2라고 쓰고, 3은 묶음의 수, 2는 묶지 못하고 남은 수라고 짚어 주세요.</li><li>바둑돌을 하나씩 늘려 18개, 19개, 20개로 다시 묶어 보세요. 나머지가 3, 4로 커지다가 20개에서 한 묶음이 더 생기고 0이 돼요. 나머지가 5가 될 수 없는 까닭이 보여요.</li></ol><dl><dt>자주 하는 실수</dt><dd><span class="nw">17 ÷ 5를</span> 2 … 7이라고 씁니다. 남은 7개로 5개짜리 묶음을 하나 더 만들어 보게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“6으로 나누었을 때 나머지가 될 수 있는 수는?” 0부터 5까지라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>세 자리 수 나누기</h3><p class="speech">“425를 3으로 나눌 때 어느 자리부터 나눌까?”</p></div>
+<div><div class="vis" id="v3"></div><p>백의 자리부터입니다. <b>백, 십, 일의 차례로 나누고, 남은 수는 다음 자리로 내려 함께 나누어요.</b> <span class="nw">425 ÷ 3 = 141</span> … 2예요. <span class="nw">425 ÷ 5처럼</span> 백의 자리 4가 5보다 작으면 42부터 나누어요.</p><h4 class="howt">이렇게 차근차근 알려 주세요</h4><ol class="how"><li><span class="nw">425 ÷ 3을</span> 쓰고 4만 보이게 뒤의 수를 가려 주세요. <span class="nw">4 ÷ 3 = 1</span> … 1이니 백의 자리에 1을 쓰고 1을 남겨요.</li><li>가렸던 2를 내려 쓰면 12예요. <span class="nw">12 ÷ 3 = 4이니</span> 십의 자리에 4를 써요. 다시 5를 내려 <span class="nw">5 ÷ 3 = 1</span> … 2예요.</li><li><span class="nw">425 ÷ 5도</span> 해 보세요. 백의 자리 4는 5보다 작아 나눌 수 없으니 42부터 시작해 몫이 85가 돼요. 몫이 몇 자리 수가 될지 먼저 말하게 하면 자리를 틀리지 않아요.</li></ol><dl><dt>자주 하는 실수</dt><dd>몫을 쓰는 자리를 헷갈립니다. 나눈 숫자 바로 위에 몫을 쓰게 하세요.</dd><dt>알아들었는지 확인하기</dt><dd>“<span class="nw">651 ÷ 3의</span> 몫은 몇백쯤이야?” <span class="nw">600 ÷ 3으로</span> 200쯤이라고 답하면 됩니다.</dd></dl></div></article>
+<article class="idea"><div><h3>맞게 나누었는지 확인하기</h3><p class="speech">“5개씩 9묶음에 남은 2개를 더하면 처음 수가 될까?”</p></div>
+<div><div class="vis" id="v4"></div><p>47이 됩니다. <b>나누는 수와 몫을 곱하고 나머지를 더하면 나누어지는 수가 되어야 해요.</b> <span class="nw">5 × 9 = 45</span>, <span class="nw">45 + 2 = 47이에요</span>.</p><h4 class="howt">이렇게 차근차근 알려 주세요</h4><ol class="how"><li><span class="nw">47 ÷ 5 = 9</span> … 2를 써 놓고 바둑돌로 5개씩 9묶음과 남은 2개를 놓게 하세요.</li><li>묶은 바둑돌은 <span class="nw">5 × 9 = 45개</span>, 남은 것까지 합치면 <span class="nw">45 + 2 = 47개예요</span>. 처음 수로 돌아왔으니 맞게 나눈 거예요.</li><li>일부러 틀린 식 <span class="nw">47 ÷ 5 = 8</span> … 7도 보여 주세요. <span class="nw">5 × 8 + 7 = 47이라</span> 처음 수와 같아 보이지만, 나머지 7이 5보다 크니 덜 나눈 거예요. 두 가지를 모두 살펴야 해요.</li></ol><dl><dt>자주 하는 실수</dt><dd>나머지를 더하지 않고 틀렸다고 합니다. 묶은 것과 남은 것을 모두 합쳐야 처음 수라고 말해 주세요.</dd><dt>알아들었는지 확인하기</dt><dd>“어떤 수를 7로 나누었더니 몫이 8, 나머지가 3이야. 어떤 수는?” <span class="nw">56 + 3으로</span> 59라고 답하면 됩니다.</dd></dl></div></article>
+</section>
+
+<style>
+#quiz{background:var(--pale)}
+.tabs{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin:18px auto}
+.tabs button{padding:0;font-weight:700}.tabs [aria-current=true]{box-shadow:0 0 0 3px var(--pale),0 0 0 6px var(--ink)}
+.tabs .ok{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf)}
+.card{background:var(--bg);border-radius:22px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 44px}
+.ask{font-size:clamp(20px,2.6vw,24px);line-height:1.5;font-weight:500;margin:10px 0 18px}
+form{display:flex;flex-wrap:wrap;gap:10px}form input{flex:1 1 180px;min-height:50px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);padding:4px 14px;font-size:19px}
+.ch{display:grid;gap:10px;flex:1 1 100%}.ch label{display:flex;gap:12px;align-items:center;min-height:48px;padding:4px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer}.ch label:has(:checked){border-color:var(--leaf);background:var(--pale)}.ch input{flex:none;min-height:0;width:22px;height:22px;accent-color:var(--leaf)}
+#fb{min-height:3.4em;margin-top:14px;font-weight:700}.good{color:var(--leaf)}.no{color:var(--bad)}
+.sol ol{padding-left:1.4em;margin:12px 0}.sol li{margin-bottom:8px}
+details{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px!important;align-items:center}.nav span{flex:1 1 200px}
+footer{font-size:14px}
+@media(max-width:640px){.card{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#steps b{white-space:nowrap}
+</style>
+<section class="band" id="quiz">
+<h2>문제 10개</h2>
+<p style="margin-top:10px">문제는 소리 내어 읽어 주세요. 막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다.</p>
+<div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
+<div class="card">
+<div><b id="kind"></b><p class="ask" id="ask"></p><div id="fig"></div><form id="form" autocomplete="off"></form><p id="fb" role="status"></p></div>
+<div class="sol"><h3>풀이</h3><ol id="steps"></ol><button type="button" id="more"></button>
+<details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
+</div>
+<div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+</section>
+<footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../3-2/">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../gopsem3/">이전 단원: 곱셈</a><a style="color:inherit;padding:8px 0" href="../won2/">다음 단원: 원</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const gcd=(a,b)=>b?gcd(b,a%b):a, lcm=(a,b)=>a*b/gcd(a,b);
+// 숫자 뒤 조사: 끝자리를 읽었을 때 받침이 있으면 앞의 것. 분수는 분자를 마지막에 읽는다
+const pp=(n,y,x)=>'013678'.includes(String(n).slice(-1))?y:x, J=(n,y,x)=>n+pp(n,y,x);
+const Ro=n=>n+('036'.includes(String(n).slice(-1))?'으로':'로');
+// 글 속의 2/3, 1과 2/3을 세로 분수로 바꾼다
+const fx=s=>tie(String(s)).replace(/(?<![\d/])(?:(\d+)[과와] )?(\d+)\/(\d+)/g,(m,w,n,d)=>`<span class="fr" role="img" aria-label="${m}">${w?`<span>${w}</span>`:''}<span class="f"><i>${n}</i><i>${d}</i></span></span>`);
+const picks=(el,arr,cur,lab=x=>x)=>{$(el).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}">${fx(lab(x))}</button>`).join('')};
+const onPick=(el,f)=>{$(el).onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;f(i);$(el).children[i]?.focus()}};
+// ---------- 세기 그림 ----------
+const OB={
+ 사과:'<path d="M22 13C14 7 4 12 5 23C6 33 13 40 18 39C20 38 24 38 26 39C31 40 38 33 39 23C40 12 30 7 22 13Z" class="r1 o"/><path d="M22 13C22 8 24 5 27 3" class="o n"/><path d="M24 9C28 4 34 5 36 7C33 11 28 12 24 9Z" class="g1 o"/>',
+ 귤:'<circle cx="22" cy="24" r="16" class="y2 o"/><path d="M22 8L17 4M22 8L27 4M22 8V3" class="o n"/>',
+ 물고기:'<path d="M30 22L41 12V32Z" class="b1 o"/><ellipse cx="19" cy="22" rx="15" ry="11" class="b1 o"/><circle cx="11" cy="20" r="2.2" class="k1"/><path d="M20 15C24 19 24 25 20 29" class="o n"/>',
+ 별:'<path d="M22 4L27.5 16L40 17.5L30.5 26L33.500 39L22 32L10.500 39L13.500 26L4 17.500L16.500 16Z" class="y1 o"/>',
+ 꽃:'<g class="p1 o"><circle cx="22" cy="11" r="7"/><circle cx="32" cy="19" r="7"/><circle cx="28" cy="31" r="7"/><circle cx="16" cy="31" r="7"/><circle cx="12" cy="19" r="7"/></g><circle cx="22" cy="22" r="6" class="y1 o"/>',
+ 풍선:'<path d="M22 31V42" class="o n"/><ellipse cx="22" cy="17" rx="13" ry="15" class="r1 o"/><path d="M18 33H26L22 29Z" class="r1 o"/>',
+ 파란풍선:'<path d="M22 31V42" class="o n"/><ellipse cx="22" cy="17" rx="13" ry="15" class="b1 o"/><path d="M18 33H26L22 29Z" class="b1 o"/>',
+ 사탕:'<path d="M11 22L3 13V31ZM33 22L41 13V31Z" class="p1 o"/><circle cx="22" cy="22" r="12" class="p1 o"/><path d="M15 27L28 13M20 32L32 20" class="o n"/>'};
+const ob=(k,c='')=>`<svg class="kd ${c}" viewBox="0 0 44 44" aria-hidden="true">${OB[k]}</svg>`;
+const many=(k,n,x=0)=>`<div class="rk">${Array.from({length:n},(_,i)=>i>=n-x?`<span class="gone">${ob(k)}</span>`:ob(k)).join('')}</div>`;
+const lin=(...a)=>`<div class="ln en">${a.join('')}</div>`,big=x=>`<p class="big">${tie(x)}</p>`,lbl=(t,h)=>`<span class="gvw">${h}<b>${t}</b></span>`;
+// 열 칸 달걀판: n개를 채운다. m개는 다른 색
+const tf=(n,m=0,z='')=>`<span class="tf ${z}">${Array.from({length:10},(_,i)=>`<i class="${i<n-m?'d1':i<n?'d2':''}"></i>`).join('')}</span>`;
+const dt=(n,c='d1')=>`<span class="dt">${Array.from({length:n},()=>`<i class="${c}"></i>`).join('')}</span>`;
+const N1=['영','하나','둘','셋','넷','다섯','여섯','일곱','여덟','아홉'],N2=['영','일','이','삼','사','오','육','칠','팔','구'],T1=['','열','스물','서른','마흔','쉰'];
+const nat=n=>n<10?N1[n]:T1[Math.floor(n/10)]+(n%10?N1[n%10]:''),sino=n=>n<10?N2[n]:(n<20?'':N2[Math.floor(n/10)])+'십'+(n%10?N2[n%10]:'');
+const W0=(o,a)=>{const r={};for(const[k,t]of Object.entries(o))if(k!==String(a)&&t&&+k>=0)r[k]=t;return r};
+const nq=(k,v,u,ask,ans,w,steps,tip,fig)=>({k,v,u,ask,ans,w:(...a)=>W0(w(...a),ans(...a)),steps,tip:()=>tip,fig});
+const NM=['가','나','다'];
+// 가, 나, 다 고르기: v의 마지막 두 값은 [정답 자리, 틀린 답마다 해 줄 말]
+const pq=(k,v,ask,fig,steps,tip)=>({k,v,ask,fig,o:(...a)=>NM.slice(0,a.at(-1).length+1),ans:(...a)=>NM[a.at(-2)],w:(...a)=>Object.fromEntries(NM.slice(0,a.at(-1).length+1).filter((_,i)=>i!==a.at(-2)).map((x,i)=>[x,a.at(-1)[i]])),steps:(...a)=>[...steps(...a),`답은 ${NM[a.at(-2)]}`],tip:()=>tip});
+// ---------- 1학년 2학기 공통 그림 ----------
+T1.push('예순','일흔','여든','아흔');
+const rdn=n=>n===100?'백':`${nat(n)}, ${sino(n)}`,TT=n=>Math.floor(n/10),OO=n=>n%10,dig=n=>`10개씩 묶음 ${TT(n)}개와 낱개 ${OO(n)}개`;
+// 수 막대: 줄마다 [묶음, 낱개, 색, 지울 묶음, 지울 낱개] 또는 '+' 같은 기호. 한 그림에 그려서 크기 비율을 지킨다
+const blk=(...lines)=>{const s=13;let g='',W=0,y=4;
+ for(const L of lines){let x=4;for(const p of L){if(typeof p==='string'){g+=`<text x="${x+12}" y="${y+74}" text-anchor="middle">${p}</text>`;x+=34;continue}
+  const[t,o,c='bo',xt=0,xo=0]=p;
+  for(let i=0;i<t;i++){const z=i>=t-xt;g+=`<g${z?' class="off"':''}>${Array.from({length:10},(_,k)=>`<rect x="${x}" y="${y+k*s}" width="${s}" height="${s}" class="${c} ob"/>`).join('')}</g>`+(z?`<path d="M${x-3} ${y+124}L${x+s+3} ${y+6}" class="cut"/>`:'');x+=s+6}
+  if(t&&o)x+=6;
+  for(let i=0;i<o;i++){const z=i>=o-xo,X=x+Math.floor(i/5)*(s+5),Y=y+9*s-(i%5)*(s+4);g+=`<rect x="${X}" y="${Y}" width="${s}" height="${s}" class="${c} ob${z?' off':''}"/>`+(z?`<path d="M${X-2} ${Y+s+2}L${X+s+2} ${Y-2}" class="cut"/>`:'')}
+  if(o)x+=Math.ceil(o/5)*(s+5);x+=8}
+  W=Math.max(W,x);y+=10*s+18}
+ return`<svg class="blk" viewBox="0 0 ${W} ${y-10}" style="width:${Math.round(W*1.2)}px" aria-hidden="true">${g}</svg>`};
+// 달걀판에서 a번째부터 b번째 앞까지 지운다
+const tg=(n,a=0,b=0,c='d1')=>`<span class="tf">${Array.from({length:10},(_,i)=>`<i class="${i<n?c:''}${i>=a&&i<b?' xx':''}"></i>`).join('')}</span>`;
+const plus='<b class="big0">+</b>',arr='<b class="big0">→</b>',down='<p class="arr">↓</p>';
+const nbs=a=>`<div class="nb">${a.map(x=>`<b>${x}</b>`).join('')}</div>`;
+// 세로셈
+const col=(a,o,b,r='')=>{const c=n=>n===''?['','']:n==='□'?['□','□']:[...String(n).padStart(2,' ')];return`<span class="col"><i></i>${c(a).map(x=>`<i>${x}</i>`).join('')}<i>${o}</i>${c(b).map(x=>`<i>${x}</i>`).join('')}<i class="u"></i>${c(r).map(x=>`<i class="u">${x}</i>`).join('')}</span>`};
+const cu=(a,b)=>Array.from({length:b},(_,i)=>a+i+1).join(', '),cd=(a,b)=>Array.from({length:b},(_,i)=>a-i-1).join(', ');
+// 보기 고르기: v의 마지막 값은 [답 자리, 보기, 보기마다 해 줄 말]
+const cq=(k,v,ask,steps,tip,fig)=>({k,v,ask,fig,o:(...a)=>a.at(-1)[1],ans:(...a)=>a.at(-1)[1][a.at(-1)[0]],w:(...a)=>{const[i,o,m]=a.at(-1);return Object.fromEntries(o.map((x,j)=>[x,m[j]]).filter((_,j)=>j!==i))},steps:(...a)=>[...steps(...a),`답은 ${a.at(-1)[1][a.at(-1)[0]]}`],tip:()=>tip});
+// ---------- 2학년 1학기 공통 그림 ----------
+const HH=n=>Math.floor(n/100),s3=n=>n>=1000?'천':(HH(n)?(HH(n)>1?N2[HH(n)]:'')+'백':'')+(n%100?sino(n%100):''),md=n=>Math.floor(n/10)%10;
+// 수 모형: 줄마다 [백, 십, 일, 색] 또는 기호. 한 그림에 그려 크기 비율을 지킨다
+const hb=(...lines)=>{const s=7,P=70;let g='',W=0,y=4;
+ for(const L of lines){let x=4,rows=1;for(const p of L){if(typeof p==='string'){g+=`<text x="${x+14}" y="${y+46}" text-anchor="middle">${p}</text>`;x+=36;continue}
+  const[h,t,o,c='bo']=p;
+  for(let i=0;i<h;i++){const X=x+(i%5)*(P+7),Y=y+Math.floor(i/5)*(P+7);g+=`<rect x="${X}" y="${Y}" width="${P}" height="${P}" class="${c} ob"/><path d="${Array.from({length:9},(_,k)=>`M${X+(k+1)*s} ${Y}v${P}M${X} ${Y+(k+1)*s}h${P}`).join('')}" class="hln"/>`;rows=Math.max(rows,Math.floor(i/5)+1)}
+  x+=Math.min(h,5)*(P+7)+(h?5:0);
+  for(let i=0;i<t;i++){g+=`<rect x="${x}" y="${y}" width="${s}" height="${P}" class="${c} ob"/><path d="${Array.from({length:9},(_,k)=>`M${x} ${y+(k+1)*s}h${s}`).join('')}" class="hln"/>`;x+=s+4}
+  if(t)x+=5;
+  for(let i=0;i<o;i++)g+=`<rect x="${x+Math.floor(i/5)*(s+4)}" y="${y+P-s-(i%5)*(s+4)}" width="${s}" height="${s}" class="${c} ob"/>`;
+  x+=Math.ceil(o/5)*(s+4)+4}
+  W=Math.max(W,x);y+=rows*(P+7)+10}
+ return`<svg class="blk hb" viewBox="0 0 ${W} ${y-10}" style="width:${Math.round(W*1.15)}px" aria-hidden="true">${g}</svg>`};
+const nbw=a=>`<div class="nbw" style="grid-template-columns:repeat(${a.length},minmax(0,88px))">${a.map(x=>`<b>${x}</b>`).join('')}</div>`;
+// 세로셈. 답이 세 자리여도 되고, 맨 위에 받아올림이나 받아내림을 작게 쓴다
+const cl=(a,o,b,r='',top='')=>{const c=(n,k=' ')=>[...(n==='□'?'□□':String(n)).padStart(3,' ')],B=c(b);B[0]=o;return`<span class="col">${top?top.map(x=>`<i class="cy">${x}</i>`).join(''):''}${c(a).map(x=>`<i>${x}</i>`).join('')}${B.map(x=>`<i>${x}</i>`).join('')}${c(r).map(x=>`<i class="u">${x}</i>`).join('')}</span>`};
+const svg=(g,w,h,c='',k=1)=>`<svg class="sv ${c}" viewBox="0 0 ${w} ${h}" style="width:${Math.round(w*k)}px" aria-hidden="true">${g}</svg>`;
+const abc=a=>`<div class="abc">${a.map((x,i)=>lbl(NM[i],x)).join('')}</div>`,abv=a=>`<div class="abv">${a.map((x,i)=>`<b>${NM[i]}</b><div>${x}</div>`).join('')}</div>`;
+// 식과 'n cm'가 줄 끝에서 끊기지 않게 한다
+const tie=s=>s.replace(/(\d) (?=□[가-힣])/g,'$1\u00a0').replace(/몇 (km|cm|mm|mL|kg|m|L|g|t)(?![a-zA-Z])/g,'몇\u00a0$1').replace(/([\d□]) (?=[+−×÷=<>] [\d□])/g,'$1\u00a0').replace(/([+−×÷=<>]) (?=[\d□])/g,'$1\u00a0').replace(/([\d□]) (km|cm|mm|mL|kg|m|L|g|t)(?![a-zA-Z])/g,'$1\u00a0$2').replace(/(\u00a0(?:km|cm|kg|L|m)) (?=[\d□]+\u00a0(?:cm|mm|mL|g|m)(?![a-z]))/g,'$1\u00a0').replace(/([\d□]+(?:시간|시|분)) (?=[\d□]+[분초])/g,'$1\u00a0');
+// ---------- 2학년 2학기 공통 ----------
+const tbl=rows=>`<table class="tb2">${rows.map((r,i)=>`<tr>${r.map((x,j)=>i&&j?`<td>${x}</td>`:`<th>${x}</th>`).join('')}</tr>`).join('')}</table>`;
+const ary=(n,m,c='d1')=>`<div class="ary">${Array.from({length:m},()=>`<span style="--n:${n||1}">${`<i class="${c}"></i>`.repeat(n)}</span>`).join('')}</div>`;
+const rep=(n,m)=>Array(m).fill(n).join(' + '),sk=(a,b)=>Array.from({length:b},(_,i)=>a*(i+1)).join(', ');
+// 달력: 시작 요일(0 일요일), 날수
+const WD=['일','월','화','수','목','금','토'],cal=(st,n,hl=()=>'',hid=()=>0,R=6)=>`<table class="ht cal"><tr>${WD.map(x=>`<th>${x}</th>`).join('')}</tr>${Array.from({length:Math.min(R,Math.ceil((st+n)/7))},(_,r)=>`<tr>${WD.map((_,c)=>{const d=r*7+c-st+1;return d<1||d>n?'<td></td>':`<td class="${hl(d,c)}">${hid(d)?'□':d}</td>`}).join('')}</tr>`).join('')}</table>`;
+// ---------- 3학년 1학기 공통 ----------
+const FR=(n,d)=>`<span class="fr"><span class="f"><i>${n}</i><i>${d}</i></span></span>`;
+// 네 칸 세로셈. top은 자리 위에 작게 쓰는 수
+const cw=(a,o,b,r='',top='')=>{const c=n=>[...String(n).padStart(4,' ')],B=c(b);B[0]=o;return`<span class="col cw4">${top?top.map(x=>`<i class="cy">${x}</i>`).join(''):''}${c(a).map(x=>`<i${x==='□'?' class="sq"':''}>${x}</i>`).join('')}${B.map(x=>`<i>${x}</i>`).join('')}${c(r).map(x=>`<i class="u">${x}</i>`).join('')}</span>`};
+const LIM=3;let t0=4,o0=7,d0=5;
+const qr=(a,b)=>[Math.floor(a/b),a%b],TO=a=>[Math.floor(a/10),a%10];
+// b개씩 묶고 남은 것은 테두리 없이
+const wd=m=>m>6&&m!==9?4:m===4?2:m>3?3:m>1?2:1;
+const gr=(a,b)=>{const[q,r]=qr(a,b),s=(m,c,e='')=>`<span style="--c:${wd(m)}${e}">${`<i class="${c}"></i>`.repeat(m)}</span>`;return`<div class="gs">${s(b,'d1').repeat(q)}${r?s(r,'d2',';border-color:transparent'):''}</div>`};
+// 세로로 쓴 나눗셈. z가 0이면 문제만 쓴다
+const lg=(a,b,z=1)=>{const s=String(a),S=30,X=52,H=34;let g='',y=78,r=0,f=0,qs='';
+ const T=(v,e,yy,c='')=>[...String(v)].reverse().map((ch,i)=>`<text x="${X+(e-i)*S-S/2}" y="${yy}" text-anchor="middle" class="lt ${c}">${ch}</text>`).join('');
+ g+=T(s,s.length,68)+`<text x="24" y="68" text-anchor="middle" class="lt">${b}</text><path d="M40 78Q52 60 40 42H${X+s.length*S+4}" class="o n" style="stroke-width:3"/>`;
+ if(z){y=68;[...s].forEach((ch,i)=>{const c=r*10+ +ch;if(!f&&c<b&&i<s.length-1){r=c;return}const q=Math.floor(c/b);g+=T(q,i+1,32,'lq');if(f&&(q||i===s.length-1)){y+=H;g+=T(c,i+1,y)}if(q){y+=H;g+=T(q*b,i+1,y)+`<path d="M${X-4} ${y+8}H${X+s.length*S}" class="o" style="stroke-width:2.5"/>`;y+=6}f=1;r=c%b;if(i===s.length-1&&q){y+=H;g+=T(r,i+1,y,'lr')}})}
+ return svg(g,X+s.length*S+8,(z?y:78)+12,'',1.15)};
+const eq=(a,b)=>{const[q,r]=qr(a,b);return`${a} ÷ ${b} = ${q}${r?` … ${r}`:''}`};
+function lab(){const a=t0*10+o0,b=d0,[q,r]=qr(a,b);$('plates').innerHTML=gr(a,b);$('say').innerHTML=`<span class="huge eq">${tie(eq(a,b)).replace(/ /g,'\u00a0')}</span>${a}개를 ${b}개씩 묶으면 ${q}묶음${r?`, 남는 것은 ${r}개`:', 남는 것이 없어요'}<br>확인: ${tie(`${b} × ${q} = ${b*q}`)}${r?tie(`, ${b*q} + ${r} = ${a}`):''}`;
+ picks('t0',[1,2,3,4],t0-1);picks('o0',[0,1,2,3,4,5,6,7,8,9],o0);picks('d0',[2,3,4,5,6,7,8,9],d0-2)}
+onPick('t0',i=>{t0=i+1;lab()});onPick('o0',i=>{o0=i;lab()});onPick('d0',i=>{d0=i+2;lab()});lab();
+const VIS=[()=>`<div class="ln en" style="gap:18px 40px">${[1,2,3].map(()=>hb([[0,2,0]])).join('')}</div>`+big('6 ÷ 3 = 2, 60 ÷ 3 = 20'),
+ ()=>`<div class="ln">${lg(52,4)}</div>`+big('50에서 40을 나누고, 남은 10과 2로 12'),
+ ()=>gr(17,5)+big('17 ÷ 5 = 3 … 2'),
+ ()=>`<div class="ln">${lg(425,3)}</div>`+big('425 ÷ 3 = 141 … 2'),
+ ()=>nbs([tie('47 ÷ 5 = 9 … 2').replace(/ /g,'\u00a0')])+down+nbs([tie('5 × 9 = 45')])+down+nbs([tie('45 + 2 = 47')])];
+const near=(q,b,r)=>({[q+1]:'조금 커요. 곱해서 확인해 보세요.',[q-1]:'조금 작아요. 한 번 더 나눌 수 있어요.',[r||-1]:'나머지예요. 몫을 써 주세요.',[b]:'나누는 수예요.'});
+const st=(a,b)=>{const s=String(a);let r=0,f=0,o=[];[...s].forEach((ch,i)=>{const c=r*10+ +ch;if(!f&&c<b&&i<s.length-1){r=c;return}const q=Math.floor(c/b),n=['일','십','백'][s.length-1-i];o.push(`${n}의 자리: ${eq(c,b)}`);f=1;r=c%b});return o};
+const dq=(k,v,tip)=>nq(k,v,'',(a,b)=>a%b?'몫은 얼마인가요?':'계산해 보세요.',(a,b)=>qr(a,b)[0],(a,b)=>near(...[qr(a,b)[0],b,qr(a,b)[1]]),(a,b)=>[...st(a,b),`답은 ${qr(a,b)[0]}`],tip,(a,b)=>`<div class="ln">${lg(a,b,0)}</div>`);
+const Q=[
+nq('몇십 나누기 몇',[[60,2],[80,4],[90,3]],'',(a,b)=>`${a} ÷ ${b} = □`,(a,b)=>a/b,(a,b)=>({[a/b/10]:'10개씩 묶음의 수예요. 0을 하나 붙여야 해요.',[a-b]:'빼지 말고 나누어 보세요.'}),(a,b)=>[`${J(a,'은','는')} 10이 ${a/10}개예요.`,`${a/10} ÷ ${b} = ${a/10/b}이니 10이 ${a/10/b}개예요.`,`답은 ${a/b}`],'“10원짜리 몇 개씩 나누어 가질까?”'),
+dq('십의 자리와 일의 자리 나누기',[[48,4],[69,3],[84,2]],'“십의 자리부터 나누어 볼까?”'),
+dq('십이 남는 나눗셈',[[52,4],[75,3],[96,8]],'“남은 십을 일로 바꾸면 모두 몇이지?”'),
+nq('나머지 구하기',[[17,5],[47,6],[38,7]],'',(a,b)=>`${J(a,'을','를')} ${Ro(b)} 나누었을 때 나머지는 얼마인가요?`,(a,b)=>a%b,(a,b)=>({[qr(a,b)[0]]:'몫이에요. 묶고 남은 수를 써 주세요.',[a%b+b]:`나머지는 ${b}보다 작아야 해요. 한 번 더 묶을 수 있어요.`,0:'남는 것이 있어요. 묶어서 세어 보세요.'}),(a,b)=>[`${b} × ${qr(a,b)[0]} = ${b*qr(a,b)[0]}`,`${a} − ${b*qr(a,b)[0]} = ${a%b}`,`답은 ${a%b}`],'“몇 개씩 묶고 몇 개가 남아?”',a=>`<div class="dts" style="--c:10">${'<i class="d1"></i>'.repeat(a)}</div>`),
+dq('나머지가 있는 나눗셈의 몫',[[86,3],[74,5],[97,4]],'“십의 자리에서 남은 수를 내려 썼니?”'),
+dq('세 자리 수 나누기',[[736,2],[651,3],[425,5]],'“백의 자리부터 나눌 수 있을까?”'),
+nq('세 자리 수의 나머지',[[425,3],[517,4],[308,6]],'',()=>'나머지는 얼마인가요?',(a,b)=>a%b,(a,b)=>({[qr(a,b)[0]]:'몫이에요. 남은 수를 써 주세요.',[a%b+b]:`나머지는 ${b}보다 작아야 해요.`,0:'마지막에 남는 수가 있어요.'}),(a,b)=>[...st(a,b),`답은 ${a%b}`],'“끝까지 나누고 남은 수는?”',(a,b)=>`<div class="ln">${lg(a,b,0)}</div>`),
+cq('나머지가 될 수 없는 수',[[6,[2,['5','3','6'],['5는 6보다 작으니 나머지가 될 수 있어요.','3은 6보다 작으니 나머지가 될 수 있어요.','']]],[4,[0,['4','1','3'],['','1은 4보다 작으니 나머지가 될 수 있어요.','3은 4보다 작으니 나머지가 될 수 있어요.']]],[8,[1,['7','9','2'],['7은 8보다 작으니 나머지가 될 수 있어요.','','2는 8보다 작으니 나머지가 될 수 있어요.']]]],b=>`어떤 수를 ${Ro(b)} 나누었습니다. 나머지가 될 수 없는 수를 고르세요.`,b=>[`나머지는 나누는 수 ${b}보다 작아야 해요.`,`${b}이거나 ${b}보다 크면 한 번 더 나눌 수 있어요.`.replace(/^4이거나/,'4이거나')],'“그만큼 남으면 한 묶음을 더 만들 수 있지 않을까?”'),
+nq('나누어지는 수 찾기',[[7,8,3],[5,13,4],[6,24,5]],'',(b,q,r)=>`어떤 수를 ${Ro(b)} 나누었더니 몫이 ${q}, 나머지가 ${J(r,'이었습니다','였습니다')}. 어떤 수는 얼마인가요?`,(b,q,r)=>b*q+r,(b,q,r)=>({[b*q]:'나머지를 더하지 않았어요.',[b*q-r]:'나머지는 빼지 말고 더해야 해요.',[b+q+r]:'나누는 수와 몫은 곱해야 해요.'}),(b,q,r)=>[`${b} × ${q} = ${b*q}`,`${b*q} + ${r} = ${b*q+r}`,`답은 ${b*q+r}`],'“묶은 것은 몇 개고, 남은 것은 몇 개야?”'),
+nq('이야기 문제',[['색종이 75장을 4명이 똑같이 나누어 가지려고 합니다. 되도록 많이 나누어 가지면 몇 장이 남나요?',3,'장',['75 ÷ 4 = 18 … 3','한 명이 18장씩 가지고 3장이 남아요.'],{18:'한 명이 가지는 수예요. 남는 수를 써 주세요.'}],['학생 50명이 한 대에 8명씩 탈 수 있는 놀이 기구에 모두 타려고 합니다. 놀이 기구는 적어도 몇 대가 있어야 하나요?',7,'대',['50 ÷ 8 = 6 … 2','남은 2명도 타야 하니 한 대가 더 필요해요. 6 + 1 = 7'],{6:'남은 2명은 어디에 탈까요?',2:'남은 사람의 수예요.'}],['길이가 96 cm인 끈을 똑같이 6도막으로 잘랐습니다. 한 도막은 몇 cm인가요?',16,' cm',['96 cm를 똑같이 6으로 나누어요.','96 ÷ 6 = 16'],{90:'빼지 말고 나누어 보세요.',15:'조금 작아요. 6을 곱해서 확인해 보세요.'}]],'',s=>s,(s,a)=>a,(s,a,u,e,w)=>w,(s,a,u,e)=>[...e,`답은 ${a}${u}`],'“남은 것은 어떻게 해야 할까?”')
+];
+VIS.forEach((f,i)=>{$('v'+i).innerHTML=f()});
+// ---------- 상태 ----------
+const KEY='nanum2-v1',fresh=()=>({c:0,v:Q.map(()=>0),q:{}});
+let S=fresh();
+const id=()=>S.c+'-'+S.v[S.c],rec=()=>S.q[id()]??={a:'',s:0,ok:0,m:''};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const P=()=>Q[S.c].v[S.v[S.c]];
+// 답 확인: [맞음, 말]
+const DEF='아직 아니에요. 풀이를 한 단계만 열어 보고 다시 해 보세요.';
+const red=(n,d)=>{const g=gcd(n,d)||1;return n/g+'/'+d/g};
+function grade(q,p,raw){
+  const W=q.w?.(...p)||{},ans=q.ans(...p),t=q.in||'n';
+  if(q.o){if(!raw)return[0,'하나를 골라 주세요.'];return raw===ans?[1,q.yes||'맞았어요! 잘 골랐어요.']:[0,W[raw]||DEF]}
+  const v=raw.split('|').map(x=>x.trim().replace(/,/g,''));
+  if(v.some(x=>x&&!/^\d+(\.\d+)?$/.test(x)))return[0,'숫자만 써 주세요.'];
+  if(t==='n'){if(!v[0])return[0,'답을 숫자로 써 주세요.'];return +v[0]===ans?[1,'맞았어요! 잘했어요.']:[0,W[+v[0]]||DEF]}
+  const need=t==='m'?v.slice(1):v;
+  if(need.length<(t==='ff'?4:2)||need.some(x=>!x))return[0,'분자와 분모를 모두 써 주세요.'];
+  const x=v.map(Number);
+  if((t==='ff'?[x[1],x[3]]:[x.at(-1)]).includes(0))return[0,'분모는 0이 될 수 없어요.'];
+  if(t==='ff'){
+    const[a,b,c,d]=ans;if(x.join()===ans.join())return[1,'맞았어요! 조각 크기를 똑같이 맞췄어요.'];
+    if(x[1]!==x[3])return[0,'두 분모가 달라요. 같은 수로 맞춰 보세요.'];
+    if(x[0]*b===a*x[1]&&x[2]*d===c*x[3])return[0,'통분은 맞아요. 더 작은 공통분모를 찾아보세요.'];
+    return[0,'분모에 곱한 수를 분자에도 곱했나요? 분자를 다시 살펴보세요.'];
+  }
+  const w=t==='m'?x[0]:0,n=x.at(-2),d=x.at(-1),N=w*d+n,[A,B]=ans;
+  if(N*B===A*d){
+    if(q.red&&gcd(n,d)>1)return[0,`크기는 같아요. ${J(n,'과','와')} ${J(d,'을','를')} 함께 나눌 수 있는 수가 더 있어요.`];
+    if(t==='m'&&w&&n>=d)return[0,'크기는 같아요. 분수 부분이 1이거나 1보다 크니 자연수로 올려 주세요.'];
+    if(gcd(n,d)>1)return[1,'맞았어요! 약분하면 더 간단해져요. 풀이의 마지막 단계를 보세요.'];
+    return t==='m'&&n>d?[1,'맞았어요! 대분수로도 바꿔 보세요. 풀이에 나와 있어요.']:[1,'맞았어요! 잘했어요.'];
+  }
+  return[0,W[red(N,d)]||DEF];
+}
+const done=i=>S.q[i+'-'+S.v[i]]?.ok;
+function status(){
+  const q=Q[S.c],p=P(),r=rec(),st=q.steps(...p);
+  $('fb').innerHTML=fx(r.m);$('fb').className=r.ok?'good':'no';
+  $('steps').innerHTML=st.slice(0,r.s).map(x=>`<li>${fx(x)}</li>`).join('');
+  $('more').hidden=r.s>=st.length;$('more').textContent=r.s?(r.s===st.length-1?'답까지 보기':'다음 단계 보기'):'첫 단계 보기';
+  $('tabs').innerHTML=Q.map((x,i)=>`<button type="button" data-i="${i}" aria-current="${i===S.c}" class="${done(i)?'ok':''}" aria-label="${i+1}번 ${x.k}${done(i)?', 맞음':''}">${i+1}</button>`).join('');
+  const n=Q.filter((_,i)=>done(i)).length;
+  $('score').textContent=n===10?'10문제를 모두 맞혔어요!':`10문제 중 ${n}문제를 맞혔어요`;
+  $('prev').disabled=!S.c;$('next').disabled=S.c===9;save();
+}
+// 아이가 눌러서 답하는 숫자판. LIM은 답의 자리 수
+const PAD=`<div class="pad" role="group" aria-label="숫자판">${[0,1,2,3,4,5,6,7,8,9].map(x=>`<button type="button" data-n="${x}">${x}</button>`).join('')}<button type="button" class="x" data-n="">지우기</button></div>`;
+$('form').onclick=e=>{const n=e.target.dataset?.n,a=$('a0');if(n==null||!a)return;a.value=n?(a.value+n).slice(-LIM):'';a.dispatchEvent(new Event('input',{bubbles:true}))};
+const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
+const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+function show(){
+  const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
+  $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
+  $('form').innerHTML=(q.o?`<div class="ch" role="radiogroup" aria-label="보기">${q.o(...p).map((x,i)=>`<label><input type="radio" name="c" id="c${i}" value="${x}" ${r.a===x?'checked':''}><span>${fx(x)}</span></label>`).join('')}</div>`
+   :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
+   :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>'+(q.o?'':PAD);
+  if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
+  status();
+}
+$('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
+$('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
+$('more').onclick=()=>{rec().s++;status()};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){S.c=+i;show();$('tabs').children[S.c].focus()}};
+$('prev').onclick=()=>{S.c--;show()};$('next').onclick=()=>{S.c++;show()};
+$('vary').onclick=()=>{S.v[S.c]=(S.v[S.c]+1)%3;delete S.q[id()];show()};
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.y){S=fresh();delete b.dataset.y;b.textContent='처음부터';show()}else{b.dataset.y=1;b.textContent='기록을 지울까요? 한 번 더 누르기';setTimeout(()=>{delete b.dataset.y;b.textContent='처음부터'},4000)}};
+const boot=d=>{try{const s=d?.v?d:JSON.parse(localStorage.getItem(KEY));if(s?.v?.length===10&&s.q)S=s}catch{}show()};
+const h=window.claude?.hot;h?.snapshot?.(()=>S);
+h?.ready?h.ready(boot):boot(h?.data);
+}
+</script>
+</body>
+</html>
