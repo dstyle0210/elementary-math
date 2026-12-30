@@ -45,6 +45,7 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 .ready{display:inline-block;background:var(--card);color:var(--ink);border-radius:14px;padding:10px 18px;margin-top:18px;font-weight:700}
 .dan{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.dan li{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-top:2px solid var(--line)}.dan li:nth-child(-n+2){border-top:0}.dan>li>b{font:400 34px/1.1 Jua,sans-serif}.dan h2{font-size:26px;margin-bottom:6px}.dan .ex{display:block;font-weight:700;margin-top:6px}
 .mv{display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:700;margin-bottom:12px}.mv a{color:inherit;padding:8px 0}.mv{align-items:center}a.home{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 18px;font-weight:700;line-height:1.5;text-decoration:none}a.home:hover{text-decoration:underline}a.home:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.sn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-bottom:18px}.sn a{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 18px;font-weight:700;line-height:1.5;text-decoration:none}.sn a:hover{text-decoration:underline}.sn a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.sn .nx{margin-left:auto;text-align:right}@media(max-width:420px){.sn a{padding:8px 12px;font-size:16px}}
 @media(max-width:700px){.hak,.dan{grid-template-columns:1fr}.dan li:nth-child(2){border-top:2px solid var(--line)}}
 .done:empty{display:none}
 </style>
@@ -72,7 +73,7 @@ footer p{font-size:14px}header p a:not(.ihae){color:inherit;font-weight:700}.ter
 <a href="../dagak/" class="f"><p>6단원</p><h2>다각형의 둘레와 넓이</h2><p>도형을 자르고 붙이면 공식이 보여요.</p><div class="pic" id="p6" aria-hidden="true"></div><p class="done" data-key="dagak-v1"></p><span class="go">6단원 공부하기</span></a>
 </div>
 </main>
-<footer class="band"><nav class="mv" aria-label="학기 이동"><a href="../4-2/">이전: 4학년 2학기</a><a href="../5-2/">다음: 5학년 2학기</a></nav><p>단원 이름과 순서는 출판사에 따라 다를 수 있습니다. 아이 교과서의 차례와 비교해 보세요. 푼 기록은 이 기기의 브라우저에만 남습니다.</p></footer>
+<footer class="band"><nav class="sn" aria-label="학기 이동"><a href="../4-2/">이전: 4학년 2학기</a><a class="nx" href="../5-2/">다음: 5학년 2학기</a></nav><p>단원 이름과 순서는 출판사에 따라 다를 수 있습니다. 아이 교과서의 차례와 비교해 보세요. 푼 기록은 이 기기의 브라우저에만 남습니다.</p></footer>
 <script>
 {
 const pic=(k,n)=>`<svg viewBox="${k==='gyul'?'0 0 26 28':'0 0 40 26'}"><use href="#${k}"/></svg>`.repeat(n);
