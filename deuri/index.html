@@ -125,7 +125,8 @@ form .go{align-self:center}
 .top{background:var(--field);color:var(--onfield)}
 .top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
 .top nav{display:flex;flex-wrap:wrap;gap:8px}.top nav a{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 16px;font-weight:700;line-height:1.5;text-decoration:none}.top nav a:hover{background:var(--ink);color:var(--bg)}.top nav a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-@media print{.top nav,#play .lab{display:none!important}.top{padding-bottom:0}body{zoom:.8}}
+.paper{display:none}
+@media print{.top nav,#play .lab,.nextgo,footer,#order,#quiz>:not(h2,.paper){display:none!important}.top{padding-bottom:0}body{zoom:.8}#quiz{break-before:page;padding-top:0}.paper{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;list-style:none;padding:0;margin:18px auto 0}.paper>li{break-inside:avoid;border-top:2px solid var(--line);padding:16px 0 34px}.paper .pa{font-size:19px;line-height:1.5;margin:6px 0 12px;max-width:none}.paper .pf{margin-bottom:14px}.paper .po{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px}.paper .pw{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700}.paper .pw i{display:block;width:150px;height:44px;border:2px solid var(--ink);border-radius:10px}.paper .pw i.w{width:300px}.paper .pw i.s{width:56px;height:36px}.paper .pv{display:grid;gap:5px;justify-items:center}.paper .pv u{width:70px;border-top:3px solid var(--ink)}}
 .lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
 .plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
 .plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
@@ -251,6 +252,7 @@ footer{font-size:14px}
 <details><summary>엄마가 물어볼 말</summary><p id="tip"></p></details></div>
 </div>
 <div class="nav"><span id="score" style="font-weight:700"></span><button type="button" id="vary">숫자 바꾸기</button><button type="button" id="prev">이전</button><button type="button" id="next">다음 문제</button><button type="button" id="reset">처음부터</button></div>
+<ol class="paper" id="paper"></ol>
 </section>
 <footer class="band"><nav class="un" aria-label="단원 이동" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:17px;font-weight:700;margin-bottom:12px"><a style="color:inherit;padding:8px 0" href="../3-2/">단원 목록으로</a><a style="color:inherit;padding:8px 0" href="../bunsu4/">이전 단원: 분수</a><a style="color:inherit;padding:8px 0" href="../geurim/">다음 단원: 그림그래프</a></nav><p>문제와 설명은 이 페이지를 위해 새로 쓴 것입니다. 푼 기록은 이 기기의 브라우저에만 남고, 이름이나 연락처는 받지 않습니다.</p></footer>
 
@@ -427,6 +429,14 @@ const PAD=`<div class="pad" role="group" aria-label="숫자판">${[0,1,2,3,4,5,6
 $('form').onclick=e=>{const n=e.target.dataset?.n,a=$('a0');if(n==null||!a)return;a.value=n?(a.value+n).slice(-LIM):'';a.dispatchEvent(new Event('input',{bubbles:true}))};
 const box=(i,l,c='')=>`<input class="bx ${c}" id="a${i}" aria-label="${l}" inputmode="numeric">`;
 const fbox=(i,l='')=>`<span class="f in">${box(i,l+'분자')}${box(i+1,l+'분모')}</span>`;
+// ---------- 인쇄용 문제지: 지금 고른 숫자로 10문제를 모두 적는다 ----------
+const paper=()=>{
+  const V='<span class="pv"><i class="s"></i><u></u><i class="s"></i></span>';
+  $('paper').innerHTML=Q.map((q,i)=>{
+    const p=q.v[S.v[i]],t=q.in||'n',o=q.o&&q.o(...p);
+    return`<li><b>${i+1}번. ${q.k}</b><p class="pa">${fx(q.ask(...p))}</p>${q.fig?`<div class="pf">${q.fig(...p)}</div>`:''}`+(o?`<div class="po">${o.map((x,j)=>`<span>${'①②③④⑤⑥'[j]} ${fx(x)}</span>`).join('')}</div>`
+     :`<div class="pw">답 ${t==='n'?`<i${0?' class="w"':''}></i>`:t==='m'?'<i class="s"></i>'+V:t==='ff'?V+','+V:V}${q.u?' '+q.u:''}</div>`)+'</li>'}).join('');
+};
 function show(){
   const q=Q[S.c],p=P(),r=rec(),t=q.in||'n';
   $('kind').textContent=`${S.c+1}번. ${q.k}`;$('ask').innerHTML=fx(q.ask(...p));$('fig').innerHTML=q.fig?q.fig(...p):'';$('tip').innerHTML=fx(q.tip(...p));
@@ -434,7 +444,7 @@ function show(){
    :t==='n'?`<input id="a0" aria-label="답" inputmode="${q.dec?'decimal':'numeric'}" placeholder="답${q.u?' ('+q.u+')':''}">`
    :`<span class="fin">${t==='m'?box(0,'자연수')+fbox(1):t==='ff'?fbox(0,'첫째 분수 ')+'<b>,</b>'+fbox(2,'둘째 분수 '):fbox(0)}</span>`)+'<button class="go">답 확인</button>'+(q.o?'':PAD);
   if(!q.o)r.a.split('|').forEach((x,i)=>{if($('a'+i))$('a'+i).value=x});
-  status();
+  status();paper();
 }
 $('form').oninput=e=>{const r=rec();r.a=Q[S.c].o?e.target.value:[...$('form').querySelectorAll('input')].map(x=>x.value).join('|');save()};
 $('form').onsubmit=e=>{e.preventDefault();const r=rec();[r.ok,r.m]=grade(Q[S.c],P(),r.a);if(r.ok)r.s=Q[S.c].steps(...P()).length;status()};
