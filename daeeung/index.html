@@ -47,6 +47,7 @@ form .go{align-self:center}
 .top{background:var(--field);color:var(--onfield)}
 .top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
 .top nav{display:flex;flex-wrap:wrap;gap:8px}.top nav a{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 16px;font-weight:700;line-height:1.5;text-decoration:none}.top nav a:hover{background:var(--ink);color:var(--bg)}.top nav a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media print{.top nav,#play .lab{display:none!important}.top{padding-bottom:0}body{zoom:.8}}
 .lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
 .plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
 .plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
