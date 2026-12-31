@@ -32,8 +32,7 @@ button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);fo
 <style>
 .top{background:var(--field);color:var(--onfield)}
 .top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
-.top nav{display:flex;flex-wrap:wrap;gap:4px 20px}.top nav a{color:inherit;padding:8px 0;font-weight:700}
-.hb0{margin:0 auto 14px}a.home{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 18px;font-weight:700;line-height:1.5;text-decoration:none}a.home:hover{text-decoration:underline}a.home:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.top nav{display:flex;flex-wrap:wrap;gap:8px}.top nav a{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 16px;font-weight:700;line-height:1.5;text-decoration:none}.top nav a:hover{background:var(--ink);color:var(--bg)}.top nav a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
 .plates{display:flex;flex-wrap:wrap;gap:10px;align-content:center;justify-content:center;min-height:230px}
 .plate{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;align-content:center;max-width:170px;padding:9px 13px;border-radius:26px;background:var(--pale);border:2px solid var(--line)}
@@ -50,9 +49,8 @@ button.go{background:var(--leaf);border-color:var(--leaf);color:var(--onleaf);fo
 @media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.plates{min-height:200px}}
 </style>
 <section class="band top" id="play">
-<p class="hb0"><a class="home" href="../">첫 화면으로</a></p>
 <header><div><p>5학년 1학기 수학 1단원</p><h1>자연수의 혼합 계산</h1></div>
-<nav aria-label="페이지 안내"><a href="#self">혼자서 읽고 배워요</a><a href="#order">순서 눌러 보기</a><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<nav aria-label="페이지 안내"><a href="../">첫 화면으로</a><a href="#self">혼자서 읽고 배워요</a><a href="#order">순서 눌러 보기</a><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ra" viewBox="0 0 40 26"><path d="M11 13L1 4q4 9 0 18zM29 13l10-9q-4 9 0 18z" fill="#b01c38"/><circle cx="20" cy="13" r="11.5" fill="#e8304f"/><path d="M12 8q8 6 16 0M10 15q10 7 20 0" fill="none" stroke="#fff" stroke-width="2.4" opacity=".75"/></symbol><symbol id="gr" viewBox="0 0 40 26"><path d="M11 13L1 4q4 9 0 18zM29 13l10-9q-4 9 0 18z" fill="#55309f"/><circle cx="20" cy="13" r="11.5" fill="#7a4fd0"/><path d="M12 8q8 6 16 0M10 15q10 7 20 0" fill="none" stroke="#fff" stroke-width="2.4" opacity=".75"/></symbol></defs></svg>
 <div class="lab">
 <div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
