@@ -53,7 +53,7 @@ form .go{align-self:center}
 <style>
 .top{background:var(--field);color:var(--onfield)}
 .top header{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;justify-content:space-between;margin-bottom:18px}
-.top nav{display:flex;flex-wrap:wrap;gap:8px}.top nav a{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 16px;font-weight:700;line-height:1.5;text-decoration:none}.top nav a:hover{background:var(--ink);color:var(--bg)}.top nav a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.top nav{display:flex;flex-wrap:wrap;gap:8px}.top nav a{display:inline-block;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px 16px;font-weight:700;line-height:1.5;text-decoration:none}.top nav a:hover{background:var(--ink);color:var(--bg)}.top nav a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}@media(max-width:480px){.top nav a{padding-inline:11px}}
 .paper{display:none}
 @media print{.top nav,#play .lab,.nextgo,footer,#order,#quiz>:not(h2,.paper){display:none!important}.top{padding-bottom:0}body{zoom:.8}#talk,#quiz{break-before:page;padding-top:0}#self,#talk,#quiz,.les:last-of-type,.idea:last-of-type,.les:last-of-type .try{padding-bottom:0!important}.tm:empty{display:none}.paper{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;list-style:none;padding:0;margin:18px auto 0}.paper>li{break-inside:avoid;border-top:2px solid var(--line);padding:16px 0 34px}.paper .pa{font-size:19px;line-height:1.5;margin:6px 0 12px;max-width:none}.paper .pf{margin-bottom:14px}.paper .po{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:19px}.paper .pw{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700}.paper .pw i{display:block;width:150px;height:44px;border:2px solid var(--ink);border-radius:10px}.paper .pw i.w{width:300px}.paper .pw i.s{width:56px;height:36px}.paper .pv{display:grid;gap:5px;justify-items:center}.paper .pv u{width:70px;border-top:3px solid var(--ink)}}
 .lab{background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(16px,2.5vw,28px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px 32px}
@@ -71,7 +71,7 @@ form .go{align-self:center}
 </style>
 <section class="band top" id="play">
 <header><div><p>5학년 2학기 수학 4단원</p><h1>소수의 곱셈</h1></div>
-<nav aria-label="페이지 안내"><a href="../">첫 화면으로</a><a href="#self">혼자서 읽고 배워요</a><a href="#talk">엄마가 설명하는 법</a><a href="#quiz">문제 10개</a></nav></header>
+<nav aria-label="페이지 안내"><a href="../">첫 화면으로</a><a href="#self">혼자서 읽고 배워요</a><a href="#talk">엄마가 설명해주세요</a><a href="#quiz">문제로 배워요</a></nav></header>
 <div class="lab">
 <div><div class="plates" id="plates"></div><p class="say" id="say" aria-live="polite"></p></div>
 <div>
@@ -137,7 +137,7 @@ document.getElementById('self').onclick=e=>{
 .howt{margin:16px 0 8px;font:700 17px/1.5 "Noto Sans KR",system-ui,sans-serif;color:var(--leaf)}.how{margin:0;padding-left:1.5em;max-width:62ch}.how li{margin-bottom:10px;padding-left:4px}.how li::marker{font-weight:700;color:var(--leaf)}.how .nw{white-space:nowrap}.how .fr{margin-block:-2px}@media(min-width:641px){.idea>div:first-child{position:sticky;top:20px;align-self:start}}
 </style>
 <section class="band" id="talk">
-<h2>엄마가 설명하는 법</h2>
+<h2>엄마가 설명해주세요.</h2>
 <p style="margin-top:12px">계산하기 전에 답이 얼마쯤일지 먼저 물어봐 주세요.</p>
 
 <article class="idea"><div><h3>소수 × 자연수: 여러 번 더하기</h3><p class="speech">“우유를 한 컵에 0.3 L씩 4컵 따랐어. 모두 몇 L일까?”</p></div>
@@ -170,7 +170,7 @@ footer{font-size:14px}
 #steps b{white-space:nowrap}
 </style>
 <section class="band" id="quiz">
-<h2>문제 10개</h2>
+<h2>문제로 배워요.</h2>
 <p style="margin-top:10px">막히면 풀이를 한 단계씩 열어 보세요. ‘숫자 바꾸기’를 누르면 같은 유형을 다른 수로 다시 풀 수 있습니다. <a href="#rule" style="color:inherit;font-weight:700">약속 세 가지 다시 보기</a></p>
 <div class="tabs" id="tabs" role="group" aria-label="문제 번호"></div>
 <div class="card">
